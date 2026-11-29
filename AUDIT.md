@@ -406,6 +406,113 @@ Nenhum campo foi inventado pra nenhum desses. Igual às rodadas
 anteriores: são integrações nativas reais, mas exigem confirmação humana
 do nome e dos campos exatos antes de virar mockup com fidelidade real.
 
+## 🆕 Rodada 2026-11-29 — Checagem de novidades nativas
+
+Rotina automática comparou o guia contra o changelog oficial da HighLevel
+(`ideas.gohighlevel.com/changelog`), o blog oficial (Release Radar,
+LevelUp Day 2026) e `help.gohighlevel.com`, buscando itens nativos
+lançados desde a rodada de 2026-09-14. Ponto de partida real: **88
+gatilhos + 175 ações = 263 painéis** (o gatilho Estimate entrou em 17/11
+pelo PR #22, mas a home ainda dizia 87/262).
+
+Igual às rodadas anteriores, `help.gohighlevel.com` e
+`ideas.gohighlevel.com` estão bloqueados por egress direto neste
+ambiente — toda a leitura foi indireta, via WebSearch. Nenhuma página
+oficial foi aberta diretamente.
+
+### ✅ Adicionado nesta rodada (9 ações nativas, fonte oficial)
+1. **Router** · `acoes-highlevel-cat04.html` A23 — avalia todas as
+   ramificações e roda cada uma que bate (If/Else para na primeira).
+   Tipos de ramificação: Custom rules / Always run / Fallback.
+   [Changelog](https://ideas.gohighlevel.com/changelog/router-new-workflow-action)
+2. **Loop** · `acoes-highlevel-cat04.html` A24 — Loop Over (A list of
+   items / A range of numbers), Items, Start Number / End Number,
+   Execution Mode (Sequential / Parallel), Loop Item nos custom values.
+   [Changelog](https://ideas.gohighlevel.com/changelog/loop-new-workflow-action)
+3. **A/B Test** · `acoes-highlevel-cat04.html` A25 — 2 a 10 caminhos,
+   Winning Criteria (Goal event / Custom condition), duração do teste e
+   roteamento pro vencedor. Ação separada do Split (A17).
+   [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000009305-workflow-action-a-b-test)
+4. **AI Video Generation** · `acoes-highlevel-cat05.html` A11 — Veo 3.1,
+   Model (Quality / Fast), Prompt, Generate Audio. Premium.
+   [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000009513-workflow-action-ai-video-generation)
+5. **AI Analyze Video** · `acoes-highlevel-cat05.html` A12 — Video URL
+   (pública) + Prompt. Premium.
+   [Changelog](https://ideas.gohighlevel.com/changelog/ai-analyze-video-new-workflow-action)
+6. **Add Internal Comment** · `acoes-highlevel-cat02.html` A38 —
+   comentário interno na conversa, com @menções.
+   [Changelog](https://ideas.gohighlevel.com/changelog/conversations-add-internal-comments-using-workflows)
+7. **WhatsApp Typing Indicator** · `acoes-highlevel-cat02.html` A39 —
+   sem campos; some na resposta ou em 25s; marca a mensagem como lida.
+   [Changelog](https://ideas.gohighlevel.com/changelog/whatsapp-typing-indicator-action-for-workflows)
+8. **Find Object Record** · `acoes-highlevel-cat16.html` A10
+9. **Find Company** · `acoes-highlevel-cat16.html` A11 — filtros AND
+   contra dados do Inbound Webhook, desempate Earliest / Latest Created
+   Record, saída Record Not Found. (Não são de novembro — já existiam e
+   estavam faltando no guia.)
+   [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000006483-workflow-action-find-object-record-find-company)
+
+As 9 entraram no padrão do `cat04` A22 / `cat16`: descrição, casos de
+uso, configurações e painel HighLevel — **sem mockup interativo**.
+
+Totais: **88 gatilhos + 184 ações = 272 painéis**, 211 mockups.
+
+### ⚠ Rótulos que precisam de conferência na UI real
+A leitura foi indireta, então alguns rótulos de campo são descrição do
+changelog e não o texto exato do painel:
+- **Router** — "Branch type" como rótulo do seletor (o changelog diz
+  "choose the branch type"); os 3 valores estão confirmados.
+- **A/B Test** — "Paths", "Winning Criteria", "Goal event" e "Custom
+  condition" confirmados; os rótulos de duração do teste e de "depois
+  do teste" estão descritos em PT porque o texto exato não veio.
+- **Add Internal Comment** — rótulo "Comment" do campo de texto; não
+  confirmado se aceita merge fields (o exemplo do guia não usa nenhum).
+- **AI Video Generation** — Landscape / 8s aparecem como padrão na doc;
+  não confirmado se são campos editáveis.
+- **Find Object Record / Find Company** — uma doc oficial cita uma
+  terceira opção de desempate ("All"); as outras duas fontes só listam
+  Earliest e Latest. Ficou com as duas.
+
+### 🐛 Drift corrigido nesta rodada
+- `index.html`: totais (87/175/262/210 → 88/184/272/211), abas, meta
+  tags, e o card de **10 categorias** que estavam com contagem velha —
+  Pagamentos gatilhos 10→11, Comunidades mockups 5→6, Ações cat01
+  16→18, cat02 29→37(+2), cat04 21→22(+3), cat06 3→4, cat07 11→13,
+  cat08 5→9, cat09 5→8, cat13 6→8. Agora todos os cards são gerados a
+  partir da contagem real de blocos em cada página.
+- `acoes-highlevel-cat02.html` dizia "29 ações" (tinha 37),
+  `acoes-highlevel-cat04.html` dizia 17 e 21 em lugares diferentes
+  (tinha 22), `acoes-highlevel-cat16.html` mostrava "1" no hero —
+  corrigidos junto com as adições.
+
+### 🔍 Candidatos encontrados, NÃO aplicados
+**Gatilhos nativos novos — filtros não confirmados:**
+- **User Signup** (Client Portal) — lançado ~16/11/2026; o changelog
+  não lista filtros. [Changelog](https://ideas.gohighlevel.com/changelog/introducing-user-signup-workflow-trigger-for-client-portal)
+- **Client Portal File Uploaded** — dispara no upload em Shared
+  Documents; sem filtros documentados. [Changelog](https://ideas.gohighlevel.com/changelog/workflow-trigger-for-file-uploads-via-client-portal)
+- Os dois, mais o **User Login** (`guia-highlevel-cat06.html` G12),
+  agora ficam numa categoria própria **Client Portal** no seletor de
+  gatilhos — o guia ainda mostra User Login em Cursos.
+  [Changelog](https://ideas.gohighlevel.com/changelog/client-portal-user-login-workflow-trigger-now-supports-the-new-client-portal-exp)
+- **Association Created** — associado + filtro de association label;
+  ainda exige ativar em **Labs**. [Changelog](https://ideas.gohighlevel.com/changelog/association-created-trigger-start-workflows-when-crm-records-are-linked)
+- **Click to WhatsApp Ads & Facebook Page CTA** — fontes divergem nos
+  filtros (Ad ID / Post ID / URL vs. + Headline / Source Type).
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005602-workflow-trigger-click-to-whatsapp-ads-facebook-page-cta)
+- **Viewed Product / Add to Cart** (Ecommerce Stores) — anunciados no
+  LevelUp Day 2026 com filtros por produto, valor do carrinho e
+  duração; nomes exatos dos gatilhos não confirmados.
+  [Blog oficial](https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements)
+
+**Integrações de terceiros — fora do escopo "só nativo":** Typeform,
+Calendly, HubSpot, Basecamp, Browse AI, Manus, Monday.com, Jira, Linear,
+Housecall Pro, Apify (pendentes das rodadas anteriores), mais gatilhos
+de Google Sheets e Slack citados no LevelUp Day. Seguem sem aplicar.
+
+**Pendências antigas sem mudança:** rename do Slack
+(`acoes-highlevel-cat02.html` A3), Badge Issued / Issue Badge.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

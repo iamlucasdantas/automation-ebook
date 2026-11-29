@@ -10,6 +10,38 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-11-29 — Content
+**Checagem de novidades nativas: +9 ações, contadores da home ressincronizados**
+
+Rotina automática comparou o guia contra o changelog e o blog oficiais
+da HighLevel em busca de itens nativos lançados desde 2026-09-14.
+Detalhe completo em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-29--checagem-de-novidades-nativas).
+
+- **+9 ações nativas**: Router, Loop e A/B Test
+  (`acoes-highlevel-cat04.html` A23–A25); AI Video Generation e AI
+  Analyze Video (`acoes-highlevel-cat05.html` A11–A12); Add Internal
+  Comment e WhatsApp Typing Indicator (`acoes-highlevel-cat02.html`
+  A38–A39); Find Object Record e Find Company
+  (`acoes-highlevel-cat16.html` A10–A11). Todas com descrição, casos de
+  uso e painel de configuração; nenhuma com mockup interativo.
+- **Nenhum gatilho novo aplicado.** User Signup, Client Portal File
+  Uploaded, Association Created (Labs), Click to WhatsApp Ads e Viewed
+  Product / Add to Cart foram encontrados, mas sem filtros confirmados
+  — ficaram como candidatos no AUDIT.md.
+- **Leitura indireta**: `help.gohighlevel.com` e
+  `ideas.gohighlevel.com` seguem bloqueados neste ambiente; tudo veio
+  de WebSearch. Alguns rótulos de campo (Router, A/B Test, Internal
+  Comment) precisam de conferência na UI real — lista no AUDIT.md.
+- 🐛 **Drift da home corrigido**: `index.html` dizia 87 gatilhos / 175
+  ações / 262 painéis, mas o guia já tinha 88 gatilhos (Estimate, PR
+  #22) e 10 cards de categoria estavam com contagem velha. Tudo
+  regenerado a partir da contagem real das páginas.
+- Totais: **88 gatilhos + 184 ações = 272 painéis**, 211 mockups.
+  "Última atualização" → 29 de novembro de 2026. `search-index.json` e
+  `AUDIT-TABLE.md` regenerados; `auto-refine.py --check` sem drift;
+  `validate-mockups.js` confirma as 30 páginas OK.
+
 ## 2026-09-14 — Content
 **Reconcile Mistral AI removal with concurrent OpenRouter addition**
 
