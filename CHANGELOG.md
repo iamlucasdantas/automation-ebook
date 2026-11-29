@@ -35,7 +35,7 @@ Detalhe completo em
   Comment) precisam de conferência na UI real — lista no AUDIT.md.
 - 🐛 **Drift da home corrigido**: `index.html` dizia 87 gatilhos / 175
   ações / 262 painéis, mas o guia já tinha 88 gatilhos (Estimate, PR
-  #22) e 10 cards de categoria estavam com contagem velha. Tudo
+  #22) e 12 cards de categoria estavam com contagem velha. Tudo
   regenerado a partir da contagem real das páginas.
 - Totais: **88 gatilhos + 184 ações = 272 painéis**, 211 mockups.
   "Última atualização" → 29 de novembro de 2026. `search-index.json` e

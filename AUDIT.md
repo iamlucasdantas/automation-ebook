@@ -475,7 +475,7 @@ changelog e não o texto exato do painel:
 
 ### 🐛 Drift corrigido nesta rodada
 - `index.html`: totais (87/175/262/210 → 88/184/272/211), abas, meta
-  tags, e o card de **10 categorias** que estavam com contagem velha —
+  tags, e os cards de **12 categorias** que estavam com contagem velha —
   Pagamentos gatilhos 10→11, Comunidades mockups 5→6, Ações cat01
   16→18, cat02 29→37(+2), cat04 21→22(+3), cat06 3→4, cat07 11→13,
   cat08 5→9, cat09 5→8, cat13 6→8. Agora todos os cards são gerados a
