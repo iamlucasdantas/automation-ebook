@@ -958,6 +958,62 @@ gravada em `claude/friendly-meitner-ol2tsv`. Nada disso está na `main`:
 o site publicado continua em 87 gatilhos + 175 ações. O PR #23 aberto
 aponta pra uma branch que parou em 13/11.
 
+## 🆕 Rodada 2026-11-30 — Checagem de novidades nativas
+
+Comparação do guia (104 gatilhos + 187 ações = 291 painéis) contra o
+changelog oficial da HighLevel. `ideas.gohighlevel.com` e
+`help.gohighlevel.com` continuam bloqueados pra acesso direto neste
+ambiente — a verificação foi feita via WebSearch, que devolve resumos
+dessas páginas. Nada foi conferido dentro do Workflow Builder.
+
+### ✅ Itens novos
+
+Nenhum. A busca não devolveu gatilho ou ação nova do Workflow Builder
+datada de 26 a 30/11.
+
+Totais mantidos: **104 gatilhos + 187 ações = 291 painéis** · **211** mockups.
+
+### ✅ Aplicado nesta rodada (enhancement a itens já existentes)
+
+- **Send Email** (`acoes-highlevel-cat02.html` A1) —
+  [Introducing email action in company and custom object workflows](https://ideas.gohighlevel.com/changelog/introducing-email-action-in-company-and-custom-object-workflows).
+  Ativar em Settings → Labs; destinatários por association label (todos
+  os associados / o mais antigo / o mais recente); até 10 labels por
+  ação; contato em mais de um label recebe um email só.
+- **Send SMS** (`acoes-highlevel-cat02.html` A2) —
+  [Send SMS Action for Custom Object & Company Workflows](https://ideas.gohighlevel.com/changelog/send-sms-action-for-custom-object-company-workflows).
+  Ativar em Labs; destinatários por relationship label (todos / mais
+  recente / mais antigo); Primary Company + outro label = todos os
+  associados; um SMS por contato por execução; Statistics mostra quem
+  recebeu.
+  - ⚠ Nenhuma das duas entradas veio com data de publicação confiável
+    (um comentário aponta 30/07/2026 pra de email). Entraram como nota
+    porque ainda não estavam no guia, não porque sejam desta semana.
+  - ⚠ São recursos de Labs: conferir no builder se já aparecem na conta.
+
+### 🔍 Candidatos NÃO aplicados
+
+- **Meeting Starting Soon / Meeting Ended** *(novo achado)* —
+  [Introducing Meeting Triggers in Managed Agents](https://ideas.gohighlevel.com/changelog/introducing-meeting-triggers-in-managed-agents)
+  (~25/11/2026). São gatilhos de Managed Agents (AI Agents → Agent
+  Studio → Managed Agents), de 5 min a 24 h antes da reunião e até 24 h
+  depois do fim agendado. Não aparecem no Workflow Builder, então ficam
+  fora do guia.
+- **Fathom** (ações e gatilhos em Workflows) — integração de terceiros,
+  fora do escopo.
+- Sem mudança nos anteriores: Inbound Webhook com ações sugeridas,
+  5 gatilhos do Slack, Register for Ticketed Event / Register for RSVP
+  Event, Payment Failed, Form Partially Completed.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-ol2tsv` (rodada de 26/11) e
+gravada em `claude/friendly-meitner-atewzr`. As branches das rodadas de
+18, 22, 23, 24 e 29/11 (que recomeçaram da `main`) foram comparadas item
+a item pelo nome em inglês: nenhuma tem gatilho ou ação que falte aqui.
+Nada disso está na `main`: o site publicado continua em 87 gatilhos +
+175 ações. O PR #23 aberto aponta pra uma branch que parou em 13/11.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

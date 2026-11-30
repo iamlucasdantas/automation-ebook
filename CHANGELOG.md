@@ -10,6 +10,33 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-11-30 — Content
+**Rodada 2026-11-30: nenhum gatilho ou ação nova; Send Email e Send SMS em workflows de Company / Custom Object (291 painéis, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-30--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativa nova** do Workflow Builder desde a
+  rodada de 26/11.
+- **Atualização em ações existentes (só texto):** **Send Email** (A1) e
+  **Send SMS** (A2) · `acoes-highlevel-cat02.html` — nota sobre o uso em
+  workflows de Company e de Custom Object (recurso de Labs; destinatários
+  por association / relationship label). Fontes:
+  [email](https://ideas.gohighlevel.com/changelog/introducing-email-action-in-company-and-custom-object-workflows)
+  e [SMS](https://ideas.gohighlevel.com/changelog/send-sms-action-for-custom-object-company-workflows).
+- **Fora do escopo, não aplicado:** "Meeting Starting Soon" e "Meeting
+  Ended" (changelog de ~25/11) são gatilhos de **Managed Agents** no
+  Agent Studio, não do Workflow Builder.
+- `index.html`: contagens conferidas e mantidas — **104 gatilhos** ·
+  **187 ações** · **291 painéis** · 211 mockups; "Última atualização:
+  30 de novembro de 2026".
+- Base: `claude/friendly-meitner-ol2tsv` (rodada de 26/11). Gravada em
+  `claude/friendly-meitner-atewzr`. As rodadas de 22–24/11 e 29/11, que
+  tinham recomeçado da `main`, foram conferidas: não têm nenhum item que
+  falte nesta linha.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
 ## 2026-11-26 — Content
 **Rodada 2026-11-26: nenhum gatilho ou ação nova; notas de Project Management em 4 itens de Tarefa (291 painéis, sem mudança)**
 
