@@ -10,6 +10,40 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-01 — Content
+**Rodada 2026-12-01: +3 gatilhos nativos (Service Booking, Rental Booking, Google Lead Form Submitted), Declined em Documents & Contracts (291 → 294)**
+
+Checagem do guia contra o changelog e a lista oficial de gatilhos da
+HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-01--checagem-de-novidades-nativas).
+
+- **Nenhuma entrada nova de workflow no changelog** desde 30/11. Os 3
+  itens abaixo não são lançamentos desta semana: estão na
+  [lista oficial de gatilhos](https://help.gohighlevel.com/support/solutions/articles/155000002292-a-list-of-workflow-triggers)
+  e nunca tinham entrado no guia.
+- **Novo gatilho:** **Reserva de Serviço (Service Booking)** ·
+  `guia-highlevel-cat03.html` G5. Filtros: Appointment Status, Created
+  By / Modified By, Has Tag, In Service, In Service Category, In Service
+  Location. Fonte: [artigo oficial](https://help.gohighlevel.com/support/solutions/articles/155000006140-workflow-trigger-service-booking-services-v2-).
+- **Novo gatilho:** **Reserva de Locação (Rental Booking)** ·
+  `guia-highlevel-cat03.html` G6. A fonte oficial não lista os filtros;
+  o painel entrou sem nenhum.
+- **Novo gatilho:** **Formulário de Lead do Google Enviado (Google Lead
+  Form Submitted)** · `guia-highlevel-cat02.html` G23. Filtros: Ad
+  Account, Lead Form. Fonte: [artigo oficial](https://help.gohighlevel.com/support/solutions/articles/155000006989-google-lead-ads-integration).
+  Os três entram sem mockup animado.
+- **Atualização em gatilho existente (só texto):** **Documents &
+  Contracts** · `guia-highlevel-cat07.html` G6 — o status **Declined**
+  já estava no painel e agora aparece também na descrição e na tabela de
+  filtros ([fonte](https://help.gohighlevel.com/support/solutions/articles/155000006304-capture-feedback-and-automate-follow-ups-with-decline-documents-feature)).
+- `index.html`: **107 gatilhos** · **187 ações** · **294 painéis** ·
+  211 mockups; cards de Eventos (23) e Compromissos (6); "Última
+  atualização: 1 de dezembro de 2026".
+- Base: `claude/friendly-meitner-atewzr` (rodada de 30/11). Gravada em
+  `claude/friendly-meitner-c1ostm`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
 ## 2026-11-30 — Content
 **Rodada 2026-11-30: nenhum gatilho ou ação nova; Send Email e Send SMS em workflows de Company / Custom Object (291 painéis, sem mudança)**
 

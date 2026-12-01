@@ -1014,6 +1014,73 @@ a item pelo nome em inglês: nenhuma tem gatilho ou ação que falte aqui.
 Nada disso está na `main`: o site publicado continua em 87 gatilhos +
 175 ações. O PR #23 aberto aponta pra uma branch que parou em 13/11.
 
+## 🆕 Rodada 2026-12-01 — Checagem de novidades nativas
+
+Comparação do guia (104 gatilhos + 187 ações = 291 painéis) contra o
+changelog oficial e a lista oficial de gatilhos/ações da HighLevel.
+`ideas.gohighlevel.com` e `help.gohighlevel.com` continuam bloqueados
+pra acesso direto neste ambiente — a verificação foi feita via
+WebSearch, que devolve resumos dessas páginas. Nada foi conferido dentro
+do Workflow Builder.
+
+### ✅ Aplicados — 3 gatilhos
+
+A busca não devolveu entrada nova de workflow no changelog datada de
+30/11 ou 01/12. Os três gatilhos abaixo são antigos: constam na
+[lista oficial de gatilhos](https://help.gohighlevel.com/support/solutions/articles/155000002292-a-list-of-workflow-triggers)
+e nunca tinham sido comparados com o guia.
+
+- **Service Booking** (`guia-highlevel-cat03.html` G5) —
+  [Service Booking Workflow Trigger (Services v2)](https://help.gohighlevel.com/support/solutions/articles/155000006140-workflow-trigger-service-booking-services-v2-).
+  Dispara na criação ou atualização de uma reserva, uma vez por reserva.
+  Filtros: Appointment Status, Created By / Modified By, Has Tag, In
+  Service, In Service Category, In Service Location. Só aparece com
+  Services (v2) ativo. Order Submitted não dispara pra pedidos de
+  reserva de serviço sem o filtro Order Source = Calendar.
+- **Rental Booking** (`guia-highlevel-cat03.html` G6) — lista oficial,
+  categoria Appointments: "Fires when a rental reservation is booked".
+  - ⚠ Não há artigo dedicado e os filtros não estão documentados. O
+    painel entrou só com Workflow Trigger Name. Conferir no builder.
+- **Google Lead Form Submitted** (`guia-highlevel-cat02.html` G23) —
+  [Google Lead Ads Integration](https://help.gohighlevel.com/support/solutions/articles/155000006989-google-lead-ads-integration)
+  e lista oficial (categoria Google Ads). Filtros: Ad Account, Lead Form.
+  - ⚠ No builder ele fica na categoria Google Ads; no guia entrou em
+    Eventos, junto dos gatilhos de Facebook/TikTok/LinkedIn Lead Form.
+
+Os três entram sem mockup animado. Totais: **107 gatilhos + 187 ações =
+294 painéis** · **211** mockups.
+
+### ✅ Aplicado nesta rodada (enhancement a item já existente)
+
+- **Documents & Contracts** (`guia-highlevel-cat07.html` G6) — status
+  **Declined** adicionado à descrição e à tabela de filtros (o painel já
+  tinha). Fonte: [Decline Documents](https://help.gohighlevel.com/support/solutions/articles/155000006304-capture-feedback-and-automate-follow-ups-with-decline-documents-feature).
+  O artigo do gatilho foi modificado em 30/11/2026.
+
+### 🔍 Candidatos NÃO aplicados
+
+- **Abandoned Checkout** *(novo achado)* — a lista oficial usa esse nome
+  em Ecommerce Stores; o guia tem "Abandoned Cart" (cat08). Pode ser
+  rename; a lista também cita "Shopify Abandoned Cart (Deprecating
+  Soon)". Precisa de conferência no builder.
+- **Call Details** *(novo achado)* — a lista oficial usa esse nome em
+  Events; o guia tem "Call Status" (cat02 G2). Mesmo caso.
+- **Send Invoice** — a lista oficial de ações tem "Send Invoice" em
+  Payments; o guia segue com "Create Invoice" (cat08 A1), pendência já
+  registrada.
+- Sem mudança nos anteriores: Meeting Starting Soon / Meeting Ended
+  (Managed Agents), Inbound Webhook com ações sugeridas, 5 gatilhos do
+  Slack, Register for Ticketed Event / Register for RSVP Event, Payment
+  Failed, Form Partially Completed. Integrações de terceiros seguem fora
+  do escopo.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-atewzr` (rodada de 30/11) e
+gravada em `claude/friendly-meitner-c1ostm`. Nada disso está na `main`:
+o site publicado continua em 87 gatilhos + 175 ações. O PR #23 aberto
+aponta pra uma branch que parou em 13/11.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

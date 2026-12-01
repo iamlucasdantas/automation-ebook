@@ -10,7 +10,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 32 | 53 | 19 | **104** |
+| Gatilhos | 32 | 53 | 22 | **107** |
 | Ações | 40 | 89 | 58 | **187** |
 
 
@@ -60,6 +60,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g20 | [Email Recebido](guia-highlevel-cat02.html#g20) | Inbound Email | 3 | 2/6 | 🟡 | [ ] | |
 | g21 | [Usuário Respondeu](guia-highlevel-cat02.html#g21) | User Replied | 3 | 3/6 | 🟡 | [ ] | |
 | g22 | [AI Studio — Formulário Enviado](guia-highlevel-cat02.html#g22) | AI Studio Form Submitted | 3 | 2/6 | 🟡 | [ ] | |
+| g23 | [Formulário de Lead do Google Enviado](guia-highlevel-cat02.html#g23) | Google Lead Form Submitted | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT03 · Agendamentos
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -68,6 +69,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g2 | [Contato Marcou Agendamento](guia-highlevel-cat03.html#g2) | Customer Booked Appointment | 4 | 4/6 | 🟢 | [ ] | |
 | g3 | [Inscrição em Evento](guia-highlevel-cat03.html#g3) | Event Registration | 0 | 2/6 | 🔴 | [ ] | |
 | g4 | [Check-in em Evento](guia-highlevel-cat03.html#g4) | Event Checked In | 0 | 2/6 | 🔴 | [ ] | |
+| g5 | [Reserva de Serviço](guia-highlevel-cat03.html#g5) | Service Booking | 0 | 2/6 | 🔴 | [ ] | |
+| g6 | [Reserva de Locação](guia-highlevel-cat03.html#g6) | Rental Booking | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT04 · Ciclo de Vida
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

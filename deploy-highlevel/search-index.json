@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 291,
+  "total": 294,
   "items": [
     {
       "id": "g1",
@@ -527,6 +527,20 @@
       "href": "guia-highlevel-cat02.html#g22"
     },
     {
+      "id": "g23",
+      "type": "Gatilho",
+      "name": "Formulário de Lead do Google Enviado",
+      "en": "Google Lead Form Submitted",
+      "category": "Lead Ads",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando o HighLevel recebe o envio de um formulário de lead do Google Ads (Google Lead Form). É o equivalente, pro Google, dos gatilhos de Facebook, TikTok e LinkedIn Lead Form: o lead preenche o formulário dentro do próprio anúncio e já entra no workflow.",
+      "keywords": "google lead form submitted formulário de lead google ads anúncio",
+      "href": "guia-highlevel-cat02.html#g23"
+    },
+    {
       "id": "g1",
       "type": "Gatilho",
       "name": "Status de Compromisso",
@@ -583,6 +597,34 @@
       "description": "Dispara quando um participante faz check-in num evento do módulo Events do HighLevel — ou seja, quando a presença dele é registrada na entrada. É o par do gatilho Inscrição em Evento: aquele cobre quem se inscreveu, este cobre quem de fato apareceu.",
       "keywords": "check-in em evento event checked in events presença checkin participante",
       "href": "guia-highlevel-cat03.html#g4"
+    },
+    {
+      "id": "g5",
+      "type": "Gatilho",
+      "name": "Reserva de Serviço",
+      "en": "Service Booking",
+      "category": "Services (v2)",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando uma reserva de serviço (Service Booking) é criada ou atualizada no módulo Services (v2). Uma reserva pode juntar vários serviços e compromissos — o gatilho roda uma vez por reserva, não uma vez por serviço.",
+      "keywords": "reserva de serviço service booking services v2 serviços agendamento",
+      "href": "guia-highlevel-cat03.html#g5"
+    },
+    {
+      "id": "g6",
+      "type": "Gatilho",
+      "name": "Reserva de Locação",
+      "en": "Rental Booking",
+      "category": "Rentals",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando uma reserva de locação é feita no módulo Rentals do HighLevel — o módulo de reservas de vários dias (equipamentos, espaços, veículos, imóveis de temporada).",
+      "keywords": "reserva de locação rental booking rentals aluguel locação",
+      "href": "guia-highlevel-cat03.html#g6"
     },
     {
       "id": "g1",
@@ -987,7 +1029,7 @@
         "Tempo real",
         "Contratos"
       ],
-      "description": "Dispara em mudanças de status de documentos/contratos — enviados, visualizados, assinados, completados.",
+      "description": "Dispara em mudanças de status de documentos/contratos — enviados, visualizados, assinados, completados ou recusados (Declined).",
       "keywords": "documentos e contratos documents & contracts",
       "href": "guia-highlevel-cat07.html#g6"
     },

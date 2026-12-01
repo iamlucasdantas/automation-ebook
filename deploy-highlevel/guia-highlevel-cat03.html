@@ -2384,6 +2384,8 @@
     <a href="#g2" class="side-link"><span class="side-num">02</span>Contato Marcou Agendamento</a>
     <a href="#g3" class="side-link"><span class="side-num">03</span>Inscrição em Evento</a>
     <a href="#g4" class="side-link"><span class="side-num">04</span>Check-in em Evento</a>
+    <a href="#g5" class="side-link"><span class="side-num">05</span>Reserva de Serviço</a>
+    <a href="#g6" class="side-link"><span class="side-num">06</span>Reserva de Locação</a>
   </nav>
 
   <!-- CTA-FIXO -->
@@ -2409,15 +2411,15 @@
   <span class="hero-tag">Parte 1 · Gatilhos · Categoria 03/12</span>
   <h1 class="hero-title">Todo <em>agendamento</em> é uma oportunidade de automação.</h1>
   <p class="hero-desc">
-    A categoria Compromissos cobre tudo que acontece com calendários no HighLevel — quando o cliente marca, quando confirma, quando cancela, quando reagenda. São 4 gatilhos: dois cobrem praticamente todo o ciclo de vida de um agendamento, e outros dois cobrem inscrição e check-in no módulo Events.
+    A categoria Compromissos cobre tudo que acontece com calendários no HighLevel — quando o cliente marca, quando confirma, quando cancela, quando reagenda. São 6 gatilhos: dois cobrem praticamente todo o ciclo de vida de um agendamento, dois cobrem inscrição e check-in no módulo Events, e dois cobrem reservas de serviço (Services v2) e de locação (Rentals).
   </p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">4</span>
+      <span class="hero-stat-num">6</span>
       <span class="hero-stat-label">Gatilhos cobertos</span>
     </div>
     <div class="hero-stat">
-      <span class="hero-stat-num">10+</span>
+      <span class="hero-stat-num">16+</span>
       <span class="hero-stat-label">Filtros explicados</span>
     </div>
     <div class="hero-stat">
@@ -3285,6 +3287,244 @@
 
 </div>
 
+<div class="trigger-block" id="g5" data-name="reserva de serviço service booking services v2 serviços agendamento">
+  <div class="trigger-head">
+    <div class="trigger-num">05</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Services (v2)</div>
+      <h2 class="trigger-name">Reserva de Serviço</h2>
+      <div class="trigger-en">Service Booking</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando uma <strong>reserva de serviço</strong> (Service Booking) é criada ou atualizada no módulo <strong>Services (v2)</strong>. Uma reserva pode juntar vários serviços e compromissos — o gatilho roda <strong>uma vez por reserva</strong>, não uma vez por serviço.</p>
+      <p>O gatilho só aparece na lista se o <strong>Services (v2)</strong> estiver ativado na subconta. Atenção ao par com pagamentos: o gatilho <strong>Order Submitted</strong> não dispara pra pedidos criados por reserva de serviço, a menos que você adicione o filtro <em>Order Source = Calendar</em> nele.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case">
+  <div class="use-case-label">Caso 01</div>
+  <div class="use-case-title">Confirmação da reserva</div>
+  <div class="use-case-desc">Reserva criada → WhatsApp/email com os serviços, data e endereço da unidade.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 02</div>
+  <div class="use-case-title">Fluxo por categoria</div>
+  <div class="use-case-desc">Reserva na categoria "Estética" → instruções de preparo específicas daquele tipo de serviço.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 03</div>
+  <div class="use-case-title">No-show e cancelamento</div>
+  <div class="use-case-desc">Status da reserva muda pra No Show ou Cancelled → follow-up pra remarcar.</div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid"><div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Status do Compromisso</div>
+    <div class="filter-en">Appointment Status</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo status da reserva.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Separa confirmação, cancelamento e no-show em fluxos diferentes.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Criado por / Modificado por</div>
+    <div class="filter-en">Created By / Modified By</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Quem criou ou alterou a reserva.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Distingue reserva feita pelo cliente da feita pela equipe.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Tem Tag</div>
+    <div class="filter-en">Has Tag</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Só dispara se o contato tiver a tag escolhida.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Segmenta por perfil de cliente (VIP, primeira visita).</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">No Serviço</div>
+    <div class="filter-en">In Service</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a um serviço específico.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Mensagens próprias pra cada serviço.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Na Categoria de Serviço</div>
+    <div class="filter-en">In Service Category</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a uma categoria de serviços.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Um fluxo por linha de serviço, sem listar serviço por serviço.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">No Local do Serviço</div>
+    <div class="filter-en">In Service Location</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a uma unidade/local.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Operações com várias unidades mandam endereço e equipe certos.</div>
+  </div>
+</div>
+</div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — TRIGGER G5 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é o painel lateral que abre no HighLevel quando você seleciona o gatilho. Só aparecem aqui os campos confirmados na fonte oficial — os valores são exemplos.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> Sem filtro, dispara em <strong>toda</strong> criação ou atualização de reserva — use <strong>Appointment Status</strong> pra não repetir mensagens.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>Service Booking</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+      <div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Service Booking" readonly></div>
+
+      <div class="hl-section-head">Filters</div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Appointment Status</div><div class="hl-dropdown has-value">Confirmed</div><div class="hl-conditional"><div class="hl-conditional-note">Status da reserva que inicia o workflow</div></div></div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">In Service Category</div><div class="hl-dropdown has-value">Estética Facial</div><div class="hl-conditional"><div class="hl-conditional-note">Categorias cadastradas no Services (v2)</div></div></div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">In Service Location</div><div class="hl-dropdown has-value">Unidade Centro</div><div class="hl-conditional"><div class="hl-conditional-note">Locais cadastrados no Services (v2)</div></div></div>
+
+      <button class="hl-add-filter">+ Add Filters</button>
+    </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando uma reserva de serviço (Services v2) é criada ou atualizada — uma vez por reserva. <a href="https://help.gohighlevel.com/support/solutions/articles/155000006140-workflow-trigger-service-booking-services-v2-" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Doc oficial</a></strong>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="trigger-block" id="g6" data-name="reserva de locação rental booking rentals aluguel locação">
+  <div class="trigger-head">
+    <div class="trigger-num">06</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Rentals</div>
+      <h2 class="trigger-name">Reserva de Locação</h2>
+      <div class="trigger-en">Rental Booking</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando uma <strong>reserva de locação</strong> é feita no módulo <strong>Rentals</strong> do HighLevel — o módulo de reservas de vários dias (equipamentos, espaços, veículos, imóveis de temporada).</p>
+      <p>A lista oficial de gatilhos descreve o Rental Booking assim: <em>"Fires when a rental reservation is booked"</em>. Ele fica na categoria <strong>Appointments</strong> do seletor de gatilhos, ao lado do Service Booking.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case">
+  <div class="use-case-label">Caso 01</div>
+  <div class="use-case-title">Confirmação da locação</div>
+  <div class="use-case-desc">Reserva feita → mensagem com período, item reservado e instruções de retirada.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 02</div>
+  <div class="use-case-title">Contrato e caução</div>
+  <div class="use-case-desc">Reserva feita → envia o contrato de locação pra assinatura e o link de pagamento.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 03</div>
+  <div class="use-case-title">Aviso pra equipe</div>
+  <div class="use-case-desc">Reserva feita → notificação interna pra separar e preparar o item.</div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="tblock-content">
+      <p>A fonte oficial confirma o gatilho e o que ele faz, mas <strong>não lista os filtros</strong>. Pra não inventar campo, o guia não mostra nenhum aqui — abra o gatilho no Workflow Builder e clique em <strong>+ Add Filters</strong> pra ver os que a sua conta oferece.</p>
+    </div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — TRIGGER G6 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é o painel lateral que abre no HighLevel quando você seleciona o gatilho. Só aparecem aqui os campos confirmados na fonte oficial — os valores são exemplos.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> A reserva de locação entra no workflow assim que é feita.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>Rental Booking</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+      <div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Rental Booking" readonly></div>
+
+      <div class="hl-section-head">Filters</div>
+
+
+      <button class="hl-add-filter">+ Add Filters</button>
+    </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando uma reserva de locação (Rentals) é feita. <a href="https://help.gohighlevel.com/support/solutions/articles/155000002292-a-list-of-workflow-triggers" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Doc oficial</a></strong>
+      </div>
+    </div>
+  </div>
+
+</div>
+
 <!-- ═══════════════════════════════════════════════════════════════════════
      RODAPÉ
      ═══════════════════════════════════════════════════════════════════════ -->
@@ -3304,7 +3544,7 @@
 
   <div class="footer-top">
     <h3>Categoria 03 completa.</h3>
-    <p>4 gatilhos cobrindo todo o ciclo de vida de um compromisso — do booking ao no-show, passando por cancelamento e reagendamento — mais inscrição e check-in em eventos.</p>
+    <p>6 gatilhos cobrindo todo o ciclo de vida de um compromisso — do booking ao no-show, passando por cancelamento e reagendamento — mais inscrição e check-in em eventos e reservas de serviço e de locação.</p>
   </div>
 
   <div class="footer-main-cta">
