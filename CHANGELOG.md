@@ -10,6 +10,38 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-02 — Content
+**Checagem de novidades nativas: +8 ações, +1 gatilho, 4 itens atualizados**
+
+Rotina automática cobrindo o período desde 2026-09-14. Detalhe completo,
+fontes e ressalvas em [AUDIT.md](./AUDIT.md#-rodada-2026-12-02--checagem-de-novidades-nativas).
+As páginas oficiais da HighLevel seguem bloqueadas neste ambiente — a
+checagem usou WebSearch.
+
+- **Ações novas**: Router e Loop (`acoes-highlevel-cat04.html` A23/A24);
+  AI Image Generation, AI Video Generation e AI Analyze Video
+  (`acoes-highlevel-cat05.html` A11–A13); Add Internal Comment e WhatsApp
+  Typing Indicator (`acoes-highlevel-cat02.html` A38/A39); Invoke Managed
+  Agent (`acoes-highlevel-cat17.html` A13). Seguem o formato sem mockup
+  interativo (descrição + casos + painel de configuração).
+- **Gatilho novo**: Client Portal File Uploaded
+  (`guia-highlevel-cat06.html` G13), com mockup.
+- **Atualizados**: AI Parse Image renomeada pra **AI Analyze Image** com os
+  campos oficiais (cat05 A2); Split ganhou Distribution Type (cat04 A17);
+  notas em Custom Date Reminder (cat01 G7) e User Login (cat06 G12).
+- **Não aplicados** (ver AUDIT): Association Created, Social Planner
+  Posts, Event Registration, Product Viewed/Add to Cart, Find Company /
+  Find Object Record, e as integrações de terceiros (Jotform, Slack,
+  Google Sheets triggers etc.).
+- 🐛 **Drift corrigido**: a home ainda mostrava 87/175/262/210 (não tinha
+  sido atualizada depois do gatilho Estimate de 17/11) e vários cards de
+  categoria tinham contagem antiga; labels internos de 5 páginas e dois
+  links da side-nav do cat05 também.
+- Totais: **89 gatilhos + 183 ações = 272 painéis**, 212 mockups.
+  `index.html` com "Última atualização: 2 de dezembro de 2026";
+  `search-index.json` e `AUDIT-TABLE.md` regenerados;
+  `validate-mockups.js` confirma as 30 páginas OK.
+
 ## 2026-09-14 — Content
 **Reconcile Mistral AI removal with concurrent OpenRouter addition**
 

@@ -406,6 +406,125 @@ Nenhum campo foi inventado pra nenhum desses. Igual às rodadas
 anteriores: são integrações nativas reais, mas exigem confirmação humana
 do nome e dos campos exatos antes de virar mockup com fidelidade real.
 
+## 🆕 Rodada 2026-12-02 — Checagem de novidades nativas
+
+Rotina automática comparou o guia (88 gatilhos + 175 ações = 263 painéis,
+estado da `main` em 2026-11-17) contra o changelog oficial e a central de
+ajuda da HighLevel, cobrindo o período desde a rodada de 2026-09-14.
+`help.gohighlevel.com`, `ideas.gohighlevel.com` e `www.gohighlevel.com`
+continuam bloqueados por egress neste ambiente — a checagem leu o
+conteúdo indiretamente via WebSearch (resumos das páginas oficiais +
+roundups de terceiros pra datas). Nenhuma página oficial foi aberta
+diretamente; vale uma conferência visual no builder.
+
+### ✅ Adicionados nesta rodada (nome + campos vindos de fonte oficial)
+**Ações (+8)**
+1. **Router** (`acoes-highlevel-cat04.html` A23) — roda todos os ramos que
+   batem, em sequência; condição por ramo em "Only continue if".
+   [Changelog](https://ideas.gohighlevel.com/changelog/router-new-workflow-action)
+2. **Loop** (`acoes-highlevel-cat04.html` A24) — "Loop Over": A list of
+   items / A range of numbers; item atual em Custom values → Loop Item.
+   [Changelog](https://ideas.gohighlevel.com/changelog/loop-new-workflow-action)
+3. **AI Image Generation** (`acoes-highlevel-cat05.html` A11) — Model,
+   Quality, Prompt, até 5 Reference Images; saída Image URL.
+   [Doc](https://help.gohighlevel.com/support/solutions/articles/155000008497-workflow-action-ai-image-generation)
+4. **AI Video Generation** (`acoes-highlevel-cat05.html` A12) — Veo 3.1
+   Quality/Fast, 720p/1080p, 4/6/8s, Enhance Prompt, Generate Audio.
+   [Doc](https://help.gohighlevel.com/support/solutions/articles/155000009513-workflow-action-ai-video-generation)
+5. **AI Analyze Video** (`acoes-highlevel-cat05.html` A13) — Video URL +
+   Prompt, via Google Gemini.
+   [Doc](https://help.gohighlevel.com/support/solutions/articles/155000009515-workflow-action-ai-analyze-video)
+6. **Add Internal Comment** (`acoes-highlevel-cat02.html` A38) — comentário
+   interno na conversa, com @menções.
+   [Changelog](https://ideas.gohighlevel.com/changelog/conversations-add-internal-comments-using-workflows)
+7. **WhatsApp Typing Indicator** (`acoes-highlevel-cat02.html` A39) —
+   "digitando…" por até 25s; marca a mensagem como lida.
+   [Changelog](https://ideas.gohighlevel.com/changelog/whatsapp-typing-indicator-action-for-workflows)
+8. **Invoke Managed Agent** (`acoes-highlevel-cat17.html` A13) — exige
+   agente publicado com gatilho "Invoked from a workflow".
+   [Doc](https://help.gohighlevel.com/support/solutions/articles/155000008858-workflow-action-invoke-managed-agent)
+
+**Gatilhos (+1)**
+9. **Client Portal File Uploaded** (`guia-highlevel-cat06.html` G13) —
+   upload em Shared Documents do Client Portal.
+   [Changelog](https://ideas.gohighlevel.com/changelog/workflow-trigger-for-file-uploads-via-client-portal)
+
+### ✅ Atualizações em itens existentes (sem mudar o total)
+- **AI Parse Image → AI Analyze Image** (`acoes-highlevel-cat05.html` A2) —
+  nome e campos alinhados ao artigo oficial (Image URL, Prompt, Model,
+  Detail Auto/High/Low). ⚠ É um rename: o guia assumiu que a antiga "AI
+  Parse Image" e a "AI Analyze Image" oficial são a mesma ação. Se no
+  builder existirem as duas, me avise que eu separo.
+  [Doc](https://help.gohighlevel.com/support/solutions/articles/155000008506-workflow-action-ai-analyze-image)
+- **Split** (`acoes-highlevel-cat04.html` A17) — campo Distribution Type
+  (Random / Even / Weighted split).
+  [Changelog](https://ideas.gohighlevel.com/changelog/split-action-now-distribute-contacts-with-even-split-and-weighted-split)
+- **Custom Date Reminder** (`guia-highlevel-cat01.html` G7) — em campo de
+  data da oportunidade, usa os dados da oportunidade direto (fonte:
+  roundups de terceiros, 24/11/2026).
+- **User Login** (`guia-highlevel-cat06.html` G12) — cobre a nova
+  experiência do Client Portal.
+
+### ⚠ Pontos com menos certeza dentro do que foi aplicado
+- **WhatsApp Typing Indicator**: o nome vem do título do changelog; o
+  rótulo exato no builder e a existência de campos extras não foram
+  confirmados. O painel mostra só Action Name.
+- **Loop**: os rótulos dos campos de lista/intervalo (depois do "Loop
+  Over") não estão em fonte oficial — ficaram fora do painel.
+- **Router**: rótulo do botão de adicionar ramo não confirmado — fora do
+  painel.
+- **Client Portal File Uploaded**: nenhum filtro documentado; painel só
+  com o nome do gatilho.
+- **AI Analyze Image**: nomes dos modelos divergem entre fontes (GPT-5.6
+  Luna/Tera vs. GPT-6) — o painel não lista modelos.
+- Datas de lançamento vêm de roundups de terceiros, não do changelog.
+
+### 🔍 Candidatos encontrados, NÃO aplicados
+- **Association Created** (gatilho) — "Association created with" + filtro
+  Association label; precisa ser ligado em Labs e não há categoria de
+  gatilhos de Custom Objects no guia ainda (decisão de onde entra).
+  [Changelog](https://ideas.gohighlevel.com/changelog/association-created-trigger-start-workflows-when-crm-records-are-linked)
+- **Social Planner Posts** (gatilho) — oficial confirma Approved e
+  Published; os demais status (Approval Requested/Rejected, Scheduled,
+  Failed) e os filtros (Category, Platform, Post Type, Social Accounts,
+  Tags) só aparecem em guia de terceiros.
+  [Changelog](https://ideas.gohighlevel.com/changelog/create-workflows-with-social-planner-posts)
+- **Event Registration** (gatilho) + **Register for Ticketed Event** /
+  **Register for RSVP Event** (ações) — Events está em beta no Labs; os
+  nomes das ações só aparecem em blog de terceiros.
+  [Doc](https://help.gohighlevel.com/support/solutions/articles/155000008431-events-and-workflows-integration)
+- **Product Viewed / Add to Cart** (gatilhos de e-commerce) — nomes
+  divergem entre fontes ("Viewed Product", "Add Products To Cart").
+- **Find Company / Find Object Record** (ações, de out/2025) — nativas e
+  ausentes do guia; campos razoavelmente documentados (filtros AND,
+  Earliest/Latest, ramos found/not found). Boa candidata pra próxima
+  rodada em `acoes-highlevel-cat16.html`.
+  [Doc](https://help.gohighlevel.com/support/solutions/articles/155000006483-workflow-action-find-object-record-find-company)
+- **Opportunity Workflows** (private beta), **Test Workflow** (Labs),
+  **A/B testing de workflows**, troca de modelos pra **GPT-6** no AI
+  Agent/GPT (fonte única) — recursos do builder ou sem confirmação, não
+  são gatilho/ação novos.
+- **Integrações de terceiros** (fora do critério "só nativos" como vem
+  sendo aplicado): Jotform (2 gatilhos + 1 ação, set/2026), Slack (5
+  gatilhos novos), Google Sheets (gatilhos de linha nova/atualizada), mais
+  os pendentes de rodadas anteriores (Typeform, Calendly, HubSpot,
+  Basecamp, Browse AI, Manus, Monday.com, Jira, Linear, Housecall Pro,
+  Apify). **Badge Issued / Issue Badge**: sem novidade.
+
+### 🐛 Drift de manutenção corrigido nesta rodada
+- `index.html` não tinha sido atualizado depois do gatilho **Estimate**
+  (17/11): dizia 87 gatilhos / 262 painéis / 210 mockups quando o real
+  era 88 / 263 / 211.
+- Cards de categoria da home com contagens antigas (ex.: Comunicação
+  dizia 29 ações com 37 na página; Pagamentos 5 vs 9) — agora todos os
+  cards são recalculados a partir do `search-index.json`.
+- Labels internos de `acoes-highlevel-cat02/04/05/17.html` e
+  `guia-highlevel-cat06.html` (hero, sidebar, meta tags, rodapé) com
+  contagens antigas; side-nav do cat05 com dois links apontando pra
+  âncora errada (09 → #a8, 10 → #a9).
+
+Totais: **89 gatilhos + 183 ações = 272 painéis**, 212 mockups interativos.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:
