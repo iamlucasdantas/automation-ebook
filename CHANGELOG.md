@@ -10,6 +10,42 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-03 — Content
+**Rodada 2026-12-03: +12 gatilhos e +5 ações nativas de Loyalty & Referral (294 → 311)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-03--checagem-de-novidades-nativas).
+
+- **Novidade no changelog (01/12/2026):** o programa de fidelidade
+  passou a funcionar com Workflows — 12 gatilhos e 5 ações.
+  Fonte: [changelog oficial](https://ideas.gohighlevel.com/changelog).
+- **12 gatilhos novos** · `guia-highlevel-cat07.html` G12–G23: Loyalty
+  Customer Joined Campaign, Loyalty Points Earned, Loyalty Points Earned
+  via Purchase / Birthday / Account Creation / Referral, Loyalty Points
+  Balance Reached, Loyalty Reward Issued, Loyalty Referral Signup
+  Completed, Loyalty Referred Customer's First Purchase, Loyalty Points
+  Expiring Soon, Loyalty Points Expired.
+- **5 ações novas** · `acoes-highlevel-cat08.html` A10–A14: Add to
+  Loyalty Campaign, Adjust Loyalty Points, Remove from Loyalty Campaign,
+  Mark Loyalty Reward Redeemed, Get Loyalty Referral Link.
+- ⚠ Os quatro "Earned via …" (G14–G17) têm o nome completo inferido da
+  lista abreviada do changelog. Filtros e campos não estão detalhados na
+  fonte: os 17 painéis entraram só com o campo de nome, sem mockup
+  animado.
+- **Não aplicado:** Field Services (gatilhos e ações pra requests, jobs
+  e visits, changelog de 01/12) — a fonte não devolveu os nomes.
+  Custom Value Updated e Media Storage Folder são gatilhos de Managed
+  Agents, fora do escopo.
+- `index.html`: **119 gatilhos** · **192 ações** · **311 painéis** ·
+  211 mockups; cards de Pagamentos (23 gatilhos / 14 ações); "Última
+  atualização: 3 de dezembro de 2026".
+- 🐛 Achado, não corrigido: em 6 páginas há blocos com `</div>` sobrando
+  que jogam as entradas seguintes pra fora do `<main>` (ver AUDIT).
+- Base: `claude/friendly-meitner-c1ostm` (rodada de 01/12). Gravada em
+  `claude/friendly-meitner-ebz2pr`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
 ## 2026-12-01 — Content
 **Rodada 2026-12-01: +3 gatilhos nativos (Service Booking, Rental Booking, Google Lead Form Submitted), Declined em Documents & Contracts (291 → 294)**
 

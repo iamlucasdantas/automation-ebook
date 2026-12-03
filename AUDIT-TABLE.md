@@ -10,8 +10,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 32 | 53 | 22 | **107** |
-| Ações | 40 | 89 | 58 | **187** |
+| Gatilhos | 32 | 53 | 34 | **119** |
+| Ações | 40 | 89 | 63 | **192** |
 
 
 ## Gatilhos · 12 categorias
@@ -121,6 +121,18 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g9 | [Cupom Aplicado](guia-highlevel-cat07.html#g9) | Coupon Code Applied | 2 | 4/6 | 🟡 | [ ] | |
 | g10 | [Limite de Cupom Atingido](guia-highlevel-cat07.html#g10) | Coupon Redemption Limit Reached | 2 | 1/6 | 🟡 | [ ] | |
 | g11 | [Cupom Expirado](guia-highlevel-cat07.html#g11) | Coupon Code Expired | 2 | 2/6 | 🟡 | [ ] | |
+| g12 | [Cliente Entrou no Programa de Fidelidade](guia-highlevel-cat07.html#g12) | Loyalty Customer Joined Campaign | 0 | 1/6 | 🔴 | [ ] | |
+| g13 | [Pontos de Fidelidade Ganhos](guia-highlevel-cat07.html#g13) | Loyalty Points Earned | 0 | 1/6 | 🔴 | [ ] | |
+| g14 | [Pontos Ganhos por Compra](guia-highlevel-cat07.html#g14) | Loyalty Points Earned via Purchase | 0 | 1/6 | 🔴 | [ ] | |
+| g15 | [Pontos Ganhos por Aniversário](guia-highlevel-cat07.html#g15) | Loyalty Points Earned via Birthday | 0 | 1/6 | 🔴 | [ ] | |
+| g16 | [Pontos Ganhos por Criação de Conta](guia-highlevel-cat07.html#g16) | Loyalty Points Earned via Account Creation | 0 | 1/6 | 🔴 | [ ] | |
+| g17 | [Pontos Ganhos por Indicação](guia-highlevel-cat07.html#g17) | Loyalty Points Earned via Referral | 0 | 1/6 | 🔴 | [ ] | |
+| g18 | [Saldo de Pontos Atingido](guia-highlevel-cat07.html#g18) | Loyalty Points Balance Reached | 0 | 1/6 | 🔴 | [ ] | |
+| g19 | [Recompensa de Fidelidade Emitida](guia-highlevel-cat07.html#g19) | Loyalty Reward Issued | 0 | 1/6 | 🔴 | [ ] | |
+| g20 | [Cadastro por Indicação Concluído](guia-highlevel-cat07.html#g20) | Loyalty Referral Signup Completed | 0 | 1/6 | 🔴 | [ ] | |
+| g21 | [Primeira Compra do Cliente Indicado](guia-highlevel-cat07.html#g21) | Loyalty Referred Customer's First Purchase | 0 | 1/6 | 🔴 | [ ] | |
+| g22 | [Pontos de Fidelidade Prestes a Expirar](guia-highlevel-cat07.html#g22) | Loyalty Points Expiring Soon | 0 | 1/6 | 🔴 | [ ] | |
+| g23 | [Pontos de Fidelidade Expirados](guia-highlevel-cat07.html#g23) | Loyalty Points Expired | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT08 · Pré-compra
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -334,6 +346,11 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a7 | [Enviar Estimate](acoes-highlevel-cat08.html#a7) | Send Estimate | 0 | 3/6 | 🟡 | [ ] | |
 | a8 | [Enviar Documentos e Contratos](acoes-highlevel-cat08.html#a8) | Send Documents & Contracts | 0 | 2/6 | 🔴 | [ ] | |
 | a9 | [Enviar Invoice Recorrente](acoes-highlevel-cat08.html#a9) | Send Recurring Invoice | 0 | 2/6 | 🔴 | [ ] | |
+| a10 | [Adicionar à Campanha de Fidelidade](acoes-highlevel-cat08.html#a10) | Add to Loyalty Campaign | 0 | 1/6 | 🔴 | [ ] | |
+| a11 | [Ajustar Pontos de Fidelidade](acoes-highlevel-cat08.html#a11) | Adjust Loyalty Points | 0 | 1/6 | 🔴 | [ ] | |
+| a12 | [Remover da Campanha de Fidelidade](acoes-highlevel-cat08.html#a12) | Remove from Loyalty Campaign | 0 | 1/6 | 🔴 | [ ] | |
+| a13 | [Marcar Recompensa como Resgatada](acoes-highlevel-cat08.html#a13) | Mark Loyalty Reward Redeemed | 0 | 1/6 | 🔴 | [ ] | |
+| a14 | [Obter Link de Indicação](acoes-highlevel-cat08.html#a14) | Get Loyalty Referral Link | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT09 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

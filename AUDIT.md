@@ -1081,6 +1081,109 @@ gravada em `claude/friendly-meitner-c1ostm`. Nada disso está na `main`:
 o site publicado continua em 87 gatilhos + 175 ações. O PR #23 aberto
 aponta pra uma branch que parou em 13/11.
 
+## 🆕 Rodada 2026-12-03 — Checagem de novidades nativas
+
+Comparação do guia (107 gatilhos + 187 ações = 294 painéis, estado da
+rodada de 01/12) contra o changelog oficial da HighLevel.
+`ideas.gohighlevel.com` e `help.gohighlevel.com` continuam bloqueados
+pra acesso direto neste ambiente — a verificação foi feita via
+WebSearch, que devolve resumos dessas páginas. Nada foi conferido dentro
+do Workflow Builder.
+
+### ✅ Aplicados — 12 gatilhos + 5 ações (Loyalty & Referral)
+
+Entrada do [changelog oficial](https://ideas.gohighlevel.com/changelog)
+datada de **01/12/2026**: o programa de fidelidade passou a funcionar
+com Workflows, com **12 gatilhos e 5 ações** (achados buscando
+"loyalty" no seletor). O slug da entrada não apareceu na busca — o link
+aponta pra página geral do changelog.
+
+**Gatilhos** (`guia-highlevel-cat07.html` G12–G23):
+
+| # | Nome | Grupo no changelog |
+|---|------|--------------------|
+| G12 | Loyalty Customer Joined Campaign | Enrolment |
+| G13 | Loyalty Points Earned | Earning |
+| G14 | Loyalty Points Earned via Purchase ⚠ | Earning |
+| G15 | Loyalty Points Earned via Birthday ⚠ | Earning |
+| G16 | Loyalty Points Earned via Account Creation ⚠ | Earning |
+| G17 | Loyalty Points Earned via Referral ⚠ | Earning |
+| G18 | Loyalty Points Balance Reached | Earning |
+| G19 | Loyalty Reward Issued | Redemption |
+| G20 | Loyalty Referral Signup Completed | Referral |
+| G21 | Loyalty Referred Customer's First Purchase | Referral |
+| G22 | Loyalty Points Expiring Soon (7, 15 ou 30 dias antes) | Expiry |
+| G23 | Loyalty Points Expired | Expiry |
+
+**Ações** (`acoes-highlevel-cat08.html` A10–A14): Add to Loyalty
+Campaign, Adjust Loyalty Points, Remove from Loyalty Campaign, Mark
+Loyalty Reward Redeemed, Get Loyalty Referral Link.
+
+Ressalvas:
+
+- ⚠ **G14–G17: nome completo inferido.** O changelog lista esses quatro
+  de forma abreviada ("Earned via Purchase, Birthday, Account Creation
+  and Referral"). O guia usa "Loyalty Points Earned via …" seguindo o
+  padrão dos demais; cada página avisa isso. Conferir a grafia no
+  builder.
+- ⚠ **Filtros e campos não detalhados.** O changelog diz que os
+  gatilhos têm filtros (programa, origem, canal, pontos, valor da compra
+  e outros) e entregam custom values (pontos ganhos, novo saldo, ID do
+  pedido, código do cupom, link de indicação), sem dizer quais pertencem
+  a cada gatilho, e não lista os campos das ações. Os 17 painéis
+  entraram só com o campo de nome. Nenhum campo foi inventado.
+- ⚠ **Categoria.** Não há categoria de Fidelidade no guia; os itens
+  entraram em Pagamentos (gatilhos cat07, ações cat08). Se o builder
+  mostrar uma categoria própria, vale criar uma página separada.
+- ⚠ **Disponibilidade.** Um post anterior da HighLevel (LevelUp Day
+  2026) citava Loyalty & Rewards como beta privado; pode não estar em
+  todas as contas.
+- Pontos adicionados ou removidos manualmente não disparam workflows de
+  fidelidade (registrado em cada gatilho).
+
+Os 17 entram sem mockup animado. Totais: **119 gatilhos + 192 ações =
+311 painéis** · **211** mockups.
+
+### 🔍 Candidatos NÃO aplicados
+
+- **Field Services** *(novo achado)* — entrada do changelog de
+  01/12/2026: gatilhos e ações de workflow pra **requests, jobs e
+  visits** do módulo Field Services (disponível pra agências no plano
+  de US$ 497). A busca não devolveu o nome de nenhum gatilho ou ação.
+  Sem nomes, nada foi criado.
+- **Custom Value Updated** e **Media Storage Folder** *(novos achados,
+  01/12/2026)* — são gatilhos de **Managed Agents**, não do Workflow
+  Builder. Fora do escopo, igual a Meeting Starting Soon / Meeting
+  Ended.
+- Sem mudança nos anteriores: Abandoned Checkout, Call Details, Send
+  Invoice, Inbound Webhook com ações sugeridas, 5 gatilhos do Slack,
+  Register for Ticketed Event / Register for RSVP Event, Payment Failed,
+  Form Partially Completed. Integrações de terceiros seguem fora do
+  escopo.
+
+### 🐛 Problema de estrutura encontrado, NÃO corrigido
+
+Ao renderizar `acoes-highlevel-cat08.html`, as ações A2 em diante ficam
+fora do `<main>` (deslocadas ~150px pra esquerda em telas de 1300px,
+parte do bloco fica atrás da barra lateral). A causa é anterior a esta
+rodada e já está no site publicado: o bloco A1 tem um resto de mockup
+órfão depois do painel de configuração, com 4 `</div>` a mais. O mesmo
+padrão (bloco com `</div>` sobrando) aparece em
+`acoes-highlevel-cat01.html` (A1, A6), `acoes-highlevel-cat02.html`
+(A1, A2), `acoes-highlevel-cat04.html` (A1), `guia-highlevel-cat02.html`
+(G1) e `guia-highlevel-cat04.html` (G3). `validate-mockups.js` não pega
+isso. Corrigir exige decidir o que fazer com cada resto de mockup — não
+foi mexido nesta rodada.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-c1ostm` (rodada de 01/12) e
+gravada em `claude/friendly-meitner-ebz2pr`. A rodada de 02/12
+(`claude/friendly-meitner-0873qx`) partiu da `main` e refez itens que
+esta linha já tinha; não trouxe nada que faltasse aqui. Nada disso está
+na `main`: o site publicado continua em 87 gatilhos + 175 ações. O PR
+#23 aberto aponta pra uma branch que parou em 13/11.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

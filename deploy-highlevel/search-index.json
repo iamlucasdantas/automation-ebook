@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 294,
+  "total": 311,
   "items": [
     {
       "id": "g1",
@@ -1102,6 +1102,173 @@
       "description": "Dispara quando um cupom atinge data de expiração e se torna inativo. Avaliação é feita pelo sistema quando o momento chega.",
       "keywords": "cupom expirado coupon code expired",
       "href": "guia-highlevel-cat07.html#g11"
+    },
+    {
+      "id": "g12",
+      "type": "Gatilho",
+      "name": "Cliente Entrou no Programa de Fidelidade",
+      "en": "Loyalty Customer Joined Campaign",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente entra em uma campanha de fidelidade do módulo Loyalty & Referral do HighLevel. É o gatilho de inscrição (enrolment) do programa.",
+      "keywords": "cliente entrou no programa de fidelidade loyalty customer joined campaign fidelidade pontos inscrição enrolment referral",
+      "href": "guia-highlevel-cat07.html#g12"
+    },
+    {
+      "id": "g13",
+      "type": "Gatilho",
+      "name": "Pontos de Fidelidade Ganhos",
+      "en": "Loyalty Points Earned",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente ganha pontos no programa de fidelidade — é o gatilho geral do grupo de ganho de pontos.",
+      "keywords": "pontos de fidelidade ganhos loyalty points earned fidelidade pontuação",
+      "href": "guia-highlevel-cat07.html#g13"
+    },
+    {
+      "id": "g14",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos por Compra",
+      "en": "Loyalty Points Earned via Purchase",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente ganha pontos de fidelidade por uma compra.",
+      "keywords": "pontos ganhos por compra loyalty points earned via purchase fidelidade pedido",
+      "href": "guia-highlevel-cat07.html#g14"
+    },
+    {
+      "id": "g15",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos por Aniversário",
+      "en": "Loyalty Points Earned via Birthday",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente ganha pontos de fidelidade pelo aniversário.",
+      "keywords": "pontos ganhos por aniversário loyalty points earned via birthday fidelidade",
+      "href": "guia-highlevel-cat07.html#g15"
+    },
+    {
+      "id": "g16",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos por Criação de Conta",
+      "en": "Loyalty Points Earned via Account Creation",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente ganha pontos de fidelidade por criar a conta.",
+      "keywords": "pontos ganhos por criação de conta loyalty points earned via account creation fidelidade cadastro",
+      "href": "guia-highlevel-cat07.html#g16"
+    },
+    {
+      "id": "g17",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos por Indicação",
+      "en": "Loyalty Points Earned via Referral",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente ganha pontos de fidelidade por uma indicação.",
+      "keywords": "pontos ganhos por indicação loyalty points earned via referral fidelidade indique",
+      "href": "guia-highlevel-cat07.html#g17"
+    },
+    {
+      "id": "g18",
+      "type": "Gatilho",
+      "name": "Saldo de Pontos Atingido",
+      "en": "Loyalty Points Balance Reached",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando o saldo de pontos de um cliente atinge um valor definido.",
+      "keywords": "saldo de pontos atingido loyalty points balance reached fidelidade meta",
+      "href": "guia-highlevel-cat07.html#g18"
+    },
+    {
+      "id": "g19",
+      "type": "Gatilho",
+      "name": "Recompensa de Fidelidade Emitida",
+      "en": "Loyalty Reward Issued",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando uma recompensa é emitida pro cliente. Segundo o changelog oficial, cobre códigos de desconto online e produtos grátis na loja física.",
+      "keywords": "recompensa de fidelidade emitida loyalty reward issued fidelidade resgate cupom desconto",
+      "href": "guia-highlevel-cat07.html#g19"
+    },
+    {
+      "id": "g20",
+      "type": "Gatilho",
+      "name": "Cadastro por Indicação Concluído",
+      "en": "Loyalty Referral Signup Completed",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando uma pessoa indicada conclui o cadastro pelo link de indicação de um cliente.",
+      "keywords": "cadastro por indicação concluído loyalty referral signup completed fidelidade indicado",
+      "href": "guia-highlevel-cat07.html#g20"
+    },
+    {
+      "id": "g21",
+      "type": "Gatilho",
+      "name": "Primeira Compra do Cliente Indicado",
+      "en": "Loyalty Referred Customer's First Purchase",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente indicado faz a primeira compra.",
+      "keywords": "primeira compra do cliente indicado loyalty referred customer first purchase fidelidade indicação",
+      "href": "guia-highlevel-cat07.html#g21"
+    },
+    {
+      "id": "g22",
+      "type": "Gatilho",
+      "name": "Pontos de Fidelidade Prestes a Expirar",
+      "en": "Loyalty Points Expiring Soon",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Novo"
+      ],
+      "description": "Dispara antes de os pontos expirarem. O changelog oficial informa três antecedências: 7, 15 ou 30 dias antes da expiração.",
+      "keywords": "pontos de fidelidade prestes a expirar loyalty points expiring soon fidelidade vencimento expiração",
+      "href": "guia-highlevel-cat07.html#g22"
+    },
+    {
+      "id": "g23",
+      "type": "Gatilho",
+      "name": "Pontos de Fidelidade Expirados",
+      "en": "Loyalty Points Expired",
+      "category": "Loyalty &amp; Referral",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando os pontos de um cliente expiram.",
+      "keywords": "pontos de fidelidade expirados loyalty points expired fidelidade vencidos",
+      "href": "guia-highlevel-cat07.html#g23"
     },
     {
       "id": "g1",
@@ -3132,6 +3299,71 @@
       "description": "",
       "keywords": "enviar invoice recorrente send recurring invoice",
       "href": "acoes-highlevel-cat08.html#a9"
+    },
+    {
+      "id": "a10",
+      "type": "Ação",
+      "name": "Adicionar à Campanha de Fidelidade",
+      "en": "Add to Loyalty Campaign",
+      "category": "Ação · Loyalty &amp; Referral",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "adicionar à campanha de fidelidade add to loyalty campaign fidelidade pontos inscrever programa",
+      "href": "acoes-highlevel-cat08.html#a10"
+    },
+    {
+      "id": "a11",
+      "type": "Ação",
+      "name": "Ajustar Pontos de Fidelidade",
+      "en": "Adjust Loyalty Points",
+      "category": "Ação · Loyalty &amp; Referral",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "ajustar pontos de fidelidade adjust loyalty points fidelidade adicionar remover pontos bônus",
+      "href": "acoes-highlevel-cat08.html#a11"
+    },
+    {
+      "id": "a12",
+      "type": "Ação",
+      "name": "Remover da Campanha de Fidelidade",
+      "en": "Remove from Loyalty Campaign",
+      "category": "Ação · Loyalty &amp; Referral",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "remover da campanha de fidelidade remove from loyalty campaign fidelidade sair programa",
+      "href": "acoes-highlevel-cat08.html#a12"
+    },
+    {
+      "id": "a13",
+      "type": "Ação",
+      "name": "Marcar Recompensa como Resgatada",
+      "en": "Mark Loyalty Reward Redeemed",
+      "category": "Ação · Loyalty &amp; Referral",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "marcar recompensa como resgatada mark loyalty reward redeemed fidelidade resgate produto grátis",
+      "href": "acoes-highlevel-cat08.html#a13"
+    },
+    {
+      "id": "a14",
+      "type": "Ação",
+      "name": "Obter Link de Indicação",
+      "en": "Get Loyalty Referral Link",
+      "category": "Ação · Loyalty &amp; Referral",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "obter link de indicação get loyalty referral link fidelidade indique e ganhe referral",
+      "href": "acoes-highlevel-cat08.html#a14"
     },
     {
       "id": "a1",
