@@ -2399,6 +2399,7 @@
 <a href="#g9" class="side-link"><span class="side-num">09</span>Cupom Aplicado</a>
 <a href="#g10" class="side-link"><span class="side-num">10</span>Limite de Cupom</a>
 <a href="#g11" class="side-link"><span class="side-num">11</span>Cupom Expirado</a>
+<a href="#g24" class="side-link"><span class="side-num">24</span>Cupom Resgatado</a>
 </nav>
 <div class="side-section-label">Fidelidade e Indicação</div>
 <nav class="side-nav">
@@ -2431,8 +2432,8 @@
 <div class="hero-area">
   <span class="hero-tag">Parte 1 · Gatilhos · Categoria 07/12</span>
   <h1 class="hero-title">Tudo que envolve <em>dinheiro</em> merece automação.</h1>
-  <p class="hero-desc">Da cobrança inicial até reembolsos, passando por assinaturas, cupons, contratos e programa de fidelidade. A categoria Pagamentos tem 23 gatilhos que cobrem todo o ciclo financeiro — pra reduzir churn, acelerar recebimento e manter o fluxo de caixa saudável.</p>
-  <div class="hero-stats"><div class="hero-stat"><span class="hero-stat-num">23</span><span class="hero-stat-label">Gatilhos cobertos</span></div>
+  <p class="hero-desc">Da cobrança inicial até reembolsos, passando por assinaturas, cupons, contratos e programa de fidelidade. A categoria Pagamentos tem 24 gatilhos que cobrem todo o ciclo financeiro — pra reduzir churn, acelerar recebimento e manter o fluxo de caixa saudável.</p>
+  <div class="hero-stats"><div class="hero-stat"><span class="hero-stat-num">24</span><span class="hero-stat-label">Gatilhos cobertos</span></div>
 <div class="hero-stat"><span class="hero-stat-num">40+</span><span class="hero-stat-label">Filtros explicados</span></div>
 <div class="hero-stat"><span class="hero-stat-num">2</span><span class="hero-stat-label">Mockups interativos</span></div>
 </div>
@@ -5863,6 +5864,201 @@
     </div>
   </div>
 
+</div><div class="trigger-block" id="g24" data-name="cupom resgatado coupon code redeemed cupom usado compra concluída desconto resgate">
+  <div class="trigger-head">
+    <div class="trigger-num">24</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Cupons</div>
+      <h2 class="trigger-name">Cupom Resgatado</h2>
+      <div class="trigger-en">Coupon Code Redeemed</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando um cupom é <strong>efetivamente resgatado</strong> — ou seja, só <strong>depois que a transação é concluída</strong>. Essa é a diferença pro gatilho <a href="#g9">Cupom Aplicado (Coupon Code Applied)</a>, que dispara no momento em que o código é digitado no checkout, mesmo que a compra não seja finalizada.</p>
+      <p><strong>Atenção:</strong> sem nenhum filtro, o workflow dispara pra <strong>todo cupom resgatado em qualquer transação concluída</strong>. A doc oficial recomenda adicionar pelo menos o filtro <strong>Coupon Code</strong> ou <strong>Coupon Type</strong>. Quando o pedido usa mais de um cupom, o gatilho avalia <strong>cada cupom separadamente</strong>.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case">
+  <div class="use-case-label">Caso 01</div>
+  <div class="use-case-title">Agradecimento pós-compra</div>
+  <div class="use-case-desc">Cupom resgatado → mensagem de obrigado citando a oferta usada.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 02</div>
+  <div class="use-case-title">Atribuição de campanha</div>
+  <div class="use-case-desc">Filtro por Coupon Code → tag no contato com a campanha ou o influenciador dono do código.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 03</div>
+  <div class="use-case-title">Comissão de parceiro</div>
+  <div class="use-case-desc">Cupom de parceiro resgatado → notificação interna pra lançar a comissão.</div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid"><div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Código do Cupom</div>
+    <div class="filter-en">Coupon Code</div>
+    <div class="filter-type">recomendado</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a um ou mais códigos específicos.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Recomendado pela doc oficial — sem ele o gatilho dispara pra qualquer cupom.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Nome do Cupom</div>
+    <div class="filter-en">Coupon Name</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo nome interno do cupom.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Útil quando vários códigos pertencem à mesma campanha.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Tipo de Cupom</div>
+    <div class="filter-en">Coupon Type</div>
+    <div class="filter-type">recomendado</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo tipo de desconto do cupom.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Recomendado pela doc oficial como alternativa ao Coupon Code.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Valor do Cupom</div>
+    <div class="filter-en">Coupon Value</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo valor do desconto.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Separa descontos pequenos de descontos agressivos.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Valor do Pedido (antes do desconto)</div>
+    <div class="filter-en">Order Value (Before Discount)</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo valor do pedido antes de aplicar o desconto.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Segmenta clientes por ticket.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Coleção de Produtos</div>
+    <div class="filter-en">Product Collection</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a pedidos com produtos de uma coleção.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Fluxos diferentes por linha de produto.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Tipo de Produto</div>
+    <div class="filter-en">Product Type</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe pelo tipo de produto do pedido.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Separa produto físico, digital ou serviço.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Produto(s) no Pedido</div>
+    <div class="filter-en">Product(s) in Order</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a pedidos que contêm produtos específicos.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Sequência de pós-venda específica por produto.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Contagem de Resgates (por cupom)</div>
+    <div class="filter-en">Redemption Count (per coupon)</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pela quantidade de vezes que aquele cupom já foi resgatado.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Permite agir em marcos de uso do cupom.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Origem</div>
+    <div class="filter-en">Source</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pela origem da transação.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Separa canais de venda diferentes.</div>
+  </div>
+</div>
+</div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — TRIGGER G24 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é o painel lateral que abre no HighLevel quando você seleciona o gatilho. Só aparecem aqui os campos confirmados na fonte oficial — os valores são exemplos.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> Adicione pelo menos <strong>Coupon Code</strong> ou <strong>Coupon Type</strong> — sem filtro, dispara pra todo cupom resgatado.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>Coupon Code Redeemed</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+      <div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Coupon Code Redeemed" readonly></div>
+
+      <div class="hl-section-head">Filters</div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Coupon Code</div><input class="hl-input" placeholder="ex: BLACKFRIDAY2026"></div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Coupon Type</div><div class="hl-dropdown has-value">Percentage</div></div>
+
+
+      <button class="hl-add-filter">+ Add Filters</button>
+    </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando um cupom é resgatado numa transação concluída. <a href="https://help.gohighlevel.com/support/solutions/articles/155000005658-workflow-trigger-coupon-code-redeemed" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Doc oficial</a></strong>
+      </div>
+    </div>
+  </div>
+
 </div><!-- NAV PREV/NEXT entre categorias -->
 <nav class="cat-nav">
   <a href="guia-highlevel-cat06.html" class="cat-nav-link prev">
@@ -5878,7 +6074,7 @@
 <div class="guide-footer">
   <div class="footer-top">
     <h3>Categoria 07 completa.</h3>
-    <p>23 gatilhos de Pagamentos explicados com impacto prático e mockups visuais — incluindo os 12 do programa de fidelidade e indicação.</p>
+    <p>24 gatilhos de Pagamentos explicados com impacto prático e mockups visuais — incluindo os 12 do programa de fidelidade e indicação.</p>
   </div>
 
   <div class="footer-main-cta">

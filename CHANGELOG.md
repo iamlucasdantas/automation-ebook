@@ -10,6 +10,50 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-04 — Content
+**Rodada 2026-12-04: +2 gatilhos e +1 ação nativos (Coupon Code Redeemed, Click to WhatsApp Ads, AI Email Parser) (311 → 314)**
+
+Checagem do guia contra o changelog e as listas oficiais de gatilhos e
+ações da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-04--checagem-de-novidades-nativas).
+
+- **Nenhuma entrada nova de workflow no changelog** desde a rodada de
+  03/12. Os 3 itens abaixo não são lançamentos desta semana: estão na
+  documentação oficial e nunca tinham entrado no guia.
+- **Novo gatilho:** **Cupom Resgatado (Coupon Code Redeemed)** ·
+  `guia-highlevel-cat07.html` G24. Dispara só depois da transação
+  concluída (diferente de Coupon Code Applied). 10 filtros da doc
+  oficial: Coupon Code, Coupon Name, Coupon Type, Coupon Value, Order
+  Value (Before Discount), Product Collection, Product Type, Product(s)
+  in Order, Redemption Count (per coupon), Source.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005658-workflow-trigger-coupon-code-redeemed)
+- **Novo gatilho:** **Anúncio Click to WhatsApp (Click to WhatsApp
+  Ads)** · `guia-highlevel-cat02.html` G24. Dispara quando o cliente
+  manda mensagem a partir de um anúncio Click-to-WhatsApp ou do CTA da
+  Página do Facebook. Filtros opcionais: Ad/Post ID, URL, Headline,
+  Source Type.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005602-workflow-trigger-click-to-whatsapp-ads-facebook-page-cta)
+- **Nova ação:** **Analisador de Email com IA (AI Email Parser)** ·
+  `acoes-highlevel-cat05.html` A14. Exige o gatilho Inbound Email.
+  Campos: Email Content (Body / Full Body), About This Email, Fields to
+  Extract (templates New Lead, Order Details, Inquiry, Appointment; Add
+  Data).
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000008742-workflow-action-ai-email-parser)
+- Os 3 entram sem mockup animado, só com os campos confirmados na fonte.
+  Operadores dos filtros e tipos de dado do AI Email Parser não estão
+  na fonte e não foram inventados.
+- **Não aplicado:** Field Services (a fonte segue sem os nomes),
+  External Tracking Event, Conversation AI Trigger e Custom Trigger
+  (ver AUDIT).
+- `index.html`: **121 gatilhos** · **193 ações** · **314 painéis** ·
+  211 mockups; cards de Eventos (24 gatilhos), Pagamentos (24 gatilhos)
+  e Workflow AI (14 ações); "Última atualização: 4 de dezembro de 2026".
+- Base: `claude/friendly-meitner-ebz2pr` (rodada de 03/12). Gravada em
+  `claude/friendly-meitner-2r5oy2`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações e "Última atualização: 14 de setembro de
+  2026". O PR #23 aberto cobre só até 13/11.
+
 ## 2026-12-03 — Content
 **Rodada 2026-12-03: +12 gatilhos e +5 ações nativas de Loyalty & Referral (294 → 311)**
 

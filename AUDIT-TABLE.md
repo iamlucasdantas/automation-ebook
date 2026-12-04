@@ -10,8 +10,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 32 | 53 | 34 | **119** |
-| Ações | 40 | 89 | 63 | **192** |
+| Gatilhos | 32 | 53 | 36 | **121** |
+| Ações | 40 | 89 | 64 | **193** |
 
 
 ## Gatilhos · 12 categorias
@@ -61,6 +61,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g21 | [Usuário Respondeu](guia-highlevel-cat02.html#g21) | User Replied | 3 | 3/6 | 🟡 | [ ] | |
 | g22 | [AI Studio — Formulário Enviado](guia-highlevel-cat02.html#g22) | AI Studio Form Submitted | 3 | 2/6 | 🟡 | [ ] | |
 | g23 | [Formulário de Lead do Google Enviado](guia-highlevel-cat02.html#g23) | Google Lead Form Submitted | 0 | 2/6 | 🔴 | [ ] | |
+| g24 | [Anúncio Click to WhatsApp](guia-highlevel-cat02.html#g24) | Click to WhatsApp Ads | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT03 · Agendamentos
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -133,6 +134,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g21 | [Primeira Compra do Cliente Indicado](guia-highlevel-cat07.html#g21) | Loyalty Referred Customer's First Purchase | 0 | 1/6 | 🔴 | [ ] | |
 | g22 | [Pontos de Fidelidade Prestes a Expirar](guia-highlevel-cat07.html#g22) | Loyalty Points Expiring Soon | 0 | 1/6 | 🔴 | [ ] | |
 | g23 | [Pontos de Fidelidade Expirados](guia-highlevel-cat07.html#g23) | Loyalty Points Expired | 0 | 1/6 | 🔴 | [ ] | |
+| g24 | [Cupom Resgatado](guia-highlevel-cat07.html#g24) | Coupon Code Redeemed | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT08 · Pré-compra
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -308,6 +310,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a11 | [Geração de Imagem com IA](acoes-highlevel-cat05.html#a11) | AI Image Generation | 0 | 2/6 | 🔴 | [ ] | |
 | a12 | [Geração de Vídeo com IA](acoes-highlevel-cat05.html#a12) | AI Video Generation | 0 | 2/6 | 🔴 | [ ] | |
 | a13 | [Analisar Vídeo com IA](acoes-highlevel-cat05.html#a13) | AI Analyze Video | 0 | 1/6 | 🔴 | [ ] | |
+| a14 | [Analisador de Email com IA](acoes-highlevel-cat05.html#a14) | AI Email Parser | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT06 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

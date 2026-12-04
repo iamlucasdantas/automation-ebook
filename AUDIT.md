@@ -1184,6 +1184,93 @@ esta linha já tinha; não trouxe nada que faltasse aqui. Nada disso está
 na `main`: o site publicado continua em 87 gatilhos + 175 ações. O PR
 #23 aberto aponta pra uma branch que parou em 13/11.
 
+## 🆕 Rodada 2026-12-04 — Checagem de novidades nativas
+
+Comparação do guia (119 gatilhos + 192 ações = 311 painéis, estado da
+rodada de 03/12) contra o changelog oficial e as duas listas oficiais
+("A List of Workflow Triggers" e "A List of Workflow Actions").
+`ideas.gohighlevel.com` e `help.gohighlevel.com` continuam bloqueados
+pra acesso direto neste ambiente — a verificação foi feita via
+WebSearch, que devolve resumos dessas páginas. Nada foi conferido dentro
+do Workflow Builder.
+
+A busca não devolveu nenhuma entrada de workflow no changelog posterior
+à de Loyalty & Referral (01/12). Os itens abaixo saíram do cruzamento
+das listas oficiais com o índice do guia: já existiam na HighLevel e
+nunca tinham entrado.
+
+### ✅ Aplicados — 2 gatilhos + 1 ação
+
+1. **Gatilho — Cupom Resgatado (Coupon Code Redeemed)** ·
+   `guia-highlevel-cat07.html` G24, grupo Cupons. Dispara só depois que
+   a transação é concluída; sem filtro, dispara pra todo cupom
+   resgatado; com mais de um cupom no pedido, avalia cada um
+   separadamente. Filtros da doc: Coupon Code, Coupon Name, Coupon Type,
+   Coupon Value, Order Value (Before Discount), Product Collection,
+   Product Type, Product(s) in Order, Redemption Count (per coupon),
+   Source. [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005658-workflow-trigger-coupon-code-redeemed)
+2. **Gatilho — Anúncio Click to WhatsApp (Click to WhatsApp Ads)** ·
+   `guia-highlevel-cat02.html` G24. Dispara quando o cliente (Android ou
+   iOS) manda mensagem a partir de um anúncio Click-to-WhatsApp ou do
+   botão de CTA da Página do Facebook. Filtros opcionais: Ad/Post ID,
+   URL, Headline, Source Type. [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005602-workflow-trigger-click-to-whatsapp-ads-facebook-page-cta)
+3. **Ação — Analisador de Email com IA (AI Email Parser)** ·
+   `acoes-highlevel-cat05.html` A14. Fica em AI Actions e exige o
+   gatilho Inbound Email. Campos: Email Content (Body / Full Body ou
+   custom value), About This Email, Fields to Extract (templates New
+   Lead, Order Details, Inquiry, Appointment; nome, tipo de dado e
+   descrição por campo; botão Add Data). Não grava nada sozinha.
+   [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000008742-workflow-action-ai-email-parser)
+
+Ressalvas:
+
+- ⚠ **Grafia do Click to WhatsApp Ads.** O artigo do gatilho escreve
+  "Click to WhatsApp Ads"; a lista geral escreve "Click To WhatsApp
+  Ads". O guia usa a primeira. Conferir no builder.
+- ⚠ **Operadores e valores dos filtros** dos dois gatilhos não estão na
+  fonte; os valores do painel são exemplos. Uma segunda doc cita filtros
+  dependentes de Price/Variant no Coupon Code Redeemed, mas a tabela de
+  filtros do próprio artigo não os lista — ficaram de fora.
+- ⚠ **AI Email Parser:** a doc não lista os tipos de dado nem diz se é
+  ação Premium; nenhum dos dois foi afirmado na página. O artigo oficial
+  mistura trechos de "AI Extract Data" (parece cópia), então vale
+  conferir os rótulos no builder.
+- Os 3 entram sem mockup animado.
+
+Totais: **121 gatilhos + 193 ações = 314 painéis** · **211** mockups.
+
+### 🔍 Candidatos NÃO aplicados
+
+- **External Tracking Event** *(novo achado)* — o nome está na lista
+  oficial de gatilhos (Events), mas a doc de External Tracking descreve
+  dois gatilhos com outros nomes (Page View e Form Submission; filtros
+  Domain, Page path, External form name, UTM parameters). Sem saber qual
+  nome o builder mostra, nada foi criado.
+- **Conversation AI Trigger** *(novo achado)* — nome na lista oficial,
+  mas a única doc encontrada descreve a ação "Trigger a Workflow"
+  configurada dentro do bot de Conversation AI, não um gatilho com
+  filtros no Workflow Builder.
+- **Custom Trigger** *(novo achado)* — nome na lista oficial; é o ponto
+  de entrada de gatilhos de apps do Marketplace. Fora do escopo.
+- **Field Services** — segue sem nomes: changelog e docs confirmam
+  gatilhos e ações pra requests, jobs e visits, mas nenhuma página lista
+  os nomes; a doc de notificações diz que o suporte a workflows está
+  sendo ampliado durante o beta.
+- Sem mudança nos anteriores: Abandoned Checkout, Call Details, Send
+  Invoice, Inbound Webhook com ações sugeridas, 5 gatilhos do Slack,
+  Register for Ticketed Event / Register for RSVP Event, Payment Failed,
+  Form Partially Completed. Integrações de terceiros seguem fora do
+  escopo.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-ebz2pr` (rodada de 03/12) e
+gravada em `claude/friendly-meitner-2r5oy2`. A `main` continua no estado
+de 17/11 (87 gatilhos + 175 ações na home, que na verdade já deveria
+dizer 88 por causa do gatilho Estimate do PR #22). O PR #23 aberto
+aponta pra uma branch que parou em 13/11. O problema de `</div>`
+sobrando registrado na rodada de 03/12 continua sem correção.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

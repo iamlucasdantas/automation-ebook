@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 311,
+  "total": 314,
   "items": [
     {
       "id": "g1",
@@ -539,6 +539,20 @@
       "description": "Dispara quando o HighLevel recebe o envio de um formulário de lead do Google Ads (Google Lead Form). É o equivalente, pro Google, dos gatilhos de Facebook, TikTok e LinkedIn Lead Form: o lead preenche o formulário dentro do próprio anúncio e já entra no workflow.",
       "keywords": "google lead form submitted formulário de lead google ads anúncio",
       "href": "guia-highlevel-cat02.html#g23"
+    },
+    {
+      "id": "g24",
+      "type": "Gatilho",
+      "name": "Anúncio Click to WhatsApp",
+      "en": "Click to WhatsApp Ads",
+      "category": "Anúncios",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cliente, usando um aparelho Android ou iOS, manda mensagem pra você a partir de um anúncio Click-to-WhatsApp (Meta Ads) ou do botão de chamada pra ação (CTA) da Página do Facebook. É o jeito de saber, dentro do workflow, que aquela conversa de WhatsApp nasceu de um anúncio — e de qual.",
+      "keywords": "click to whatsapp ads anúncio clique para whatsapp ctwa facebook page cta botão página meta ads",
+      "href": "guia-highlevel-cat02.html#g24"
     },
     {
       "id": "g1",
@@ -1269,6 +1283,20 @@
       "description": "Dispara quando os pontos de um cliente expiram.",
       "keywords": "pontos de fidelidade expirados loyalty points expired fidelidade vencidos",
       "href": "guia-highlevel-cat07.html#g23"
+    },
+    {
+      "id": "g24",
+      "type": "Gatilho",
+      "name": "Cupom Resgatado",
+      "en": "Coupon Code Redeemed",
+      "category": "Cupons",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um cupom é efetivamente resgatado — ou seja, só depois que a transação é concluída. Essa é a diferença pro gatilho Cupom Aplicado (Coupon Code Applied), que dispara no momento em que o código é digitado no checkout, mesmo que a compra não seja finalizada.",
+      "keywords": "cupom resgatado coupon code redeemed cupom usado compra concluída desconto resgate",
+      "href": "guia-highlevel-cat07.html#g24"
     },
     {
       "id": "g1",
@@ -2981,6 +3009,19 @@
       "description": "Recebe a URL de um vídeo e um prompt, assiste ao vídeo (imagem e áudio) e devolve uma resposta em texto pras ações seguintes do workflow.",
       "keywords": "analisar vídeo com ia ai analyze video análise de vídeo transcrever resumir vídeo",
       "href": "acoes-highlevel-cat05.html#a13"
+    },
+    {
+      "id": "a14",
+      "type": "Ação",
+      "name": "Analisador de Email com IA",
+      "en": "AI Email Parser",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "Lê um email recebido e extrai dele os campos que você definir (nome, email, telefone, mensagem…), devolvendo cada valor pras ações seguintes do workflow. Serve pra transformar emails de notificação — lead de portal, pedido, pedido de orçamento — em dados estruturados.",
+      "keywords": "ai email parser analisador de email com ia extrair dados de email parse lead por email inbound email",
+      "href": "acoes-highlevel-cat05.html#a14"
     },
     {
       "id": "a1",
