@@ -10,6 +10,33 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-05 — Content
+**Rodada 2026-12-05: sem itens novos; 2 notas de comportamento (Transcript Generated, Transfer Call) (314, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-05--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativo novo** desde a rodada de 04/12.
+- **Transcript Gerado (Transcript Generated)** ·
+  `guia-highlevel-cat02.html` G18: nota de que o gatilho agora dispara
+  também pra chamadas feitas por um workflow.
+- **Transferir Ligação (Transfer Call)** · `acoes-highlevel-cat12.html`
+  A4: nota de que o workflow de IVR não fica mais preso em Connect Call
+  quando quem ligou desliga durante uma warm transfer.
+- Fonte das duas: pacote "Calling improvements" do changelog oficial.
+  O slug da entrada não apareceu na busca; o link aponta pra raiz do
+  changelog.
+- **Não aplicado:** Affiliate Webhooks (Beta) — são webhooks, não
+  gatilhos; WhatsApp business usernames — a fonte não diz em qual campo
+  o @handle aparece (ver AUDIT).
+- `index.html`: contagens sem mudança (**121 gatilhos** · **193 ações**
+  · **314 painéis** · 211 mockups); "Última atualização: 5 de dezembro
+  de 2026".
+- Base: `claude/friendly-meitner-2r5oy2` (rodada de 04/12). Gravada em
+  `claude/friendly-meitner-ubflxa`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue no estado de
+  17/11. O PR #23 aberto cobre só até 13/11.
+
 ## 2026-12-04 — Content
 **Rodada 2026-12-04: +2 gatilhos e +1 ação nativos (Coupon Code Redeemed, Click to WhatsApp Ads, AI Email Parser) (311 → 314)**
 

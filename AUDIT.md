@@ -1271,6 +1271,59 @@ dizer 88 por causa do gatilho Estimate do PR #22). O PR #23 aberto
 aponta pra uma branch que parou em 13/11. O problema de `</div>`
 sobrando registrado na rodada de 03/12 continua sem correção.
 
+## 🆕 Rodada 2026-12-05 — Checagem de novidades nativas
+
+Comparação do guia (121 gatilhos + 193 ações = 314 painéis, estado da
+rodada de 04/12) contra o changelog oficial. `ideas.gohighlevel.com` e
+`help.gohighlevel.com` continuam bloqueados pra acesso direto neste
+ambiente — a verificação foi feita via WebSearch, que devolve resumos
+dessas páginas. Nada foi conferido dentro do Workflow Builder.
+
+**Nenhum gatilho ou ação nativo novo** desde a rodada de 04/12. As
+entradas do changelog de 03–04/12 não criam itens no builder.
+
+### ✅ Aplicado — 2 notas de comportamento (sem mudança de contagem)
+
+Ambas vêm do pacote "Calling improvements" do changelog oficial (cobre
+22/10 a 30/11, listado junto das entradas de 04/12):
+
+1. **Transcript Gerado (Transcript Generated)** ·
+   `guia-highlevel-cat02.html` G18 — o gatilho passou a disparar também
+   pra chamadas feitas por um workflow (antes não disparava).
+2. **Transferir Ligação (Transfer Call / Connect Call)** ·
+   `acoes-highlevel-cat12.html` A4 — se quem ligou desliga durante uma
+   warm transfer, o workflow de IVR não fica mais preso na etapa
+   Connect Call.
+
+⚠ O slug exato da entrada no changelog não apareceu na busca; as duas
+notas linkam pra raiz do changelog. A data exata de publicação da
+entrada também não está confirmada.
+
+Totais sem mudança: **121 gatilhos + 193 ações = 314 painéis** ·
+**211** mockups.
+
+### 🔍 Encontrados e NÃO aplicados
+
+- **Affiliate Webhooks (Beta)** *(03/12)* — eventos Payment Failure,
+  Onboarding Pending e Cancellation Attempt pra afiliados da agência.
+  São webhooks (entram no workflow pelo Inbound Webhook já coberto),
+  não gatilhos novos no builder.
+- **WhatsApp business usernames** *(04/12)* — o @handle passa a aparecer
+  em Conversations, bulk actions e workflows. A fonte não diz em qual
+  campo de qual ação ele aparece; nada foi alterado.
+- Sem mudança nos anteriores: Field Services (a fonte segue sem os
+  nomes), External Tracking Event, Conversation AI Trigger, Custom
+  Trigger, Abandoned Checkout, Call Details, Send Invoice, 5 gatilhos
+  do Slack, Register for Ticketed Event / RSVP Event, Payment Failed,
+  Form Partially Completed. Integrações de terceiros seguem fora do
+  escopo.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-2r5oy2` (rodada de 04/12) e
+gravada em `claude/friendly-meitner-ubflxa`. A `main` continua no estado
+de 17/11; o PR #23 aberto aponta pra uma branch que parou em 13/11.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:
