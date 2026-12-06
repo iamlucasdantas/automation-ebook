@@ -1324,6 +1324,72 @@ Feita em cima de `claude/friendly-meitner-2r5oy2` (rodada de 04/12) e
 gravada em `claude/friendly-meitner-ubflxa`. A `main` continua no estado
 de 17/11; o PR #23 aberto aponta pra uma branch que parou em 13/11.
 
+## 🆕 Rodada 2026-12-06 — Checagem de novidades nativas
+
+Comparação do guia (121 gatilhos + 193 ações = 314 painéis, estado da
+rodada de 05/12) contra o changelog oficial. `ideas.gohighlevel.com` e
+`help.gohighlevel.com` continuam bloqueados pra acesso direto neste
+ambiente — a verificação foi feita via WebSearch, que devolve resumos
+dessas páginas. Nada foi conferido dentro do Workflow Builder.
+
+**Nenhum gatilho ou ação nativo novo** desde a rodada de 05/12. A busca
+não devolveu nenhuma entrada de changelog datada de dezembro além das já
+registradas.
+
+### ✅ Aplicado — campos calculados em workflows (sem mudança de contagem)
+
+Fonte: [Workflows: Use calculated fields across contacts, opportunities,
+companies and custom objects](https://ideas.gohighlevel.com/changelog/workflows-use-calculated-fields-across-contacts-opportunities-companies-and-cust).
+A entrada não estava registrada em nenhuma rodada anterior.
+
+1. **If/Else (If/Else Condition)** · `acoes-highlevel-cat04.html` A1 —
+   condições aceitam campos calculados de contatos, oportunidades,
+   empresas e custom objects, com operadores conforme o tipo de valor;
+   Time since / Time until não aparecem em condições, filtros de gatilho
+   nem custom values; copiar o workflow não cria os campos no destino.
+2. **Alterações no Contato (Contact Changed)** ·
+   `guia-highlevel-cat01.html` G2 — campos calculados não são
+   selecionáveis nos filtros; mudança de valor calculado não inicia
+   workflow.
+3. **Oportunidade Alterada (Opportunity Changed)** ·
+   `guia-highlevel-cat04.html` G2 — mesma restrição.
+4. **Atualizar Campos do Contato (Update Contact Field)** ·
+   `acoes-highlevel-cat01.html` A3 — campos calculados são somente
+   leitura; nenhuma ação grava neles.
+
+Ressalvas:
+
+- ⚠ A data de publicação da entrada não apareceu na busca. As notas
+  usam "incluída em 06/12/2026" (data em que entraram no guia), não a
+  data do lançamento.
+- ⚠ Campos calculados foram lançados em beta privado
+  ([changelog](https://ideas.gohighlevel.com/changelog/introducing-calculated-fields-private-beta));
+  não há confirmação de disponibilidade geral. As notas avisam pra
+  conferir em Labs.
+- A mesma restrição vale pra Record Changed e pros filtros de alteração
+  de empresa, segundo a fonte. Esses painéis não receberam nota.
+
+Totais sem mudança: **121 gatilhos + 193 ações = 314 painéis** ·
+**211** mockups.
+
+### 🔍 Encontrados e NÃO aplicados
+
+- **Workflows API** e **Workflows no LeadConnector MCP Server** — beta
+  privado; criam e publicam workflows por API ou assistente de IA. Não
+  são gatilhos nem ações do builder.
+- Sem mudança nos anteriores: Field Services (a fonte segue sem os
+  nomes), External Tracking Event, Conversation AI Trigger, Custom
+  Trigger, Abandoned Checkout, Call Details, Send Invoice, 5 gatilhos
+  do Slack, Register for Ticketed Event / RSVP Event, Payment Failed,
+  Form Partially Completed, Affiliate Webhooks, WhatsApp business
+  usernames. Integrações de terceiros seguem fora do escopo.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-ubflxa` (rodada de 05/12) e
+gravada em `claude/friendly-meitner-sn66t7`. A `main` continua no estado
+de 17/11; o PR #23 aberto aponta pra uma branch que parou em 13/11.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

@@ -2519,6 +2519,7 @@
     <div class="tblock-label">O que esta ação faz</div>
     <div class="tblock-content">
       <p>Ramifica o fluxo baseado em condições. Base de toda automação complexa — permite lógica "se X então Y senão Z" dentro do workflow.</p>
+      <p><strong>Nota (incluída em 06/12/2026):</strong> as condições aceitam <strong>campos calculados (calculated fields)</strong> de contatos, oportunidades, empresas e custom objects. Os operadores disponíveis seguem o tipo de valor do campo. O campo calculado é criado em Custom Fields, no tipo de registro correspondente. Campos calculados do tipo <strong>Time since</strong> e <strong>Time until</strong> não aparecem no seletor de condições, nem em filtros de gatilho ou custom values. Ao copiar o workflow pra outra subconta, os campos calculados não são criados no destino. Fonte: <a href="https://ideas.gohighlevel.com/changelog/workflows-use-calculated-fields-across-contacts-opportunities-companies-and-cust" target="_blank" rel="noopener">changelog oficial</a>. O recurso de campos calculados foi lançado em beta privado; se ele não aparecer na sua subconta, confira em Labs.</p>
     </div>
   </div>
 

@@ -10,6 +10,40 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-06 — Content
+**Rodada 2026-12-06: sem itens novos; campos calculados em workflows anotados em 4 painéis (314, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-06--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativo novo** desde a rodada de 05/12.
+- **Campos calculados (calculated fields) em workflows** — entrada do
+  changelog oficial que ainda não estava no guia
+  ([link](https://ideas.gohighlevel.com/changelog/workflows-use-calculated-fields-across-contacts-opportunities-companies-and-cust)).
+  Notas adicionadas em 4 painéis existentes:
+  - **If/Else (If/Else Condition)** · `acoes-highlevel-cat04.html` A1:
+    condições aceitam campos calculados de contatos, oportunidades,
+    empresas e custom objects; Time since / Time until ficam de fora.
+  - **Alterações no Contato (Contact Changed)** ·
+    `guia-highlevel-cat01.html` G2 e **Oportunidade Alterada
+    (Opportunity Changed)** · `guia-highlevel-cat04.html` G2: campos
+    calculados não aparecem nos filtros, e a mudança de valor calculado
+    não inicia workflow.
+  - **Atualizar Campos do Contato (Update Contact Field)** ·
+    `acoes-highlevel-cat01.html` A3: campos calculados são somente
+    leitura.
+- A data de publicação da entrada não apareceu na busca, e o recurso de
+  campos calculados foi lançado em beta privado; as notas dizem isso.
+- **Não aplicado:** Workflows API e Workflows no LeadConnector MCP
+  Server (beta privado; não são gatilhos nem ações do builder).
+- `index.html`: contagens sem mudança (**121 gatilhos** · **193 ações**
+  · **314 painéis** · 211 mockups); "Última atualização: 6 de dezembro
+  de 2026".
+- Base: `claude/friendly-meitner-ubflxa` (rodada de 05/12). Gravada em
+  `claude/friendly-meitner-sn66t7`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue no estado de
+  17/11. O PR #23 aberto cobre só até 13/11.
+
 ## 2026-12-05 — Content
 **Rodada 2026-12-05: sem itens novos; 2 notas de comportamento (Transcript Generated, Transfer Call) (314, sem mudança)**
 
