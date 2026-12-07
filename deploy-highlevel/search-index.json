@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 314,
+  "total": 315,
   "items": [
     {
       "id": "g1",
@@ -3658,6 +3658,19 @@
       "description": "",
       "keywords": "encerrar chamada hangup call",
       "href": "acoes-highlevel-cat12.html#a5"
+    },
+    {
+      "id": "a6",
+      "type": "Ação",
+      "name": "Gravar Correio de Voz",
+      "en": "Record Voicemail",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "gravar correio de voz record voicemail ivr voicemail caixa postal recado gravação",
+      "href": "acoes-highlevel-cat12.html#a6"
     },
     {
       "id": "a1",

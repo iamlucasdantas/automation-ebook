@@ -10,6 +10,42 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-07 — Content
+**Rodada 2026-12-07: +1 ação nativa (Record Voicemail, IVR) e 1 atualização (User Login) (314 → 315)**
+
+Checagem do guia contra o changelog e a documentação oficial da
+HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-07--checagem-de-novidades-nativas).
+
+- **Nenhuma entrada nova de workflow no changelog** desde a rodada de
+  06/12. Os 2 itens abaixo saíram do cruzamento da documentação oficial
+  com o índice do guia: já existiam na HighLevel e não estavam no guia.
+- **Nova ação:** **Gravar Correio de Voz (Record Voicemail)** ·
+  `acoes-highlevel-cat12.html` A6. Ação de IVR que deixa quem ligou
+  gravar um recado. Campos da doc oficial: Add Voice Instructions, Play
+  Beep, Stop Recording After, Stop Recording on Keypress, Max Recording
+  Length.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000003373-workflow-action-record-voicemail)
+- **Atualização:** **Login de Usuário (User Login)** ·
+  `guia-highlevel-cat06.html` G12: nota de que o gatilho dispara também
+  nos logins da nova experiência do Client Portal e fica na categoria
+  Client Portal do seletor.
+  [Changelog oficial](https://ideas.gohighlevel.com/changelog/client-portal-user-login-workflow-trigger-now-supports-the-new-client-portal-exp)
+- Record Voicemail entra sem mockup animado, só com os campos da fonte.
+  As duas docs oficiais divergem no valor de Max Recording Length
+  (padrão 3.600 no guia de IVR, 360 no exemplo do artigo); a página diz
+  isso. A data de publicação da entrada do User Login não apareceu na
+  busca; a nota usa "incluída em 07/12/2026".
+- **Não aplicado:** Field Services (a fonte segue sem os nomes) e os
+  demais candidatos das rodadas anteriores (ver AUDIT).
+- `index.html`: **121 gatilhos** · **194 ações** · **315 painéis** ·
+  211 mockups; card de IVR (6 ações); "Última atualização: 7 de
+  dezembro de 2026".
+- Base: `claude/friendly-meitner-sn66t7` (rodada de 06/12). Gravada em
+  `claude/friendly-meitner-xjperz`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue no estado de
+  17/11. O PR #23 aberto cobre só até 13/11.
+
 ## 2026-12-06 — Content
 **Rodada 2026-12-06: sem itens novos; campos calculados em workflows anotados em 4 painéis (314, sem mudança)**
 

@@ -1390,6 +1390,79 @@ Feita em cima de `claude/friendly-meitner-ubflxa` (rodada de 05/12) e
 gravada em `claude/friendly-meitner-sn66t7`. A `main` continua no estado
 de 17/11; o PR #23 aberto aponta pra uma branch que parou em 13/11.
 
+## 🆕 Rodada 2026-12-07 — Checagem de novidades nativas
+
+Comparação do guia (121 gatilhos + 193 ações = 314 painéis, estado da
+rodada de 06/12) contra o changelog oficial, as duas listas oficiais e
+os artigos de IVR. `ideas.gohighlevel.com` e `help.gohighlevel.com`
+continuam bloqueados pra acesso direto neste ambiente — a verificação
+foi feita via WebSearch, que devolve resumos dessas páginas. Nada foi
+conferido dentro do Workflow Builder.
+
+A busca não devolveu nenhuma entrada de workflow no changelog posterior
+às já registradas. Os itens abaixo já existiam na HighLevel e nunca
+tinham entrado no guia.
+
+### ✅ Aplicado — 1 ação nova
+
+**Ação — Gravar Correio de Voz (Record Voicemail)** ·
+`acoes-highlevel-cat12.html` A6. Ação de IVR: quem ligou grava um recado
+durante a chamada. Aparece na lista oficial de ações (categoria IVR, ao
+lado de Gather Input on Call, Play Message, Connect to Call e End Call),
+no guia oficial de IVR e em artigo próprio. Campos: Add Voice
+Instructions (opcional; texto pra voz ou áudio pré-gravado), Play Beep
+(opcional), Stop Recording After (obrigatório; segundos de silêncio),
+Stop Recording on Keypress (opcional; 0–9, * ou #), Max Recording Length
+(obrigatório; segundos).
+[Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000003373-workflow-action-record-voicemail) ·
+[Guia de IVR](https://help.gohighlevel.com/support/solutions/articles/155000001200-interactive-voice-response-ivr-guide-triggers-actions) ·
+[Changelog (Play Beep e Add Voice Instructions)](https://ideas.gohighlevel.com/changelog/play-beep-add-voice-instructions-record-voicemail-ivr)
+
+Ressalvas:
+
+- ⚠ **Max Recording Length:** o guia de IVR cita 1 a 14.400 segundos com
+  padrão de 3.600; o artigo da ação usa 360 no exemplo. A página cita os
+  dois e manda conferir no builder. As duas docs são antigas.
+- ⚠ **Ordem e tipo dos campos no painel** não estão na fonte; o painel
+  do guia é ilustrativo. Onde a gravação fica salva não foi afirmado.
+- Entra sem mockup animado.
+
+### ✅ Aplicado — 1 atualização (sem mudança de contagem)
+
+**Login de Usuário (User Login)** · `guia-highlevel-cat06.html` G12 —
+o gatilho dispara também nos logins da nova experiência do Client
+Portal (antes, só no portal de cursos legado) e fica na categoria Client
+Portal do seletor, junto de Client Portal File Uploaded. Workflows
+existentes passam a receber esses logins sem ajuste.
+[Changelog oficial](https://ideas.gohighlevel.com/changelog/client-portal-user-login-workflow-trigger-now-supports-the-new-client-portal-exp)
+
+⚠ A data de publicação da entrada não apareceu na busca; a nota usa
+"incluída em 07/12/2026". A mudança de categoria já estava citada no
+painel G13 desde a rodada de 13/11.
+
+Totais: **121 gatilhos + 194 ações = 315 painéis** · **211** mockups.
+
+### 🔍 Encontrados e NÃO aplicados
+
+- **Nomes das ações de IVR** — a lista oficial usa Play Message,
+  Gather Input on Call, Connect to Call e End Call; o guia usa Say or
+  Play Message, Gather Input, Transfer Call e Hangup Call, e tem um
+  "IVR Menu" que não aparece na lista oficial. Rename não aplicado (o
+  de A4 já estava sinalizado); precisa de conferência no builder.
+- Sem mudança nos anteriores: Field Services (a fonte segue sem os
+  nomes), External Tracking Event, Conversation AI Trigger, Custom
+  Trigger, Abandoned Checkout, Call Details, Send Invoice, 5 gatilhos
+  do Slack, Register for Ticketed Event / RSVP Event, Payment Failed,
+  Form Partially Completed, Affiliate Webhooks, WhatsApp business
+  usernames, Workflows API / MCP. Integrações de terceiros seguem fora
+  do escopo.
+
+### ⚠ Processo
+
+Feita em cima de `claude/friendly-meitner-sn66t7` (rodada de 06/12) e
+gravada em `claude/friendly-meitner-xjperz`. A `main` continua no estado
+de 17/11; o PR #23 aberto aponta pra uma branch que parou em 13/11.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

@@ -11,7 +11,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
 | Gatilhos | 32 | 53 | 36 | **121** |
-| Ações | 40 | 89 | 64 | **193** |
+| Ações | 40 | 89 | 65 | **194** |
 
 
 ## Gatilhos · 12 categorias
@@ -391,6 +391,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a3 | [Coletar Input](acoes-highlevel-cat12.html#a3) | Gather Input | 2 | 3/6 | 🟢 | [ ] | |
 | a4 | [Transferir Ligação](acoes-highlevel-cat12.html#a4) | Transfer Call | 2 | 3/6 | 🟢 | [ ] | |
 | a5 | [Encerrar Chamada](acoes-highlevel-cat12.html#a5) | Hangup Call | 2 | 1/6 | 🟡 | [ ] | |
+| a6 | [Gravar Correio de Voz](acoes-highlevel-cat12.html#a6) | Record Voicemail | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT13 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
