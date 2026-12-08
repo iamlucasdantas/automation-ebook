@@ -10,6 +10,45 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-08 — Content
+**Checagem de novidades nativas: +1 gatilho, +5 ações, homepage recontada**
+
+Rotina automática comparou o guia (88 gatilhos + 175 ações = 263 painéis,
+estado depois do gatilho Orçamento de 17/11) contra o changelog oficial da
+HighLevel em busca de gatilhos/ações **nativos** lançados desde a rodada de
+2026-09-14. Integrações de terceiros (Jotform, Slack etc.) ficaram de fora
+por regra. Detalhe completo em [AUDIT.md](./AUDIT.md#-rodada-2026-12-08--checagem-de-novidades-nativas).
+
+- **Ação — Roteador (Router)** · `acoes-highlevel-cat04.html` A23
+- **Ação — Repetição (Loop)** · `acoes-highlevel-cat04.html` A24
+- **Ação — Comentário Interno (Add Internal Comment)** · `acoes-highlevel-cat02.html` A38
+- **Ação — Gerar Vídeo com IA (AI Video Generation)** · `acoes-highlevel-cat05.html` A11 (Premium)
+- **Ação — Analisar Vídeo com IA (AI Analyze Video)** · `acoes-highlevel-cat05.html` A12 (Premium)
+- **Gatilho — Cadastro no Portal do Cliente (User Signup – Client Portal / Memberships)** · `guia-highlevel-cat06.html` G13
+
+As 6 entradas novas têm descrição, casos de uso e painel de configuração.
+Elas **não têm** mockup interativo: só os campos confirmados pela fonte
+oficial foram usados, nenhum campo foi inventado.
+
+🐛 **Drift corrigido:**
+- A homepage ainda dizia 87 gatilhos depois que o gatilho Orçamento
+  (17/11) entrou. Agora está recontada.
+- Os cards por categoria da homepage estavam errados em 9 categorias
+  (cat01/02/04/05/06/07/08/09/13 de Ações, cat07/09/11 de Gatilhos).
+  Agora todos seguem o `search-index.json`.
+- Os labels de contagem estavam velhos em `acoes-highlevel-cat04.html`
+  (dizia 17/21, o real era 22) e em `acoes-highlevel-cat02.html` (dizia
+  29, o real era 37).
+- O side-nav de `acoes-highlevel-cat05.html` tinha 2 links errados: o
+  item 09 apontava pra `#a8` e o 10 pra `#a9`.
+- O hero de `guia-highlevel-cat06.html` dizia "10 gatilhos / 2 mockups".
+  O real era 12 gatilhos e 12 mockups, agora 13 gatilhos.
+
+Totais: **89 gatilhos + 180 ações = 269 painéis** · 211 mockups · 30 páginas.
+`index.html` mostra "Última atualização: 8 de dezembro de 2026".
+`validate-mockups.js` passa nas 30 páginas e `auto-refine.py --check` não
+acusa drift.
+
 ## 2026-09-14 — Content
 **Reconcile Mistral AI removal with concurrent OpenRouter addition**
 

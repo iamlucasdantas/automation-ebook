@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 263,
+  "total": 269,
   "items": [
     {
       "id": "g1",
@@ -804,6 +804,21 @@
       "description": "Dispara sempre que um aluno faz login na plataforma. É o gatilho mais frequente da categoria — use com filtros pra evitar rodar em todo acesso.",
       "keywords": "login de usuário user login",
       "href": "guia-highlevel-cat06.html#g12"
+    },
+    {
+      "id": "g13",
+      "type": "Gatilho",
+      "name": "Cadastro no Portal do Cliente",
+      "en": "User Signup (Client Portal / Memberships)",
+      "category": "Conclusão e Atividade",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Atividade"
+      ],
+      "description": "Dispara quando alguém conclui o cadastro (sign up) pelo Client Portal. Antes dele não existia gatilho dedicado pra registros bem-sucedidos no portal — quem se cadastrava sozinho não entrava em nenhuma automação.",
+      "keywords": "cadastro no portal do cliente user signup client portal memberships inscrição registro",
+      "href": "guia-highlevel-cat06.html#g13"
     },
     {
       "id": "g1",
@@ -1953,6 +1968,19 @@
       "href": "acoes-highlevel-cat02.html#a37"
     },
     {
+      "id": "a38",
+      "type": "Ação",
+      "name": "Comentário Interno",
+      "en": "Add Internal Comment",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "comentário interno add internal comment menção @ conversas",
+      "href": "acoes-highlevel-cat02.html#a38"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Webhook de Saída",
@@ -2303,6 +2331,32 @@
       "href": "acoes-highlevel-cat04.html#a22"
     },
     {
+      "id": "a23",
+      "type": "Ação",
+      "name": "Roteador (Router)",
+      "en": "Router",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "roteador router ramificação múltiplas branches fallback always run",
+      "href": "acoes-highlevel-cat04.html#a23"
+    },
+    {
+      "id": "a24",
+      "type": "Ação",
+      "name": "Repetição (Loop)",
+      "en": "Loop",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "repetição loop iterar lista cada item range contador",
+      "href": "acoes-highlevel-cat04.html#a24"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Generate Text (Texto)",
@@ -2438,6 +2492,34 @@
       "description": "",
       "keywords": "openrouter generate response",
       "href": "acoes-highlevel-cat05.html#a10"
+    },
+    {
+      "id": "a11",
+      "type": "Ação",
+      "name": "Gerar Vídeo com IA",
+      "en": "AI Video Generation",
+      "category": "Ação",
+      "tags": [
+        "Novo",
+        "Premium"
+      ],
+      "description": "",
+      "keywords": "gerar vídeo com ia ai video generation veo",
+      "href": "acoes-highlevel-cat05.html#a11"
+    },
+    {
+      "id": "a12",
+      "type": "Ação",
+      "name": "Analisar Vídeo com IA",
+      "en": "AI Analyze Video",
+      "category": "Ação",
+      "tags": [
+        "Novo",
+        "Premium"
+      ],
+      "description": "",
+      "keywords": "analisar vídeo com ia ai analyze video",
+      "href": "acoes-highlevel-cat05.html#a12"
     },
     {
       "id": "a1",

@@ -406,6 +406,80 @@ Nenhum campo foi inventado pra nenhum desses. Igual às rodadas
 anteriores: são integrações nativas reais, mas exigem confirmação humana
 do nome e dos campos exatos antes de virar mockup com fidelidade real.
 
+## 🆕 Rodada 2026-12-08 — Checagem de novidades nativas
+
+Rotina automática comparou o guia (88 gatilhos + 175 ações = 263 painéis)
+contra o changelog oficial da HighLevel em busca de gatilhos/ações
+**nativos** lançados desde 2026-09-14. Integrações de terceiros ficaram
+de fora por regra.
+
+Igual às rodadas anteriores, `help.gohighlevel.com` e
+`ideas.gohighlevel.com` estão bloqueados por egress direto neste ambiente,
+e agregadores como ghlweekly.com também. A checagem leu as entradas
+oficiais do changelog por WebSearch.
+
+### ✅ Adicionados nesta rodada (fonte oficial confirmada)
+1. **Ação — Roteador (Router)** · cat04 A23. Roda **todos** os ramos que
+   baterem, em sequência, da esquerda pra direita. Tipos de ramo: Custom
+   rules, Always run e Fallback.
+   [Changelog](https://ideas.gohighlevel.com/changelog/router-new-workflow-action)
+2. **Ação — Repetição (Loop)** · cat04 A24. Repete as ações internas uma
+   vez por item (Loop Over) ou por número de um intervalo. Usa Custom
+   values → Loop Item e o contador do loop.
+   [Changelog](https://ideas.gohighlevel.com/changelog/loop-new-workflow-action)
+3. **Ação — Comentário Interno (Add Internal Comment)** · cat02 A38. Posta
+   um comentário interno na conversa com @menções e não envia nada ao
+   cliente. Lançada na semana de 12–16/10/2026.
+   [Changelog](https://ideas.gohighlevel.com/changelog/conversations-add-internal-comments-using-workflows)
+4. **Ação — Gerar Vídeo com IA (AI Video Generation)** · cat05 A11,
+   Premium. Modelos Veo 3.1 Quality/Fast, prompt e até 3 imagens de
+   referência. O vídeo vai pra Media Library.
+   [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000009513-workflow-action-ai-video-generation)
+5. **Ação — Analisar Vídeo com IA (AI Analyze Video)** · cat05 A12,
+   Premium. Recebe Video URL (precisa ser pública) e Prompt.
+   [Changelog](https://ideas.gohighlevel.com/changelog/ai-analyze-video-new-workflow-action)
+6. **Gatilho — Cadastro no Portal do Cliente (User Signup – Client Portal
+   / Memberships)** · `guia-highlevel-cat06.html` G13. Dispara quando
+   alguém conclui o cadastro no Client Portal.
+   [Changelog](https://ideas.gohighlevel.com/changelog/introducing-user-signup-workflow-trigger-for-client-portal)
+
+Totais atualizados: **89 gatilhos + 180 ações = 269 painéis**.
+
+Nenhuma das 6 entradas tem mockup interativo, só painel de configuração.
+Os filtros do gatilho G13 não estão documentados na fonte oficial, então
+o painel mostra só o "+ Add Filters" genérico.
+
+### 🔍 Candidatos encontrados, NÃO aplicados (precisam de validação humana)
+- **Loyalty & Referral** (nativo): 12 gatilhos + 5 ações.
+  [Changelog](https://ideas.gohighlevel.com/changelog/loyalty-referral-workflow-triggers-and-actions)
+  - Nomes parciais vistos: Loyalty Points Earned (e variantes via
+    Purchase/Birthday/Account Creation/Referral), Loyalty Points Balance
+    Reached, Loyalty Reward Issued, Loyalty Points Expiring Soon, Loyalty
+    Points Expired, Loyalty Referral Signup Completed e Loyalty Referred
+    Customer's First Purchase.
+  - Ações: Add to Loyalty Campaign, Adjust Loyalty Points, Remove from
+    Campaign, Mark Loyalty Reward Redeemed e Get Loyalty Referral Link.
+  - A lista exata dos 12 gatilhos não foi confirmada, por isso precisa de
+    uma rodada dedicada (provavelmente uma categoria nova).
+- **Association Created** (gatilho): anunciado no LevelUp Day
+  (27/10/2026), ainda em **beta**.
+- **Media Storage Folder** e **Custom Value Updated**: são gatilhos de
+  **Managed Agents**, não de workflows. Não se aplicam ao guia.
+- **Integrações de terceiros** ficaram de fora pela regra "só nativos":
+  Jotform (20/09: New Submission / New Signed Document), Slack (5 gatilhos
+  instantâneos, outubro), Typeform, Calendly, HubSpot, Basecamp, Browse AI,
+  Manus, Monday.com, Jira, Linear, Housecall Pro e Apify.
+
+### 🐛 Drift corrigido nesta rodada
+- A homepage dizia 87 gatilhos, 210 mockups e card Pagamentos = 10. O
+  gatilho Orçamento de 17/11 nunca tinha sido refletido na home.
+- 12 cards da home tinham contagens velhas. Agora todos são recontados a
+  partir do `search-index.json`.
+- Labels de contagem velhos em `acoes-highlevel-cat04.html` e
+  `acoes-highlevel-cat02.html`, e no hero de `guia-highlevel-cat06.html`.
+- 2 links do side-nav de `acoes-highlevel-cat05.html` apontavam pra
+  âncoras erradas.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:
