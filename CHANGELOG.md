@@ -10,6 +10,20 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-09 — Content
+**Rodada 2026-12-09: sem itens novos; CC/BCC na Internal Notification; data da home atualizada**
+
+Checagem de novidades nativas desde a rodada de 07/12 (changelog oficial
++ help center, via WebSearch — `ideas.gohighlevel.com` segue bloqueado
+pra acesso direto). Nenhum gatilho ou ação nativa nova encontrada.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-09--checagem-de-novidades-nativas).
+
+- **Notificação Interna (Internal Notification)** ·
+  `acoes-highlevel-cat02.html` A10 — nota sobre os campos **CC** e
+  **BCC**, só no tipo Email (doc oficial atualizada em 04/12/2026).
+- Totais inalterados: **121 gatilhos + 194 ações = 315 painéis** ·
+  211 mockups. `index.html`: data de "Última atualização" → 9/12/2026.
+
 ## 2026-12-07 — Content
 **Rodada 2026-12-07: +1 ação nativa (Record Voicemail, IVR) e 1 atualização (User Login) (314 → 315)**
 

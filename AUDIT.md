@@ -1477,3 +1477,35 @@ A auditoria automática está completa. Os próximos passos são humanos:
 
 Ou: você marca o estado atual como "good enough" e segue. O conteúdo
 está em ~92% de fidelidade verificada contra docs oficiais.
+
+## 🆕 Rodada 2026-12-09 — Checagem de novidades nativas
+
+Comparação do guia (121 gatilhos + 194 ações = 315 painéis, estado da
+rodada de 07/12) contra o changelog oficial e o help center via
+WebSearch. `ideas.gohighlevel.com` não resolve neste ambiente; nada foi
+conferido dentro do Workflow Builder.
+
+### ✅ Aplicado — 1 atualização (sem mudança de contagem)
+
+**Notificação Interna (Internal Notification)** ·
+`acoes-highlevel-cat02.html` A10 — campos **CC** (visível) e **BCC**
+(oculto) no tipo Email; não existe em In-App/SMS/WhatsApp; cada
+destinatário conta no consumo de email; duplicatas removidas.
+[Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000003202-workflow-action-internal-notification) ·
+[Changelog](https://ideas.gohighlevel.com/changelog/workflows-cc-bcc-support-in-internal-email-notifications)
+
+⚠ A entrada do changelog é antiga; o artigo foi modificado em
+04/12/2026. Ordem exata dos campos no painel não confirmada.
+
+### Já cobertos / fora de escopo
+
+- Correções de chamadas de 04/12 (IVR travado em Connect Call, Transcript
+  Generated em ligações do workflow) — já anotadas na rodada de 05/12.
+- WhatsApp @username (04/12) e Campaign Sync com Google Ads no Ad Manager
+  (07/12) — não são gatilhos nem ações.
+- Scheduler, User Replied, Inbound Email, Client Portal File Uploaded,
+  User Signup, AI Extract Data, AI Analyze Video, Badge Issued/Issue Badge
+  — já estão no guia.
+- Browse AI — integração de terceiros, fora de escopo.
+
+Totais: **121 gatilhos + 194 ações = 315 painéis** · **211** mockups.
