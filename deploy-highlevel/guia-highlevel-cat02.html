@@ -2438,6 +2438,12 @@
   <div class="side-section-label">AI Studio</div>
   <nav class="side-nav">
     <a href="#g22" class="side-link"><span class="side-num">22</span>AI Studio — Formulário</a>
+    <a href="#g23" class="side-link"><span class="side-num">23</span>Google Lead Form</a>
+  </nav>
+
+  <div class="side-section-label">Anúncios</div>
+  <nav class="side-nav">
+    <a href="#g24" class="side-link"><span class="side-num">24</span>Click to WhatsApp Ads</a>
   </nav>
 
   <!-- ============================================================
@@ -2469,7 +2475,7 @@
   </p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">22</span>
+      <span class="hero-stat-num">24</span>
       <span class="hero-stat-label">Gatilhos cobertos</span>
     </div>
     <div class="hero-stat">
@@ -6614,6 +6620,7 @@
     <div class="tblock-content">
       <p>Dispara imediatamente após o HighLevel gerar o transcript (transcrição) de uma chamada. Funciona com Voice AI, IVR e chamadas normais via LC Phone.</p>
       <p>Com esse gatilho, você pode automatizar follow-ups pós-call, atualizar campos do CRM com o conteúdo da conversa, enviar resumo por email ou SMS, e criar tarefas para o time baseadas no que foi falado.</p>
+      <p><strong>Atualização (05/12/2026):</strong> o gatilho agora também dispara pra <strong>chamadas feitas por um workflow</strong>. Antes, o transcript dessas chamadas era gerado, mas o gatilho não disparava. Se você montou algum contorno pra isso (por exemplo, um Wait depois da ação de chamada), ele deixou de ser necessário. Correção publicada no pacote "Calling improvements" do <a href="https://ideas.gohighlevel.com/changelog" target="_blank" rel="noopener">changelog oficial</a>.</p>
     </div>
   </div>
 
@@ -7614,7 +7621,245 @@
     </div>
   </div>
 
-</div><!-- ═══════════════════════════════════════════════════════════════════════
+</div>
+<div class="trigger-block" id="g23" data-name="google lead form submitted formulário de lead google ads anúncio">
+  <div class="trigger-head">
+    <div class="trigger-num">23</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Lead Ads</div>
+      <h2 class="trigger-name">Formulário de Lead do Google Enviado</h2>
+      <div class="trigger-en">Google Lead Form Submitted</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando o HighLevel recebe o envio de um <strong>formulário de lead do Google Ads</strong> (Google Lead Form). É o equivalente, pro Google, dos gatilhos de Facebook, TikTok e LinkedIn Lead Form: o lead preenche o formulário dentro do próprio anúncio e já entra no workflow.</p>
+      <p>Antes de usar, a integração <strong>Google Lead Ads</strong> precisa estar funcionando: conta de anúncios correta conectada, formulário de lead habilitado, campos obrigatórios mapeados e status de sincronização <strong>Active</strong>. No seletor de gatilhos ele fica na categoria <strong>Google Ads</strong>.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case">
+  <div class="use-case-label">Caso 01</div>
+  <div class="use-case-title">Resposta em 1 minuto</div>
+  <div class="use-case-desc">Lead do Google Ads chega → WhatsApp/SMS imediato + tarefa pro vendedor ligar.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 02</div>
+  <div class="use-case-title">Fluxo por campanha</div>
+  <div class="use-case-desc">Filtro por Lead Form → cada oferta anunciada recebe a sequência de nutrição certa.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 03</div>
+  <div class="use-case-title">Várias contas de anúncio</div>
+  <div class="use-case-desc">Filtro por Ad Account → separa leads de marcas ou unidades diferentes.</div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid"><div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Conta de Anúncios</div>
+    <div class="filter-en">Ad Account</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a uma conta do Google Ads conectada.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Essencial quando há mais de uma conta de anúncios na subconta.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Formulário de Lead</div>
+    <div class="filter-en">Lead Form</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a um formulário de lead específico.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Um workflow por formulário = mensagem alinhada à oferta do anúncio.</div>
+  </div>
+</div>
+</div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — TRIGGER G23 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é o painel lateral que abre no HighLevel quando você seleciona o gatilho. Só aparecem aqui os campos confirmados na fonte oficial — os valores são exemplos.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> Adicione <strong>Ad Account</strong> ou <strong>Lead Form</strong> só quando precisar separar fluxos por conta ou por formulário.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>Google Lead Form Submitted</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+      <div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Google Lead Form Submitted" readonly></div>
+
+      <div class="hl-section-head">Filters</div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Ad Account</div><div class="hl-dropdown has-value">Google Ads · Magnetic Flows</div><div class="hl-conditional"><div class="hl-conditional-note">Contas de anúncio conectadas na integração</div></div></div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Lead Form</div><div class="hl-dropdown has-value">Formulário · Diagnóstico Gratuito</div><div class="hl-conditional"><div class="hl-conditional-note">Formulários de lead habilitados na conta escolhida</div></div></div>
+
+      <button class="hl-add-filter">+ Add Filters</button>
+    </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando chega o envio de um formulário de lead do Google Ads. <a href="https://help.gohighlevel.com/support/solutions/articles/155000006989-google-lead-ads-integration" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Doc oficial</a></strong>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="trigger-block" id="g24" data-name="click to whatsapp ads anúncio clique para whatsapp ctwa facebook page cta botão página meta ads">
+  <div class="trigger-head">
+    <div class="trigger-num">24</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Anúncios</div>
+      <h2 class="trigger-name">Anúncio Click to WhatsApp</h2>
+      <div class="trigger-en">Click to WhatsApp Ads</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando um cliente, usando um aparelho <strong>Android ou iOS</strong>, manda mensagem pra você a partir de um <strong>anúncio Click-to-WhatsApp</strong> (Meta Ads) ou do <strong>botão de chamada pra ação (CTA) da Página do Facebook</strong>. É o jeito de saber, dentro do workflow, que aquela conversa de WhatsApp nasceu de um anúncio — e de qual.</p>
+      <p>No builder: <strong>Add New Trigger → Click to WhatsApp Ads</strong>. Na lista oficial de gatilhos ele aparece na categoria <strong>Events</strong>, grafado "Click To WhatsApp Ads". Os quatro filtros são opcionais.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case">
+  <div class="use-case-label">Caso 01</div>
+  <div class="use-case-title">Resposta imediata ao anúncio</div>
+  <div class="use-case-desc">Lead clica no anúncio e manda mensagem → resposta automática no WhatsApp + tag com a campanha.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 02</div>
+  <div class="use-case-title">Fluxo por criativo</div>
+  <div class="use-case-desc">Filtro por Ad/Post ID ou Headline → cada anúncio recebe a sequência alinhada à oferta.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso 03</div>
+  <div class="use-case-title">Anúncio × botão da Página</div>
+  <div class="use-case-desc">Filtro por Source Type → separa quem veio do anúncio pago de quem clicou no CTA da Página.</div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid"><div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">ID do Anúncio/Post</div>
+    <div class="filter-en">Ad/Post ID</div>
+    <div class="filter-type">opcional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe a um anúncio ou post específico.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Um workflow por anúncio = mensagem alinhada à oferta.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">URL</div>
+    <div class="filter-en">URL</div>
+    <div class="filter-type">opcional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pela URL associada ao anúncio ou post.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Separa campanhas que apontam pra destinos diferentes.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Título</div>
+    <div class="filter-en">Headline</div>
+    <div class="filter-type">opcional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo título (headline) do anúncio.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Agrupa variações de criativo com a mesma chamada.</div>
+  </div>
+</div>
+<div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Tipo de Origem</div>
+    <div class="filter-en">Source Type</div>
+    <div class="filter-type">opcional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Filtra pelo tipo de origem do clique.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Distingue anúncio Click-to-WhatsApp de CTA da Página do Facebook.</div>
+  </div>
+</div>
+</div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — TRIGGER G24 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é o painel lateral que abre no HighLevel quando você seleciona o gatilho. Só aparecem aqui os campos confirmados na fonte oficial — os valores são exemplos.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> Os filtros são opcionais. Use <strong>Ad/Post ID</strong> ou <strong>Headline</strong> pra separar fluxos por anúncio.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>Click to WhatsApp Ads</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+      <div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Click to WhatsApp Ads" readonly></div>
+
+      <div class="hl-section-head">Filters</div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Ad/Post ID</div><input class="hl-input" placeholder="ex: 120210000000000000"></div>
+
+      <div class="hl-filter-row"><div class="hl-filter-label">Headline</div><input class="hl-input" placeholder="ex: Fale com a gente no WhatsApp"></div>
+
+
+      <button class="hl-add-filter">+ Add Filters</button>
+    </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando o cliente manda mensagem a partir de um anúncio Click-to-WhatsApp ou do CTA da Página do Facebook. <a href="https://help.gohighlevel.com/support/solutions/articles/155000005602-workflow-trigger-click-to-whatsapp-ads-facebook-page-cta" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Doc oficial</a></strong>
+      </div>
+    </div>
+  </div>
+
+</div>
+<!-- ═══════════════════════════════════════════════════════════════════════
      RODAPÉ
      ═══════════════════════════════════════════════════════════════════════ -->
 <!-- NAV PREV/NEXT entre categorias -->
@@ -7633,7 +7878,7 @@
 
   <div class="footer-top">
     <h3>Categoria 02 completa.</h3>
-    <p>22 gatilhos de eventos explicados com impacto prático e mockups visuais. Próximas 11 categorias de gatilhos + 10 de ações seguem o mesmo padrão.</p>
+    <p>24 gatilhos de eventos explicados com impacto prático e mockups visuais. Próximas 11 categorias de gatilhos + 10 de ações seguem o mesmo padrão.</p>
   </div>
 
   <div class="footer-main-cta">

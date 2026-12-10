@@ -10,6 +10,515 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-10 — Content
+**Rodada 2026-12-10: sem itens novos; contagens da home conferidas; data da home atualizada**
+
+Checagem de novidades nativas desde a rodada de 09/12 (changelog oficial
++ help center, via WebSearch — `ideas.gohighlevel.com` segue bloqueado
+pra acesso direto). Nenhum gatilho ou ação nativa nova encontrada.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-10--checagem-de-novidades-nativas).
+
+- Candidatos revistos e mantidos fora: Custom Value Updated e Media
+  Storage Folder (gatilhos de Managed Agents), Ask AI montando workflows
+  (não é gatilho/ação), Payment Failed e Form Partially Completed (sem
+  doc oficial; falha de pagamento já coberta por Payment Received e
+  Subscription).
+- Homepage conferida contra `search-index.json`: hero, meta tags, abas e
+  os 30 cards batem. Totais inalterados: **121 gatilhos + 194 ações =
+  315 painéis** · 211 mockups. `index.html`: data de "Última
+  atualização" → 10/12/2026.
+
+## 2026-12-09 — Content
+**Rodada 2026-12-09: sem itens novos; CC/BCC na Internal Notification; data da home atualizada**
+
+Checagem de novidades nativas desde a rodada de 07/12 (changelog oficial
++ help center, via WebSearch — `ideas.gohighlevel.com` segue bloqueado
+pra acesso direto). Nenhum gatilho ou ação nativa nova encontrada.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-09--checagem-de-novidades-nativas).
+
+- **Notificação Interna (Internal Notification)** ·
+  `acoes-highlevel-cat02.html` A10 — nota sobre os campos **CC** e
+  **BCC**, só no tipo Email (doc oficial atualizada em 04/12/2026).
+- Totais inalterados: **121 gatilhos + 194 ações = 315 painéis** ·
+  211 mockups. `index.html`: data de "Última atualização" → 9/12/2026.
+
+## 2026-12-07 — Content
+**Rodada 2026-12-07: +1 ação nativa (Record Voicemail, IVR) e 1 atualização (User Login) (314 → 315)**
+
+Checagem do guia contra o changelog e a documentação oficial da
+HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-07--checagem-de-novidades-nativas).
+
+- **Nenhuma entrada nova de workflow no changelog** desde a rodada de
+  06/12. Os 2 itens abaixo saíram do cruzamento da documentação oficial
+  com o índice do guia: já existiam na HighLevel e não estavam no guia.
+- **Nova ação:** **Gravar Correio de Voz (Record Voicemail)** ·
+  `acoes-highlevel-cat12.html` A6. Ação de IVR que deixa quem ligou
+  gravar um recado. Campos da doc oficial: Add Voice Instructions, Play
+  Beep, Stop Recording After, Stop Recording on Keypress, Max Recording
+  Length.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000003373-workflow-action-record-voicemail)
+- **Atualização:** **Login de Usuário (User Login)** ·
+  `guia-highlevel-cat06.html` G12: nota de que o gatilho dispara também
+  nos logins da nova experiência do Client Portal e fica na categoria
+  Client Portal do seletor.
+  [Changelog oficial](https://ideas.gohighlevel.com/changelog/client-portal-user-login-workflow-trigger-now-supports-the-new-client-portal-exp)
+- Record Voicemail entra sem mockup animado, só com os campos da fonte.
+  As duas docs oficiais divergem no valor de Max Recording Length
+  (padrão 3.600 no guia de IVR, 360 no exemplo do artigo); a página diz
+  isso. A data de publicação da entrada do User Login não apareceu na
+  busca; a nota usa "incluída em 07/12/2026".
+- **Não aplicado:** Field Services (a fonte segue sem os nomes) e os
+  demais candidatos das rodadas anteriores (ver AUDIT).
+- `index.html`: **121 gatilhos** · **194 ações** · **315 painéis** ·
+  211 mockups; card de IVR (6 ações); "Última atualização: 7 de
+  dezembro de 2026".
+- Base: `claude/friendly-meitner-sn66t7` (rodada de 06/12). Gravada em
+  `claude/friendly-meitner-xjperz`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue no estado de
+  17/11. O PR #23 aberto cobre só até 13/11.
+
+## 2026-12-06 — Content
+**Rodada 2026-12-06: sem itens novos; campos calculados em workflows anotados em 4 painéis (314, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-06--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativo novo** desde a rodada de 05/12.
+- **Campos calculados (calculated fields) em workflows** — entrada do
+  changelog oficial que ainda não estava no guia
+  ([link](https://ideas.gohighlevel.com/changelog/workflows-use-calculated-fields-across-contacts-opportunities-companies-and-cust)).
+  Notas adicionadas em 4 painéis existentes:
+  - **If/Else (If/Else Condition)** · `acoes-highlevel-cat04.html` A1:
+    condições aceitam campos calculados de contatos, oportunidades,
+    empresas e custom objects; Time since / Time until ficam de fora.
+  - **Alterações no Contato (Contact Changed)** ·
+    `guia-highlevel-cat01.html` G2 e **Oportunidade Alterada
+    (Opportunity Changed)** · `guia-highlevel-cat04.html` G2: campos
+    calculados não aparecem nos filtros, e a mudança de valor calculado
+    não inicia workflow.
+  - **Atualizar Campos do Contato (Update Contact Field)** ·
+    `acoes-highlevel-cat01.html` A3: campos calculados são somente
+    leitura.
+- A data de publicação da entrada não apareceu na busca, e o recurso de
+  campos calculados foi lançado em beta privado; as notas dizem isso.
+- **Não aplicado:** Workflows API e Workflows no LeadConnector MCP
+  Server (beta privado; não são gatilhos nem ações do builder).
+- `index.html`: contagens sem mudança (**121 gatilhos** · **193 ações**
+  · **314 painéis** · 211 mockups); "Última atualização: 6 de dezembro
+  de 2026".
+- Base: `claude/friendly-meitner-ubflxa` (rodada de 05/12). Gravada em
+  `claude/friendly-meitner-sn66t7`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue no estado de
+  17/11. O PR #23 aberto cobre só até 13/11.
+
+## 2026-12-05 — Content
+**Rodada 2026-12-05: sem itens novos; 2 notas de comportamento (Transcript Generated, Transfer Call) (314, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-05--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativo novo** desde a rodada de 04/12.
+- **Transcript Gerado (Transcript Generated)** ·
+  `guia-highlevel-cat02.html` G18: nota de que o gatilho agora dispara
+  também pra chamadas feitas por um workflow.
+- **Transferir Ligação (Transfer Call)** · `acoes-highlevel-cat12.html`
+  A4: nota de que o workflow de IVR não fica mais preso em Connect Call
+  quando quem ligou desliga durante uma warm transfer.
+- Fonte das duas: pacote "Calling improvements" do changelog oficial.
+  O slug da entrada não apareceu na busca; o link aponta pra raiz do
+  changelog.
+- **Não aplicado:** Affiliate Webhooks (Beta) — são webhooks, não
+  gatilhos; WhatsApp business usernames — a fonte não diz em qual campo
+  o @handle aparece (ver AUDIT).
+- `index.html`: contagens sem mudança (**121 gatilhos** · **193 ações**
+  · **314 painéis** · 211 mockups); "Última atualização: 5 de dezembro
+  de 2026".
+- Base: `claude/friendly-meitner-2r5oy2` (rodada de 04/12). Gravada em
+  `claude/friendly-meitner-ubflxa`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue no estado de
+  17/11. O PR #23 aberto cobre só até 13/11.
+
+## 2026-12-04 — Content
+**Rodada 2026-12-04: +2 gatilhos e +1 ação nativos (Coupon Code Redeemed, Click to WhatsApp Ads, AI Email Parser) (311 → 314)**
+
+Checagem do guia contra o changelog e as listas oficiais de gatilhos e
+ações da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-04--checagem-de-novidades-nativas).
+
+- **Nenhuma entrada nova de workflow no changelog** desde a rodada de
+  03/12. Os 3 itens abaixo não são lançamentos desta semana: estão na
+  documentação oficial e nunca tinham entrado no guia.
+- **Novo gatilho:** **Cupom Resgatado (Coupon Code Redeemed)** ·
+  `guia-highlevel-cat07.html` G24. Dispara só depois da transação
+  concluída (diferente de Coupon Code Applied). 10 filtros da doc
+  oficial: Coupon Code, Coupon Name, Coupon Type, Coupon Value, Order
+  Value (Before Discount), Product Collection, Product Type, Product(s)
+  in Order, Redemption Count (per coupon), Source.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005658-workflow-trigger-coupon-code-redeemed)
+- **Novo gatilho:** **Anúncio Click to WhatsApp (Click to WhatsApp
+  Ads)** · `guia-highlevel-cat02.html` G24. Dispara quando o cliente
+  manda mensagem a partir de um anúncio Click-to-WhatsApp ou do CTA da
+  Página do Facebook. Filtros opcionais: Ad/Post ID, URL, Headline,
+  Source Type.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000005602-workflow-trigger-click-to-whatsapp-ads-facebook-page-cta)
+- **Nova ação:** **Analisador de Email com IA (AI Email Parser)** ·
+  `acoes-highlevel-cat05.html` A14. Exige o gatilho Inbound Email.
+  Campos: Email Content (Body / Full Body), About This Email, Fields to
+  Extract (templates New Lead, Order Details, Inquiry, Appointment; Add
+  Data).
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000008742-workflow-action-ai-email-parser)
+- Os 3 entram sem mockup animado, só com os campos confirmados na fonte.
+  Operadores dos filtros e tipos de dado do AI Email Parser não estão
+  na fonte e não foram inventados.
+- **Não aplicado:** Field Services (a fonte segue sem os nomes),
+  External Tracking Event, Conversation AI Trigger e Custom Trigger
+  (ver AUDIT).
+- `index.html`: **121 gatilhos** · **193 ações** · **314 painéis** ·
+  211 mockups; cards de Eventos (24 gatilhos), Pagamentos (24 gatilhos)
+  e Workflow AI (14 ações); "Última atualização: 4 de dezembro de 2026".
+- Base: `claude/friendly-meitner-ebz2pr` (rodada de 03/12). Gravada em
+  `claude/friendly-meitner-2r5oy2`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações e "Última atualização: 14 de setembro de
+  2026". O PR #23 aberto cobre só até 13/11.
+
+## 2026-12-03 — Content
+**Rodada 2026-12-03: +12 gatilhos e +5 ações nativas de Loyalty & Referral (294 → 311)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-03--checagem-de-novidades-nativas).
+
+- **Novidade no changelog (01/12/2026):** o programa de fidelidade
+  passou a funcionar com Workflows — 12 gatilhos e 5 ações.
+  Fonte: [changelog oficial](https://ideas.gohighlevel.com/changelog).
+- **12 gatilhos novos** · `guia-highlevel-cat07.html` G12–G23: Loyalty
+  Customer Joined Campaign, Loyalty Points Earned, Loyalty Points Earned
+  via Purchase / Birthday / Account Creation / Referral, Loyalty Points
+  Balance Reached, Loyalty Reward Issued, Loyalty Referral Signup
+  Completed, Loyalty Referred Customer's First Purchase, Loyalty Points
+  Expiring Soon, Loyalty Points Expired.
+- **5 ações novas** · `acoes-highlevel-cat08.html` A10–A14: Add to
+  Loyalty Campaign, Adjust Loyalty Points, Remove from Loyalty Campaign,
+  Mark Loyalty Reward Redeemed, Get Loyalty Referral Link.
+- ⚠ Os quatro "Earned via …" (G14–G17) têm o nome completo inferido da
+  lista abreviada do changelog. Filtros e campos não estão detalhados na
+  fonte: os 17 painéis entraram só com o campo de nome, sem mockup
+  animado.
+- **Não aplicado:** Field Services (gatilhos e ações pra requests, jobs
+  e visits, changelog de 01/12) — a fonte não devolveu os nomes.
+  Custom Value Updated e Media Storage Folder são gatilhos de Managed
+  Agents, fora do escopo.
+- `index.html`: **119 gatilhos** · **192 ações** · **311 painéis** ·
+  211 mockups; cards de Pagamentos (23 gatilhos / 14 ações); "Última
+  atualização: 3 de dezembro de 2026".
+- 🐛 Achado, não corrigido: em 6 páginas há blocos com `</div>` sobrando
+  que jogam as entradas seguintes pra fora do `<main>` (ver AUDIT).
+- Base: `claude/friendly-meitner-c1ostm` (rodada de 01/12). Gravada em
+  `claude/friendly-meitner-ebz2pr`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
+## 2026-12-01 — Content
+**Rodada 2026-12-01: +3 gatilhos nativos (Service Booking, Rental Booking, Google Lead Form Submitted), Declined em Documents & Contracts (291 → 294)**
+
+Checagem do guia contra o changelog e a lista oficial de gatilhos da
+HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-01--checagem-de-novidades-nativas).
+
+- **Nenhuma entrada nova de workflow no changelog** desde 30/11. Os 3
+  itens abaixo não são lançamentos desta semana: estão na
+  [lista oficial de gatilhos](https://help.gohighlevel.com/support/solutions/articles/155000002292-a-list-of-workflow-triggers)
+  e nunca tinham entrado no guia.
+- **Novo gatilho:** **Reserva de Serviço (Service Booking)** ·
+  `guia-highlevel-cat03.html` G5. Filtros: Appointment Status, Created
+  By / Modified By, Has Tag, In Service, In Service Category, In Service
+  Location. Fonte: [artigo oficial](https://help.gohighlevel.com/support/solutions/articles/155000006140-workflow-trigger-service-booking-services-v2-).
+- **Novo gatilho:** **Reserva de Locação (Rental Booking)** ·
+  `guia-highlevel-cat03.html` G6. A fonte oficial não lista os filtros;
+  o painel entrou sem nenhum.
+- **Novo gatilho:** **Formulário de Lead do Google Enviado (Google Lead
+  Form Submitted)** · `guia-highlevel-cat02.html` G23. Filtros: Ad
+  Account, Lead Form. Fonte: [artigo oficial](https://help.gohighlevel.com/support/solutions/articles/155000006989-google-lead-ads-integration).
+  Os três entram sem mockup animado.
+- **Atualização em gatilho existente (só texto):** **Documents &
+  Contracts** · `guia-highlevel-cat07.html` G6 — o status **Declined**
+  já estava no painel e agora aparece também na descrição e na tabela de
+  filtros ([fonte](https://help.gohighlevel.com/support/solutions/articles/155000006304-capture-feedback-and-automate-follow-ups-with-decline-documents-feature)).
+- `index.html`: **107 gatilhos** · **187 ações** · **294 painéis** ·
+  211 mockups; cards de Eventos (23) e Compromissos (6); "Última
+  atualização: 1 de dezembro de 2026".
+- Base: `claude/friendly-meitner-atewzr` (rodada de 30/11). Gravada em
+  `claude/friendly-meitner-c1ostm`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
+## 2026-11-30 — Content
+**Rodada 2026-11-30: nenhum gatilho ou ação nova; Send Email e Send SMS em workflows de Company / Custom Object (291 painéis, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-30--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativa nova** do Workflow Builder desde a
+  rodada de 26/11.
+- **Atualização em ações existentes (só texto):** **Send Email** (A1) e
+  **Send SMS** (A2) · `acoes-highlevel-cat02.html` — nota sobre o uso em
+  workflows de Company e de Custom Object (recurso de Labs; destinatários
+  por association / relationship label). Fontes:
+  [email](https://ideas.gohighlevel.com/changelog/introducing-email-action-in-company-and-custom-object-workflows)
+  e [SMS](https://ideas.gohighlevel.com/changelog/send-sms-action-for-custom-object-company-workflows).
+- **Fora do escopo, não aplicado:** "Meeting Starting Soon" e "Meeting
+  Ended" (changelog de ~25/11) são gatilhos de **Managed Agents** no
+  Agent Studio, não do Workflow Builder.
+- `index.html`: contagens conferidas e mantidas — **104 gatilhos** ·
+  **187 ações** · **291 painéis** · 211 mockups; "Última atualização:
+  30 de novembro de 2026".
+- Base: `claude/friendly-meitner-ol2tsv` (rodada de 26/11). Gravada em
+  `claude/friendly-meitner-atewzr`. As rodadas de 22–24/11 e 29/11, que
+  tinham recomeçado da `main`, foram conferidas: não têm nenhum item que
+  falte nesta linha.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
+## 2026-11-26 — Content
+**Rodada 2026-11-26: nenhum gatilho ou ação nova; notas de Project Management em 4 itens de Tarefa (291 painéis, sem mudança)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-26--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativa nova** desde a rodada de 25/11. A busca
+  não devolveu entrada de workflow datada de 25 ou 26/11.
+- **Atualização em itens existentes (só texto):** os gatilhos **Task
+  Added**, **Task Reminder** e **Task Completed**
+  (`guia-highlevel-cat01.html` G10–G12) e a ação **Add Task**
+  (`acoes-highlevel-cat01.html` A11) ganharam uma nota sobre o uso com o
+  **Project Management** do HighLevel (Space / Folder / List, Status,
+  Assignee, Priority). Fonte: [artigo oficial](https://help.gohighlevel.com/support/solutions/articles/155000009157)
+  (modificado em 30/10/2026; ainda não estava refletido no guia).
+- `index.html`: contagens conferidas e mantidas — **104 gatilhos** ·
+  **187 ações** · **291 painéis** · 211 mockups; "Última atualização:
+  26 de novembro de 2026".
+- Base: `claude/friendly-meitner-a2wuvs` (rodada de 25/11). Gravada em
+  `claude/friendly-meitner-ol2tsv`.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações. O PR #23 aberto cobre só até 13/11.
+
+## 2026-11-25 — Content
+**Rodada 2026-11-25: +1 gatilho (Badge Issued), +1 ação (Issue Badge), 2 atualizações em itens existentes (289 → 291)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-25--checagem-de-novidades-nativas).
+
+- **Novo gatilho:** **Badge Emitido (Badge Issued)** ·
+  `guia-highlevel-cat12.html` G2. Filtro: Badge.
+- **Nova ação:** **Emitir Badge (Issue Badge)** ·
+  `acoes-highlevel-cat14.html` A2. Campo: Badge. Fontes:
+  [changelog oficial](https://ideas.gohighlevel.com/changelog/badge-automation-is-now-available-in-workflows)
+  e [artigo oficial](https://help.gohighlevel.com/support/solutions/articles/155000008492-automate-badge-issuance-with-workflows).
+  Os dois entram sem mockup animado; vieram da rodada de 24/11, que tinha
+  ficado numa branch separada.
+- **Atualização em gatilho existente:** **Custom Date Reminder** ·
+  `guia-highlevel-cat01.html` G7 — em lembretes de campo de data da
+  Oportunidade, os dados da oportunidade ficam disponíveis sem Find
+  Opportunity ([changelog de 24/11/2026](https://ideas.gohighlevel.com/changelog/custom-date-reminders-access-opportunity-details-natively-no-find-opportunity-ne)).
+- **Atualização em ações existentes:** **Create Contact** (A1) e
+  **Update Contact Field** (A3) · `acoes-highlevel-cat01.html` — campos
+  Date-Time aceitam valor dinâmico (Standard/Dynamic)
+  ([changelog oficial](https://ideas.gohighlevel.com/changelog/workflows-populate-date-time-contact-fields-with-dynamic-values)).
+- `index.html`: 103 → **104 gatilhos** · 186 → **187 ações** · 289 →
+  **291 painéis** · 211 mockups; cards Certificados (gatilhos e ações)
+  1 → 2; "Última atualização: 25 de novembro de 2026".
+- Base desta rodada: a linha acumulada de 12–21/11
+  (`claude/friendly-meitner-pvi7hr`), não a `main`. As rodadas de 22, 23
+  e 24/11 tinham recomeçado da `main` e não trouxeram nada além dos dois
+  itens de Badge.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações.
+
+## 2026-11-21 — Content
+**Rodada 2026-11-21: +1 gatilho nativo (User Signup do Portal do Cliente) e Internal Notification sem contato (288 → 289)**
+
+Checagem do guia contra o changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-21--checagem-de-novidades-nativas).
+
+- **Novo gatilho:** **Cadastro de Usuário no Portal do Cliente (User
+  Signup (Client Portal / Memberships))** · `guia-highlevel-cat06.html`
+  G14. Fonte: [changelog oficial](https://ideas.gohighlevel.com/changelog/introducing-user-signup-workflow-trigger-for-client-portal).
+  Sem mockup animado e sem filtros (a fonte não lista nenhum).
+- **Atualização em ação existente:** **Notificação Interna (Internal
+  Notification)** · `acoes-highlevel-cat02.html` A10 — agora roda em
+  workflows sem contato. Fonte: [changelog oficial de 20/11/2026](https://ideas.gohighlevel.com/changelog/workflows-now-send-internal-notifications-without-linking-a-contact).
+- `index.html`: 102 → **103 gatilhos** · 186 ações · 288 → **289
+  painéis** · 211 mockups; card Cursos 13 → 14 gatilhos; "Última
+  atualização: 21 de novembro de 2026".
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações.
+
+## 2026-11-20 — Content
+**Rodada 2026-11-20: gatilhos de Oportunidade e Tarefa agora rodam sem contato**
+
+Checagem do guia (102 gatilhos + 186 ações = 288 painéis) contra o
+changelog oficial da HighLevel. Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-20--checagem-de-novidades-nativas).
+
+- **Nenhum gatilho ou ação nativa nova.** Contagens inalteradas:
+  102 gatilhos · 186 ações · 288 painéis · 211 mockups.
+- **Atualização em 9 gatilhos existentes** (changelog oficial de
+  18/11/2026, [Workflows: Now enroll opportunities and tasks without a
+  contact](https://ideas.gohighlevel.com/changelog/workflows-now-enroll-opportunities-and-tasks-without-a-contact)) — a rodada de 19/11 não tinha pego esta entrada:
+  - `guia-highlevel-cat04.html` G1–G5 (Opportunity Created, Opportunity
+    Changed, Opportunity Status Changed, Pipeline Stage Changed, Stale
+    Opportunities): a oportunidade entra no workflow mesmo sem contato
+    associado.
+  - `guia-highlevel-cat01.html` G10–G12 (Task Added, Task Reminder, Task
+    Completed): funcionam pra tarefas sem contato.
+  - `guia-highlevel-cat01.html` G7 (Custom Date Reminder): aceita campo
+    de data da Oportunidade.
+- `index.html`: data de "Última atualização" → 20 de novembro de 2026.
+
+## 2026-11-19 — Content
+**Checagem de novidades nativas (nada novo) + consolidação das rodadas de 12–15/11 com a `main`**
+
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-11-19--checagem-de-novidades-nativas--consolidação).
+
+- **Novidades nativas:** nenhuma entre 15/11 e 19/11 (changelog oficial
+  só trouxe Managed Agents e Ad Manager nesses dias).
+- **Consolidação:** as rodadas de 12 a 15/11 (PR #23 + duas rodadas
+  seguintes) foram juntadas com a `main`, que em 17/11 ganhou o gatilho
+  Orçamento (Estimate) pelo PR #22. O gatilho existia nas duas linhas;
+  ficou a versão da `main` (`guia-highlevel-cat07.html` G3, com mockup e
+  o status Invoiced) e a duplicata G11 saiu.
+- `index.html`: 102 gatilhos · 186 ações · 288 painéis · mockups 210 →
+  211; card Pagamentos 10 → 11 mockups; "Última atualização: 19 de
+  novembro de 2026". `search-index.json` e `AUDIT-TABLE.md` regenerados;
+  `validate-mockups.js` OK nas 30 páginas; `auto-refine.py --check` sem
+  drift.
+- ⚠ Ainda **sem merge na `main`** — o site publicado segue mostrando
+  87 gatilhos + 175 ações.
+
+## 2026-11-15 — Content
+**Checagem de novidades nativas: +1 ação (A/B Test) e Split com 3 modos (287 → 288)**
+
+Rotina automática comparou o guia contra o changelog oficial e a central
+de ajuda da HighLevel. Detalhe, fontes e pendências em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-15--checagem-de-novidades-nativas).
+
+- **Ação nova (1):** **A/B Test** (`acoes-highlevel-cat04.html` A25) —
+  divide igualmente entre 2 a 10 caminhos, mede contra uma meta de
+  conversão, declara vencedor e pode mandar os novos contatos pra ele.
+  Fontes: help "Workflow Action - A/B Test" (155000009305) e changelog
+  "A/B Test Action: Compare Workflow Paths and Route Contacts to the
+  Winner".
+- **Ação atualizada:** **Split** (`acoes-highlevel-cat04.html` A17) —
+  changelog de 12/11 "Split Action: Now distribute contacts with Even
+  split and Weighted split". Texto e painel agora cobrem Even split,
+  Weighted split e Random split, a trava de configuração e o Reset test.
+  Título PT passa de "Split (Teste A/B)" pra "Split (Divisão)", pra não
+  confundir com a ação A/B Test.
+- **Fix de navegação:** side-nav do `acoes-highlevel-cat04.html` dizia
+  "17 ações"; agora diz 25.
+- **Não aplicados:** 5 gatilhos do Slack, Register for Ticketed/RSVP
+  Event, Payment Failed, Form Partially Completed (mesmos motivos de
+  14/11).
+- `index.html`: 102 gatilhos · 186 ações · 288 painéis · 210 mockups;
+  card Ferramentas Internas 24 → 25; "Última atualização: 15 de novembro
+  de 2026". `search-index.json` e `AUDIT-TABLE.md` regenerados;
+  `validate-mockups.js` OK nas 30 páginas; `auto-refine.py --check` sem
+  drift.
+- ⚠ As rodadas de 12/11 a 15/11 seguem **sem merge na `main`** — o site
+  publicado continua no estado de 14/09.
+
+## 2026-11-14 — Content
+**Checagem de novidades nativas: +1 ação (AI Analyze Video) (286 → 287)**
+
+Rotina automática comparou o guia contra o changelog oficial e a central
+de ajuda da HighLevel. Detalhe, fontes e pendências em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-14--checagem-de-novidades-nativas).
+
+- **Ação nova (1):** **AI Analyze Video** (`acoes-highlevel-cat05.html`
+  A13) — Video URL + Prompt, ação Premium em AI Actions. Era pendência
+  das rodadas de 12/11 e 13/11; o changelog oficial "AI Analyze Video:
+  New Workflow Action" agora dá os campos.
+- **Fix de navegação:** side-nav do `acoes-highlevel-cat05.html` dizia
+  "10 ações" e os itens 09 e 10 apontavam pra âncora errada (`#a8` e
+  `#a9`); agora diz 13 e aponta pra `#a9` e `#a10`.
+- **Não aplicados:** 5 gatilhos do Slack, Register for Ticketed/RSVP
+  Event, Payment Failed, Form Partially Completed (mesmos motivos de
+  13/11).
+- Nenhum gatilho ou ação novo foi publicado pela HighLevel entre 13/11 e
+  14/11.
+- `index.html`: 102 gatilhos · 185 ações · 287 painéis · 210 mockups;
+  "Última atualização: 14 de novembro de 2026". `search-index.json` e
+  `AUDIT-TABLE.md` regenerados; `validate-mockups.js` OK nas 30 páginas;
+  `auto-refine.py --check` sem drift.
+- ⚠ As rodadas de 12/11, 13/11 e esta seguem **sem merge na `main`** — o
+  site publicado continua no estado de 14/09.
+
+## 2026-11-13 — Content
+**Checagem de novidades nativas: +4 gatilhos, 1 ação corrigida (282 → 286)**
+
+Rotina automática comparou o guia contra o changelog oficial e a central
+de ajuda da HighLevel. Detalhe, fontes e pendências em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-13--checagem-de-novidades-nativas).
+
+- **Gatilhos novos (4):** Event Checked In (`guia-highlevel-cat03.html`
+  G4) · Google Sheets — New Spreadsheet, New Spreadsheet Row, New
+  Worksheet (`guia-highlevel-cat13.html` G4–G6).
+- **Ação corrigida:** `acoes-highlevel-cat05.html` A2 passa de "AI Parse
+  Image" pra **AI Analyze Image** (nome oficial), com os campos reais —
+  Image URL, Prompt, Detail, Model — e sem o campo "Save Output to", que
+  não existe na ação.
+- **Não aplicados:** 5 gatilhos do Slack (nomes confirmados, mas sem
+  categoria onde caibam e com filtros incompletos), Register for
+  Ticketed/RSVP Event, AI Analyze Video, Payment Failed, Form Partially
+  Completed.
+- Nenhum item novo foi publicado pela HighLevel entre 12/11 e 13/11 — os
+  5 itens acima eram pendências que ganharam fonte oficial.
+- `index.html`: 102 gatilhos · 184 ações · 286 painéis · 210 mockups;
+  "Última atualização: 13 de novembro de 2026". `search-index.json` e
+  `AUDIT-TABLE.md` regenerados; `validate-mockups.js` OK nas 30 páginas;
+  `auto-refine.py --check` sem drift.
+- ⚠ Esta rodada e a de 12/11 seguem **sem merge na `main`** — o site
+  publicado continua no estado de 14/09.
+
+## 2026-11-12 — Content + Automation
+**Checagem de novidades nativas: +11 gatilhos, +9 ações (262 → 282)**
+
+Rotina automática comparou o guia contra o changelog oficial e a central
+de ajuda da HighLevel. Detalhe completo, fontes e pendências em
+[AUDIT.md](./AUDIT.md#-rodada-2026-11-12--checagem-de-novidades-nativas).
+
+- **Gatilhos novos (11):** Association Created, Company Created, Company
+  Changed (`guia-highlevel-cat01.html` G13–G15) · Event Registration
+  (`cat03` G3) · Client Portal File Uploaded (`cat06` G13) · Estimates
+  (`cat07` G11) · Viewed Product, Add to Cart, Product Review Submitted
+  (`cat08` G4–G6) · Social Planner Posts (`cat10` G4) · Requested to Join
+  Group (`cat11` G10).
+- **Ações novas (9):** WhatsApp Typing Indicator, Add Internal Comment
+  (`acoes-highlevel-cat02.html` A38–A39) · Router, Loop (`cat04` A23–A24)
+  · AI Image Generation, AI Video Generation (`cat05` A11–A12) · Find
+  Object Record, Find Company (`cat16` A10–A11) · Invoke Managed Agent
+  (`cat17` A13).
+- **Não aplicados** (sem nome/campos confirmados em fonte oficial):
+  Register for Ticketed/RSVP Event, AI Analyze Video/Image, gatilhos
+  premium de Google Sheets e Slack, Payment Failed, Form Partially
+  Completed. Integrações de terceiros ficaram de fora (só nativos).
+- 🐛 **Drift de contagem corrigido em 18 páginas** — hero-stat, meta
+  tags e rodapé agora batem com o número real de blocos; cards da home
+  idem.
+- ⚠ **Processo:** as ~60 rodadas diárias entre 15/09 e 11/11 foram
+  commitadas cada uma numa branch `claude/friendly-meitner-*` própria, a
+  partir de um snapshot de 24/08, e nenhuma chegou à `main` — o site
+  publicado ficou parado em 14/09. Esta rodada partiu da `main` atual e
+  consolida, revalidando contra fonte oficial, o que aquelas rodadas
+  tinham encontrado. Itens delas que não entraram: integrações de
+  terceiros (Jotform, Browse AI, Mistral) e itens sem fonte localizável
+  (Conversation SLA, Video Testimonial Received, "Invoked via API").
+- `index.html`: 98 gatilhos · 184 ações · 282 painéis · 210 mockups;
+  "Última atualização: 12 de novembro de 2026". `search-index.json` e
+  `AUDIT-TABLE.md` regenerados; `validate-mockups.js` OK nas 30 páginas;
+  `auto-refine.py --check` sem drift.
+
 ## 2026-09-14 — Content
 **Reconcile Mistral AI removal with concurrent OpenRouter addition**
 
