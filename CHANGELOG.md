@@ -10,6 +10,24 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-10 — Content
+**Rodada 2026-12-10: sem itens novos; contagens da home conferidas; data da home atualizada**
+
+Checagem de novidades nativas desde a rodada de 09/12 (changelog oficial
++ help center, via WebSearch — `ideas.gohighlevel.com` segue bloqueado
+pra acesso direto). Nenhum gatilho ou ação nativa nova encontrada.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-10--checagem-de-novidades-nativas).
+
+- Candidatos revistos e mantidos fora: Custom Value Updated e Media
+  Storage Folder (gatilhos de Managed Agents), Ask AI montando workflows
+  (não é gatilho/ação), Payment Failed e Form Partially Completed (sem
+  doc oficial; falha de pagamento já coberta por Payment Received e
+  Subscription).
+- Homepage conferida contra `search-index.json`: hero, meta tags, abas e
+  os 30 cards batem. Totais inalterados: **121 gatilhos + 194 ações =
+  315 painéis** · 211 mockups. `index.html`: data de "Última
+  atualização" → 10/12/2026.
+
 ## 2026-12-09 — Content
 **Rodada 2026-12-09: sem itens novos; CC/BCC na Internal Notification; data da home atualizada**
 

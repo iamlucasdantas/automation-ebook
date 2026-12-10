@@ -1509,3 +1509,38 @@ destinatário conta no consumo de email; duplicatas removidas.
 - Browse AI — integração de terceiros, fora de escopo.
 
 Totais: **121 gatilhos + 194 ações = 315 painéis** · **211** mockups.
+
+## 🆕 Rodada 2026-12-10 — Checagem de novidades nativas
+
+Comparação do guia (121 gatilhos + 194 ações = 315 painéis, estado da
+rodada de 09/12) contra o changelog oficial e o help center via
+WebSearch. `ideas.gohighlevel.com` e os agregadores (ghlweekly.app,
+subaccounthq.com) não resolvem neste ambiente; nada foi conferido dentro
+do Workflow Builder.
+
+### Resultado: nenhum gatilho ou ação nativa nova
+
+- Nenhuma entrada de workflow no changelog oficial com data de 09 ou
+  10/12/2026. As entradas de 07/12 são de Conversation AI (respostas em
+  várias partes) e Ad Manager (Campaign Sync com Google Ads) — não são
+  gatilhos nem ações.
+- **Custom Value Updated** e **Media Storage Folder** — seguem fora de
+  escopo: são gatilhos de **Managed Agents**, não do Workflow Builder
+  (mesma conclusão da rodada de 03/12).
+- **Loyalty & Referral** (12 gatilhos + 5 ações de 01/12) — já no guia
+  desde a rodada de 03/12.
+- **Montar workflows pelo Ask AI** (agregador, 08/12) — recurso de
+  criação de workflow, não é gatilho nem ação; não confirmado na fonte
+  oficial.
+- **Payment Failed** e **Form Partially Completed** — seguem sem doc
+  oficial dedicada. O help center confirma que falha de pagamento é
+  coberta pelo filtro Payment Status do gatilho Payment Received e pela
+  opção Failed do gatilho Subscription, que já estão no guia.
+
+### Conferência da homepage
+
+Contagens de `index.html` (hero, meta tags, abas e os 30 cards de
+categoria) batem com `search-index.json`: 121 gatilhos, 194 ações, 315
+painéis. `auto-refine.py --check` sem drift.
+
+Totais: **121 gatilhos + 194 ações = 315 painéis** · **211** mockups.
