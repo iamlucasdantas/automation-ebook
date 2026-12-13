@@ -10,6 +10,56 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-13 — Content
+**Rodada de novidades nativas (ago → dez/2026): +21 gatilhos, +11 ações, 4 categorias novas**
+
+Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis,
+estado de 24/08/2026) contra o changelog oficial e a central de ajuda da
+HighLevel. Só itens **nativos** do HighLevel com artigo/changelog oficial
+entraram. Detalhe completo em [AUDIT.md](./AUDIT.md#-rodada-2026-12-13--novidades-nativas-ago--dez2026).
+
+**Gatilhos novos (+21)**
+- **NOVA guia-highlevel-cat14.html · Fidelidade & Indicação (12, Labs)**:
+  Loyalty Customer Joined Campaign; Loyalty Points Earned (+ via Purchase,
+  Birthday, Account Creation, Referral); Loyalty Points Balance Reached;
+  Loyalty Reward Issued; Loyalty Referral Signup Completed; Loyalty Referred
+  Customer's First Purchase; Loyalty Points Expiring Soon; Loyalty Points Expired
+- **NOVA guia-highlevel-cat15.html · Portal do Cliente & Eventos (3)**:
+  User Signup (Client Portal / Memberships), Client Portal File Uploaded,
+  Event Registration
+- **cat01 Contatos** +1: Association Created (Labs)
+- **cat02 Eventos** +1: Video Testimonial Received
+- **cat08 Shopify/E-commerce** +2: Product Viewed, Add Products to Cart
+- **cat13 Google** +2: New Spreadsheet Row, Updated Spreadsheet Row
+
+**Ações novas (+11)**
+- **NOVA acoes-highlevel-cat18.html · Fidelidade & Indicação (5, Labs)**:
+  Add to / Remove from Loyalty Campaign, Mark Loyalty Reward Redeemed,
+  Get Loyalty Referral Link, Adjust Loyalty Points
+- **NOVA acoes-highlevel-cat19.html · Eventos (2)**: Register for RSVP Event,
+  Register for Ticketed Event
+- **cat02 Comunicação** +2: Add Internal Comment, WhatsApp Typing Indicator
+- **cat04 Interno** +1: Router
+- **cat17 Bots & Agentes** +1: Invoke Managed Agent
+
+**Melhorias em itens existentes (sem mudar contagem)**
+- Opportunity Changed (`guia-highlevel-cat04.html` G2): operadores
+  **Has Changed / Has Changed To**
+- Split (`acoes-highlevel-cat04.html` A17): modos **Even split** e
+  **Weighted split** além do Random
+
+**Manutenção**
+- `index.html`: totais 108 gatilhos + 186 ações = 294 painéis · 34
+  categorias; contagens por categoria recalculadas a partir dos blocos reais
+  (várias estavam defasadas desde agosto, ex.: Comunicação mostrava 29 com
+  37 ações na página); data de última atualização = 13/12/2026.
+- Denominadores "Parte/Categoria NN/MM" normalizados para /15 (gatilhos) e
+  /19 (ações) em todas as páginas, inclusive breadcrumbs que ainda diziam /12.
+- `sitemap.xml` +4 páginas (35 URLs); `auto-refine.py` HAND_CRAFTED +4;
+  `search-index.json` 294 entradas; `validate-mockups.js`: 34/34 OK.
+
+Não aplicados (integrações de terceiros ou campos não confirmados) — ver AUDIT.md.
+
 ## 2026-08-24 — Deploy
 **SEO audit + fix: duplicate titles/descriptions, missing canonicals, stale sitemap**
 

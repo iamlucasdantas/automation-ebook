@@ -179,6 +179,62 @@ os mockups com fidelidade real:
   changelog). [Changelog](https://ideas.gohighlevel.com/changelog/openrouter-actions-triggers)
 - **Manus** — ações/gatilhos. [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000007351-manus-actions-triggers-in-workflows)
 
+## 🆕 Rodada 2026-12-13 — Novidades nativas (ago → dez/2026)
+
+Rotina automática comparou o guia (estado de 24/08/2026: 87 gatilhos + 175
+ações) contra o changelog oficial e a central de ajuda da HighLevel.
+`ideas.gohighlevel.com`, `help.gohighlevel.com` e `gohighlevel.com` estão
+bloqueados por egress direto neste ambiente — a checagem usou busca web pra
+ler o conteúdo dessas páginas indiretamente. Regra desta rodada: **só itens
+nativos do HighLevel** com artigo ou changelog oficial; integrações com apps
+de terceiros ficaram de fora.
+
+### ✅ Aplicado (+21 gatilhos, +11 ações → 108 + 186 = 294 painéis, 34 páginas)
+
+| Item | Tipo | Onde | Fonte |
+|---|---|---|---|
+| 12 gatilhos Loyalty & Referral (Labs) | Gatilho | NOVA `guia-highlevel-cat14.html` | [changelog](https://ideas.gohighlevel.com/changelog/loyalty-referral-workflow-triggers-and-actions) |
+| User Signup (Client Portal / Memberships) | Gatilho | NOVA `guia-highlevel-cat15.html` G1 | [help](https://help.gohighlevel.com/support/solutions/articles/155000009844) |
+| Client Portal File Uploaded | Gatilho | `guia-highlevel-cat15.html` G2 | [help](https://help.gohighlevel.com/support/solutions/articles/155000008244) |
+| Event Registration | Gatilho | `guia-highlevel-cat15.html` G3 | [help](https://help.gohighlevel.com/support/solutions/articles/155000008431) |
+| Association Created (Labs) | Gatilho | `guia-highlevel-cat01.html` G13 | [help](https://help.gohighlevel.com/support/solutions/articles/155000006491) |
+| Video Testimonial Received | Gatilho | `guia-highlevel-cat02.html` G23 | [help](https://help.gohighlevel.com/support/solutions/articles/155000008582) |
+| Product Viewed · Add Products to Cart | Gatilho | `guia-highlevel-cat08.html` G4-G5 | [help](https://help.gohighlevel.com/support/solutions/articles/155000009034) |
+| New / Updated Spreadsheet Row | Gatilho | `guia-highlevel-cat13.html` G4-G5 | [help](https://help.gohighlevel.com/support/solutions/articles/155000003294) |
+| 5 ações Loyalty & Referral (Labs) | Ação | NOVA `acoes-highlevel-cat18.html` | [changelog](https://ideas.gohighlevel.com/changelog/loyalty-referral-workflow-triggers-and-actions) |
+| Register for RSVP Event · Register for Ticketed Event | Ação | NOVA `acoes-highlevel-cat19.html` | [help](https://help.gohighlevel.com/support/solutions/articles/155000008431) |
+| Add Internal Comment | Ação | `acoes-highlevel-cat02.html` A38 | [help](https://help.gohighlevel.com/support/solutions/articles/155000008456) |
+| WhatsApp Typing Indicator | Ação | `acoes-highlevel-cat02.html` A39 | [help](https://help.gohighlevel.com/support/solutions/articles/155000009791) |
+| Router | Ação | `acoes-highlevel-cat04.html` A23 | [help](https://help.gohighlevel.com/support/solutions/articles/155000009512) |
+| Invoke Managed Agent | Ação | `acoes-highlevel-cat17.html` A13 | [help](https://help.gohighlevel.com/support/solutions/articles/155000008858) |
+
+Melhorias em itens existentes: **Opportunity Changed** ganhou Has Changed /
+Has Changed To; **Split** ganhou Even split e Weighted split.
+
+**Formato dos novos painéis:** os blocos novos usam o formato compacto (texto +
+casos de uso + filtros + painel de configuração + link da fonte oficial), sem
+mockup animado. Só entraram campos citados na documentação oficial. Onde a
+doc não lista filtros (ex.: a maioria dos gatilhos Loyalty, User Signup,
+File Uploaded), o painel mostra só o nome do gatilho e o texto diz isso,
+em vez de inventar campos. ⚠ Os filtros **Collector / Marketing Consent** do Video
+Testimonial e os filtros de Product Viewed / Add to Cart vieram de resumos
+secundários do changelog. Confira na UI.
+
+### 🔍 Candidatos encontrados, NÃO aplicados
+- **Integrações de terceiros** (fora da regra "só nativos"): Jotform (New
+  Submission, New Signed Document, Create Submission), 5 gatilhos premium do
+  Slack, Manus, Typeform, além dos pendentes de rodadas anteriores (Monday.com,
+  Jira, Linear, Housecall Pro, Apify, Browse AI, OpenRouter).
+- **Gatilhos de Managed Agents, não de Workflows**: Meeting Starting Soon /
+  Meeting Ended, Media Storage Folder, Custom Value Updated.
+- **Google Sheets: New Spreadsheet / New Worksheet**: o changelog cita
+  gatilhos de planilhas e abas novas, mas o artigo encontrado só confirma
+  as duas de linha.
+- **Ainda não lançados / sem doc**: Loop action, Opportunity Workflows
+  (private beta), Project Management triggers (private beta), gatilho de
+  disposição de chamada e auto-DND por gatilho (só em recap de terceiros,
+  data inconsistente), Badge Issued (pendente desde ago/2026).
+
 ## 🆕 Rodada 2026-08-24 — Checagem de novidades nativas
 
 Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis,

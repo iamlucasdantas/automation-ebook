@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 262,
+  "total": 294,
   "items": [
     {
       "id": "g1",
@@ -169,6 +169,21 @@
       "description": "Dispara quando uma tarefa é marcada como concluída. Perfeito pra ações de follow-up pós-conclusão — disparar o próximo passo automático assim que o atual é cumprido.",
       "keywords": "tarefa completada task completed",
       "href": "guia-highlevel-cat01.html#g12"
+    },
+    {
+      "id": "g13",
+      "type": "Gatilho",
+      "name": "Associação Criada",
+      "en": "Association Created",
+      "category": "Objetos & Empresas",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando uma nova associação é criada entre registros do CRM — por exemplo, um contato vinculado a um imóvel (Custom Object) com o rótulo \"Comprador\". Só dispara em associações novas; o gatilho não cria associações.",
+      "keywords": "associação criada association created",
+      "href": "guia-highlevel-cat01.html#g13"
     },
     {
       "id": "g1",
@@ -482,6 +497,20 @@
       "description": "Dispara quando um visitante preenche um formulário conectado dentro de um site gerado pelo AI Studio (o site builder com IA do HighLevel). É o mesmo motor do gatilho \"Formulário Preenchido\" (Form Submitted) — só que aplicado a forms embutidos numa página AI Studio, com dois filtros específicos desse contexto: Domain (qual domínio do site AI Studio) e External Form (qual formulário embutido na página).",
       "keywords": "ai studio formulário enviado form submitted site ia domain external form",
       "href": "guia-highlevel-cat02.html#g22"
+    },
+    {
+      "id": "g23",
+      "type": "Gatilho",
+      "name": "Depoimento em Vídeo Recebido",
+      "en": "Video Testimonial Received",
+      "category": "Reputação",
+      "tags": [
+        "Tempo real",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando um novo depoimento em vídeo é enviado por um Video Testimonial Collector do módulo de Reputação. Disponibiliza como custom values: nome, email e telefone de quem gravou, consentimento de marketing, data do envio, nome do coletor e link do vídeo.",
+      "keywords": "depoimento em vídeo recebido video testimonial received",
+      "href": "guia-highlevel-cat02.html#g23"
     },
     {
       "id": "g1",
@@ -988,6 +1017,34 @@
       "href": "guia-highlevel-cat08.html#g3"
     },
     {
+      "id": "g4",
+      "type": "Gatilho",
+      "name": "Produto Visualizado",
+      "en": "Product Viewed",
+      "category": "E-commerce",
+      "tags": [
+        "Tempo real",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando um comprador visualiza um produto em uma loja HighLevel Ecommerce ou Shopify. A atividade de visitantes anônimos é rastreada temporariamente e associada ao contato quando ele se identifica.",
+      "keywords": "produto visualizado product viewed",
+      "href": "guia-highlevel-cat08.html#g4"
+    },
+    {
+      "id": "g5",
+      "type": "Gatilho",
+      "name": "Produto Adicionado ao Carrinho",
+      "en": "Add Products to Cart",
+      "category": "E-commerce",
+      "tags": [
+        "Tempo real",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando um comprador adiciona produtos ao carrinho em uma loja HighLevel Ecommerce ou Shopify. Workflows de Abandoned Checkout existentes não são afetados.",
+      "keywords": "produto adicionado ao carrinho add products to cart",
+      "href": "guia-highlevel-cat08.html#g5"
+    },
+    {
       "id": "g1",
       "type": "Gatilho",
       "name": "Iniciar Gatilho IVR",
@@ -1232,6 +1289,258 @@
       "description": "Dispara toda vez que alguém envia uma resposta em um Google Form conectado à subconta HighLevel. O gatilho captura os dados da resposta (nome, email, campos personalizados) e os injeta no workflow como variáveis.",
       "keywords": "resposta formulário google google form response",
       "href": "guia-highlevel-cat13.html#g3"
+    },
+    {
+      "id": "g4",
+      "type": "Gatilho",
+      "name": "Nova Linha na Planilha",
+      "en": "New Spreadsheet Row",
+      "category": "Google Sheets",
+      "tags": [
+        "Polling",
+        "Premium",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando uma nova linha é acrescentada depois da última linha de uma aba do Google Sheets. Usa polling — pode levar alguns minutos pra detectar.",
+      "keywords": "nova linha na planilha new spreadsheet row",
+      "href": "guia-highlevel-cat13.html#g4"
+    },
+    {
+      "id": "g5",
+      "type": "Gatilho",
+      "name": "Linha Atualizada na Planilha",
+      "en": "Updated Spreadsheet Row",
+      "category": "Google Sheets",
+      "tags": [
+        "Polling",
+        "Premium",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando células de uma linha já existente são alteradas. Linhas novas não disparam este gatilho (pra elas use New Spreadsheet Row).",
+      "keywords": "linha atualizada na planilha updated spreadsheet row",
+      "href": "guia-highlevel-cat13.html#g5"
+    },
+    {
+      "id": "g1",
+      "type": "Gatilho",
+      "name": "Cliente Entrou na Campanha de Fidelidade",
+      "en": "Loyalty Customer Joined Campaign",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando um cliente é inscrito em uma campanha do programa de Fidelidade & Indicação — seja pelo cadastro, pela compra ou pela ação Add to Loyalty Campaign de outro workflow.",
+      "keywords": "cliente entrou na campanha de fidelidade loyalty customer joined campaign",
+      "href": "guia-highlevel-cat14.html#g1"
+    },
+    {
+      "id": "g2",
+      "type": "Gatilho",
+      "name": "Pontos de Fidelidade Ganhos",
+      "en": "Loyalty Points Earned",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara sempre que o cliente ganha pontos no programa, independentemente da origem (compra, aniversário, criação de conta ou indicação).",
+      "keywords": "pontos de fidelidade ganhos loyalty points earned",
+      "href": "guia-highlevel-cat14.html#g2"
+    },
+    {
+      "id": "g3",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos por Compra",
+      "en": "Loyalty Points Earned via Purchase",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Variante específica do gatilho de pontos ganhos: dispara só quando os pontos vieram de uma compra.",
+      "keywords": "pontos ganhos por compra loyalty points earned via purchase",
+      "href": "guia-highlevel-cat14.html#g3"
+    },
+    {
+      "id": "g4",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos no Aniversário",
+      "en": "Loyalty Points Earned via Birthday",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando o programa credita os pontos de aniversário configurados nas regras de ganho.",
+      "keywords": "pontos ganhos no aniversário loyalty points earned via birthday",
+      "href": "guia-highlevel-cat14.html#g4"
+    },
+    {
+      "id": "g5",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos na Criação de Conta",
+      "en": "Loyalty Points Earned via Account Creation",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando o cliente recebe os pontos de boas-vindas por criar a conta.",
+      "keywords": "pontos ganhos na criação de conta loyalty points earned via account creation",
+      "href": "guia-highlevel-cat14.html#g5"
+    },
+    {
+      "id": "g6",
+      "type": "Gatilho",
+      "name": "Pontos Ganhos por Indicação",
+      "en": "Loyalty Points Earned via Referral",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando o cliente ganha pontos porque indicou alguém que cumpriu a regra de indicação.",
+      "keywords": "pontos ganhos por indicação loyalty points earned via referral",
+      "href": "guia-highlevel-cat14.html#g6"
+    },
+    {
+      "id": "g7",
+      "type": "Gatilho",
+      "name": "Saldo de Pontos Atingido",
+      "en": "Loyalty Points Balance Reached",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando o saldo de pontos do cliente atinge o valor configurado no gatilho.",
+      "keywords": "saldo de pontos atingido loyalty points balance reached",
+      "href": "guia-highlevel-cat14.html#g7"
+    },
+    {
+      "id": "g8",
+      "type": "Gatilho",
+      "name": "Recompensa Emitida",
+      "en": "Loyalty Reward Issued",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando uma recompensa é emitida ao cliente — cupons de desconto online e produtos grátis na loja física.",
+      "keywords": "recompensa emitida loyalty reward issued",
+      "href": "guia-highlevel-cat14.html#g8"
+    },
+    {
+      "id": "g9",
+      "type": "Gatilho",
+      "name": "Cadastro por Indicação Concluído",
+      "en": "Loyalty Referral Signup Completed",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando uma pessoa indicada conclui o cadastro pelo link de indicação de um cliente.",
+      "keywords": "cadastro por indicação concluído loyalty referral signup completed",
+      "href": "guia-highlevel-cat14.html#g9"
+    },
+    {
+      "id": "g10",
+      "type": "Gatilho",
+      "name": "Primeira Compra do Indicado",
+      "en": "Loyalty Referred Customer's First Purchase",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando o cliente indicado faz a primeira compra — o momento em que a indicação realmente vira receita.",
+      "keywords": "primeira compra do indicado loyalty referred customer's first purchase",
+      "href": "guia-highlevel-cat14.html#g10"
+    },
+    {
+      "id": "g11",
+      "type": "Gatilho",
+      "name": "Pontos Expirando em Breve",
+      "en": "Loyalty Points Expiring Soon",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara antes de os pontos expirarem — com antecedência de 7, 15 ou 30 dias.",
+      "keywords": "pontos expirando em breve loyalty points expiring soon",
+      "href": "guia-highlevel-cat14.html#g11"
+    },
+    {
+      "id": "g12",
+      "type": "Gatilho",
+      "name": "Pontos Expirados",
+      "en": "Loyalty Points Expired",
+      "category": "Fidelidade & Indicação",
+      "tags": [
+        "Tempo real",
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando pontos do cliente expiram.",
+      "keywords": "pontos expirados loyalty points expired",
+      "href": "guia-highlevel-cat14.html#g12"
+    },
+    {
+      "id": "g1",
+      "type": "Gatilho",
+      "name": "Cadastro de Usuário (Portal do Cliente)",
+      "en": "User Signup (Client Portal / Memberships)",
+      "category": "Portal do Cliente",
+      "tags": [
+        "Tempo real",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando um novo usuário conclui com sucesso o cadastro pelo Portal do Cliente. Antes dele não existia um gatilho dedicado ao registro no portal — o New Signup de Cursos só dispara em compra/inscrição de curso, oferta, serviço ou produto.",
+      "keywords": "cadastro de usuário (portal do cliente) user signup (client portal / memberships)",
+      "href": "guia-highlevel-cat15.html#g1"
+    },
+    {
+      "id": "g2",
+      "type": "Gatilho",
+      "name": "Arquivo Enviado pelo Portal do Cliente",
+      "en": "Client Portal File Uploaded",
+      "category": "Portal do Cliente",
+      "tags": [
+        "Tempo real",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando o contato envia um ou mais arquivos pela área de Documentos Compartilhados do Portal do Cliente (até 10 arquivos por envio). Arquivos compartilhados pelo CRM para o contato não disparam o gatilho.",
+      "keywords": "arquivo enviado pelo portal do cliente client portal file uploaded",
+      "href": "guia-highlevel-cat15.html#g2"
+    },
+    {
+      "id": "g3",
+      "type": "Gatilho",
+      "name": "Inscrição em Evento",
+      "en": "Event Registration",
+      "category": "Eventos",
+      "tags": [
+        "Tempo real",
+        "Novo · dez/2026"
+      ],
+      "description": "Dispara quando um contato se inscreve em um evento do módulo Events do HighLevel (evento RSVP ou com ingresso). Um único workflow pode atender vários eventos usando filtros ou If/Else por nome do evento ou tipo de ingresso.",
+      "keywords": "inscrição em evento event registration",
+      "href": "guia-highlevel-cat15.html#g3"
     },
     {
       "id": "a1",
@@ -1938,6 +2247,32 @@
       "href": "acoes-highlevel-cat02.html#a37"
     },
     {
+      "id": "a38",
+      "type": "Ação",
+      "name": "Adicionar Comentário Interno",
+      "en": "Add Internal Comment",
+      "category": "Ação",
+      "tags": [
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "adicionar comentário interno add internal comment",
+      "href": "acoes-highlevel-cat02.html#a38"
+    },
+    {
+      "id": "a39",
+      "type": "Ação",
+      "name": "WhatsApp: Indicador de Digitação",
+      "en": "WhatsApp Typing Indicator",
+      "category": "Ação",
+      "tags": [
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "whatsapp: indicador de digitação whatsapp typing indicator",
+      "href": "acoes-highlevel-cat02.html#a39"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Webhook de Saída",
@@ -2286,6 +2621,19 @@
       "description": "",
       "keywords": "drip (liberação em lotes) drip",
       "href": "acoes-highlevel-cat04.html#a22"
+    },
+    {
+      "id": "a23",
+      "type": "Ação",
+      "name": "Router (Roteador de Ramos)",
+      "en": "Router",
+      "category": "Ação",
+      "tags": [
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "router (roteador de ramos) router",
+      "href": "acoes-highlevel-cat04.html#a23"
     },
     {
       "id": "a1",
@@ -3466,6 +3814,115 @@
       "description": "",
       "keywords": "invocar agente (agent studio) invoke agent in agent studio",
       "href": "acoes-highlevel-cat17.html#a12"
+    },
+    {
+      "id": "a13",
+      "type": "Ação",
+      "name": "Invocar Managed Agent",
+      "en": "Invoke Managed Agent",
+      "category": "Ação",
+      "tags": [
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "invocar managed agent invoke managed agent",
+      "href": "acoes-highlevel-cat17.html#a13"
+    },
+    {
+      "id": "a1",
+      "type": "Ação",
+      "name": "Adicionar à Campanha de Fidelidade",
+      "en": "Add to Loyalty Campaign",
+      "category": "Ação",
+      "tags": [
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "adicionar à campanha de fidelidade add to loyalty campaign",
+      "href": "acoes-highlevel-cat18.html#a1"
+    },
+    {
+      "id": "a2",
+      "type": "Ação",
+      "name": "Remover da Campanha de Fidelidade",
+      "en": "Remove from Loyalty Campaign",
+      "category": "Ação",
+      "tags": [
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "remover da campanha de fidelidade remove from loyalty campaign",
+      "href": "acoes-highlevel-cat18.html#a2"
+    },
+    {
+      "id": "a3",
+      "type": "Ação",
+      "name": "Marcar Recompensa como Resgatada",
+      "en": "Mark Loyalty Reward Redeemed",
+      "category": "Ação",
+      "tags": [
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "marcar recompensa como resgatada mark loyalty reward redeemed",
+      "href": "acoes-highlevel-cat18.html#a3"
+    },
+    {
+      "id": "a4",
+      "type": "Ação",
+      "name": "Obter Link de Indicação",
+      "en": "Get Loyalty Referral Link",
+      "category": "Ação",
+      "tags": [
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "obter link de indicação get loyalty referral link",
+      "href": "acoes-highlevel-cat18.html#a4"
+    },
+    {
+      "id": "a5",
+      "type": "Ação",
+      "name": "Ajustar Pontos de Fidelidade",
+      "en": "Adjust Loyalty Points",
+      "category": "Ação",
+      "tags": [
+        "Labs / Beta",
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "ajustar pontos de fidelidade adjust loyalty points",
+      "href": "acoes-highlevel-cat18.html#a5"
+    },
+    {
+      "id": "a1",
+      "type": "Ação",
+      "name": "Inscrever em Evento RSVP",
+      "en": "Register for RSVP Event",
+      "category": "Ação",
+      "tags": [
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "inscrever em evento rsvp register for rsvp event",
+      "href": "acoes-highlevel-cat19.html#a1"
+    },
+    {
+      "id": "a2",
+      "type": "Ação",
+      "name": "Inscrever em Evento com Ingresso",
+      "en": "Register for Ticketed Event",
+      "category": "Ação",
+      "tags": [
+        "Novo · dez/2026"
+      ],
+      "description": "",
+      "keywords": "inscrever em evento com ingresso register for ticketed event",
+      "href": "acoes-highlevel-cat19.html#a2"
     }
   ]
 }
