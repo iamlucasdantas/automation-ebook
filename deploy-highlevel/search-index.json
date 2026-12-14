@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 263,
+  "total": 268,
   "items": [
     {
       "id": "g1",
@@ -1953,6 +1953,19 @@
       "href": "acoes-highlevel-cat02.html#a37"
     },
     {
+      "id": "a38",
+      "type": "Ação",
+      "name": "WhatsApp: Indicador de Digitação",
+      "en": "WhatsApp Typing Indicator",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "whatsapp: indicador de digitação whatsapp typing indicator",
+      "href": "acoes-highlevel-cat02.html#a38"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Webhook de Saída",
@@ -2303,6 +2316,32 @@
       "href": "acoes-highlevel-cat04.html#a22"
     },
     {
+      "id": "a23",
+      "type": "Ação",
+      "name": "Roteador (Router)",
+      "en": "Router",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "roteador (router) router",
+      "href": "acoes-highlevel-cat04.html#a23"
+    },
+    {
+      "id": "a24",
+      "type": "Ação",
+      "name": "Loop (Repetição)",
+      "en": "Loop",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "loop (repetição) loop",
+      "href": "acoes-highlevel-cat04.html#a24"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Generate Text (Texto)",
@@ -2438,6 +2477,36 @@
       "description": "",
       "keywords": "openrouter generate response",
       "href": "acoes-highlevel-cat05.html#a10"
+    },
+    {
+      "id": "a11",
+      "type": "Ação",
+      "name": "Analisar Vídeo com IA",
+      "en": "AI Analyze Video",
+      "category": "Ação",
+      "tags": [
+        "AI",
+        "Premium",
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "analisar vídeo com ia ai analyze video",
+      "href": "acoes-highlevel-cat05.html#a11"
+    },
+    {
+      "id": "a12",
+      "type": "Ação",
+      "name": "Gerar Vídeo com IA",
+      "en": "AI Video Generation",
+      "category": "Ação",
+      "tags": [
+        "AI",
+        "Premium",
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "gerar vídeo com ia ai video generation",
+      "href": "acoes-highlevel-cat05.html#a12"
     },
     {
       "id": "a1",

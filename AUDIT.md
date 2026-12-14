@@ -406,6 +406,55 @@ Nenhum campo foi inventado pra nenhum desses. Igual às rodadas
 anteriores: são integrações nativas reais, mas exigem confirmação humana
 do nome e dos campos exatos antes de virar mockup com fidelidade real.
 
+## 🆕 Rodada 2026-12-14 — Checagem de novidades nativas
+
+Rotina diária comparou o guia (88 gatilhos + 175 ações = 263 painéis)
+contra o changelog oficial da HighLevel. `help.gohighlevel.com` e
+`ideas.gohighlevel.com` seguem bloqueados por egress direto neste
+ambiente — a checagem usou WebSearch para ler as páginas oficiais do
+changelog indiretamente. Só itens **nativos** foram considerados.
+
+### ✅ Adicionados nesta rodada (página oficial do changelog encontrada)
+Sem mockup animado (painel de config + texto), e só com os campos
+descritos na fonte oficial — nenhum campo inventado.
+1. **Router** · cat04 A23 — roda *todos* os ramos que batem (If/Else para
+   no primeiro); tipos de ramo Custom rules / Always run / Fallback.
+   [Changelog](https://ideas.gohighlevel.com/changelog/router-new-workflow-action)
+2. **Loop** · cat04 A24 — Loop Over: A list of items / A range of numbers;
+   Custom values → Loop Item (com contador).
+   [Changelog](https://ideas.gohighlevel.com/changelog/loop-new-workflow-action)
+3. **AI Analyze Video** · cat05 A11 — Video URL (pública) + Prompt. Premium.
+   [Changelog](https://ideas.gohighlevel.com/changelog/ai-analyze-video-new-workflow-action)
+4. **AI Video Generation** · cat05 A12 — Veo 3.1 Quality / Fast, Prompt,
+   Generate Audio; devolve URL pública. Premium.
+   [Changelog](https://ideas.gohighlevel.com/changelog/ai-video-generation-new-workflow-action) ·
+   [Help](https://help.gohighlevel.com/support/solutions/articles/155000009513-workflow-action-ai-video-generation)
+5. **WhatsApp Typing Indicator** · cat02 A38 — balão "digitando…" até a
+   resposta ou 25s; marca a mensagem como lida.
+   [Changelog](https://ideas.gohighlevel.com/changelog/whatsapp-typing-indicator-action-for-workflows)
+
+Totais: **88 gatilhos + 180 ações = 268 painéis**.
+
+### 🔍 Candidatos encontrados, NÃO aplicados (precisam de validação humana)
+- **Split — distribuição Even / Weighted** (enhancement da ação Split,
+  cat04 A17) — só fonte de terceiros (semana 9–13/11/2026); docs oficiais
+  ainda mostram só Random. Não aplicado.
+- **A/B Test** (ação separada, 2–10 caminhos iguais) — só fonte de
+  terceiros. Não aplicado.
+- **Slack — 5 gatilhos instantâneos** — changelog oficial existe, mas os
+  nomes/campos exatos dos 5 não foram confirmados; segue junto com o
+  achado de rename do Slack da rodada 2026-09-14.
+- Pendentes de rodadas anteriores sem novidade: Typeform, Calendly,
+  HubSpot, Basecamp, Browse AI, Manus, Badge Issued, Monday.com, Jira,
+  Linear, Housecall Pro, Apify.
+
+### 🐛 Drift corrigido
+- Home: totais não incluíam o gatilho Estimate (#22); 9 cards de Ações e
+  1 de Gatilhos (Comunidades: mockups 5→6) com contagem antiga.
+- Ainda **não corrigido** (rótulos internos de página, fora da home):
+  hero/sidebar de `acoes-highlevel-cat01/06/07/08/09/13/16/17` e
+  `guia-highlevel-cat06` mostram contagens menores que as entradas reais.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

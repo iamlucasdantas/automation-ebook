@@ -10,6 +10,34 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-14 — Content + Automation
+**Checagem de novidades nativas: +5 ações (Router, Loop, AI Analyze Video, AI Video Generation, WhatsApp Typing Indicator) + fix de contagens da home**
+
+Rotina diária comparou o guia (88 gatilhos + 175 ações = 263 painéis)
+contra o changelog oficial da HighLevel em busca de gatilhos/ações
+**nativos** lançados desde a rodada de 2026-09-14. Detalhe completo em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-14--checagem-de-novidades-nativas).
+
+- **Ação — Roteador (Router)** · `acoes-highlevel-cat04.html` A23.
+- **Ação — Loop** · `acoes-highlevel-cat04.html` A24.
+- **Ação — Analisar Vídeo com IA (AI Analyze Video)** · `acoes-highlevel-cat05.html` A11 (Premium).
+- **Ação — Gerar Vídeo com IA (AI Video Generation)** · `acoes-highlevel-cat05.html` A12 (Premium, Veo 3.1).
+- **Ação — WhatsApp: Indicador de Digitação (WhatsApp Typing Indicator)** · `acoes-highlevel-cat02.html` A38.
+- 🐛 **Drift corrigido na home (`index.html`)**: o gatilho Orçamento
+  (Estimate), adicionado em 17/11 (#22), nunca entrou nos totais da home
+  (seguia 87 gatilhos / 210 mockups; card Pagamentos dizia 10). E 9 cards
+  de Ações mostravam contagens antigas (ex.: Comunicação 29 → eram 37;
+  Ferramentas Internas 21 → eram 22; Pagamentos 5 → eram 9). Todos os 30
+  cards agora batem com o número real de entradas de cada página.
+- 🐛 `acoes-highlevel-cat05.html`: links 09/10 da sidebar apontavam pra
+  âncoras erradas (#a8/#a9). Corrigido. Rótulos internos de contagem das
+  páginas cat02/cat04/cat05 corrigidos (29→38, 17/21→24, 10→12).
+- Totais: **88 gatilhos + 180 ações = 268 painéis**, 211 mockups
+  interativos. "Última atualização" da home → 14 de dezembro de 2026.
+  `search-index.json` e `AUDIT-TABLE.md` regenerados;
+  `validate-mockups.js` confirma as 30 páginas OK; `auto-refine.py
+  --check` limpo.
+
 ## 2026-09-14 — Content
 **Reconcile Mistral AI removal with concurrent OpenRouter addition**
 

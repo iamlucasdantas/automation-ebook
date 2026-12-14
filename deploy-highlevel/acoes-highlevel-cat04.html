@@ -7,21 +7,21 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230B223F'/%3E%3Cpath d='M50 20 L50 80 M30 50 L70 50 M50 20 L35 38 M50 20 L65 38' stroke='%23FEB902' stroke-width='8' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
 <link rel="canonical" href="https://guia.magneticflows.com/acoes-highlevel-cat04.html" />
 
-<meta name="description" content="Guia completo das 21 ações de Ferramentas Internas do HighLevel: IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B e Formatters. Mockups interativos. Parte 04/17 do guia oficial em português." />
+<meta name="description" content="Guia completo das 24 ações de Ferramentas Internas do HighLevel: IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B, Router, Loop e Formatters. Mockups interativos. Parte 04/17 do guia oficial em português." />
 <meta name="author" content="Magnetic Funnels" />
 <meta name="keywords" content="HighLevel, Magnetic Funnels, automação, ações, if/else, wait, formatters, workflow, PT-BR" />
 
 <!-- Open Graph -->
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Ações de Ferramentas Internas — Guia HighLevel" />
-<meta property="og:description" content="Guia completo das 21 ações de Ferramentas Internas do HighLevel: IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B e Formatters. Mockups interativos. Parte 04/17 do guia oficial em português." />
+<meta property="og:description" content="Guia completo das 24 ações de Ferramentas Internas do HighLevel: IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B, Router, Loop e Formatters. Mockups interativos. Parte 04/17 do guia oficial em português." />
 <meta property="og:site_name" content="Magnetic Funnels" />
 <meta property="og:locale" content="pt_BR" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Ações de Ferramentas Internas — Guia HighLevel" />
-<meta name="twitter:description" content="Guia completo das 21 ações de Ferramentas Internas do HighLevel: IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B e Formatters. Mockups interativos. Parte 04/17 do guia oficial em português." />
+<meta name="twitter:description" content="Guia completo das 24 ações de Ferramentas Internas do HighLevel: IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B, Router, Loop e Formatters. Mockups interativos. Parte 04/17 do guia oficial em português." />
 
 
 <!--
@@ -2446,7 +2446,7 @@
 
   <input type="text" class="side-search" id="search" placeholder="Buscar ação..." />
 
-  <div class="side-section-label">Ferramentas Internas · 17 ações</div>
+  <div class="side-section-label">Ferramentas Internas · 24 ações</div>
   <nav class="side-nav">
     <a href="#a1" class="side-link"><span class="side-num">01</span>If/Else</a>
     <a href="#a2" class="side-link"><span class="side-num">02</span>Wait (Esperar)</a>
@@ -2470,6 +2470,8 @@
     <a href="#a20" class="side-link"><span class="side-num">20</span>Formatar Array</a>
     <a href="#a21" class="side-link"><span class="side-num">21</span>Formatar Texto</a>
     <a href="#a22" class="side-link"><span class="side-num">22</span>Drip (Lotes)</a>
+    <a href="#a23" class="side-link"><span class="side-num">23</span>Roteador (Router)</a>
+    <a href="#a24" class="side-link"><span class="side-num">24</span>Loop (Repetição)</a>
   </nav>
 
   <div class="side-cta-fixed">
@@ -2488,10 +2490,10 @@
 <div class="hero-area">
   <span class="hero-tag">Parte 2 · Ações · Categoria 04/14</span>
   <h1 class="hero-title">Ações de <em>Ferramentas Internas</em>.</h1>
-  <p class="hero-desc">As 21 ações de ferramentas internas controlam o fluxo da automação em si — IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B, chamadas pra outros workflows e os 4 Formatters (data, número, array, texto). São o "cérebro lógico" das automações complexas.</p>
+  <p class="hero-desc">As 24 ações de ferramentas internas controlam o fluxo da automação em si — IF/ELSE, Wait, Math, Custom Values, Goal Events, Split A/B, chamadas pra outros workflows e os 4 Formatters (data, número, array, texto). São o "cérebro lógico" das automações complexas.</p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">17</span>
+      <span class="hero-stat-num">24</span>
       <span class="hero-stat-label">Ações nesta categoria</span>
     </div>
     <div class="hero-stat">
@@ -5803,6 +5805,154 @@
     </div>
   </div>
 
+</div><div class="acao-block" id="a23" data-name="roteador (router) router">
+  <div class="acao-head">
+    <div class="acao-num">23</div>
+    <div class="acao-titles">
+      <div class="acao-cat">Ação</div>
+      <h2 class="acao-name">Roteador (Router)</h2>
+      <div class="acao-en">Router</div>
+      <div class="acao-tags"><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esta ação faz</div>
+    <div class="tblock-content">
+      <p>Parente do If/Else, com uma diferença importante: o If/Else para no <strong>primeiro</strong> ramo que bate; o Router confere <strong>todos</strong> os ramos e executa cada um que bater, um depois do outro, da esquerda pra direita. Cada ramo pode ser <strong>Custom rules</strong> (só roda se as condições baterem), <strong>Always run</strong> (roda pra todo contato) ou <strong>Fallback</strong> (só roda se nenhum outro ramo bateu).</p>
+      <p style="font-size:0.85rem;color:var(--muted);">Fonte oficial: <a href="https://ideas.gohighlevel.com/changelog/router-new-workflow-action" target="_blank" rel="noopener">changelog HighLevel</a></p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar</div>
+    <div class="use-cases">
+      <div class="use-case">
+  <div class="use-case-label">Caso</div>
+  <div class="use-case-title">Lead com vários interesses</div>
+  <div class="use-case-desc">Contato marcou "Botox" e "Preenchimento" no form → entra nos dois ramos de nutrição, não só no primeiro.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso</div>
+  <div class="use-case-title">Ramo fixo + ramos condicionais</div>
+  <div class="use-case-desc">Um ramo Always run registra o lead no CRM e os ramos Custom rules mandam a sequência certa pra cada serviço.</div>
+</div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Configurações principais</div>
+    <div class="tblock-content">
+      <p>Lista de Branches (arraste pra mudar a ordem de execução — esquerda pra direita), tipo de cada ramo (Custom rules / Always run / Fallback) e, nos ramos Custom rules, as condições em "Only continue if" (campo + operador, com mais condições ou grupos de regras).</p>
+    </div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — ACTION A23 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é exatamente o painel lateral que abre no HighLevel quando você seleciona a ação. Cada campo tem o tipo correto — não confunda dropdown com texto livre.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> <strong>Router</strong> roda <em>todos</em> os ramos que batem — If/Else roda só o primeiro.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Action Configuration</span>
+              <span>Router</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+<div class="hl-field-group"><div class="hl-field-label">Action Name <span class="req">*</span></div><input class="hl-input" value="Rotear por interesse" readonly></div><div class="hl-filter-row"><div class="hl-filter-label">Branch 1 · Type <span class="req">*</span></div><div class="hl-dropdown has-value">Custom rules</div><div class="hl-conditional"><div class="hl-conditional-note">Only continue if: Tag includes &quot;interesse-botox&quot;</div></div></div><div class="hl-filter-row"><div class="hl-filter-label">Branch 2 · Type <span class="req">*</span></div><div class="hl-dropdown has-value">Custom rules</div><div class="hl-conditional"><div class="hl-conditional-note">Only continue if: Tag includes &quot;interesse-preenchimento&quot;</div></div></div><div class="hl-filter-row"><div class="hl-filter-label">Branch 3 · Type <span class="req">*</span></div><div class="hl-dropdown has-value">Fallback</div><div class="hl-conditional"><div class="hl-conditional-note">Só roda quando nenhum outro ramo bateu</div></div></div>
+</div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Executa cada ramo que bater, em ordem.</strong>
+      </div>
+    </div>
+  </div>
+
+</div><div class="acao-block" id="a24" data-name="loop (repetição) loop">
+  <div class="acao-head">
+    <div class="acao-num">24</div>
+    <div class="acao-titles">
+      <div class="acao-cat">Ação</div>
+      <h2 class="acao-name">Loop (Repetição)</h2>
+      <div class="acao-en">Loop</div>
+      <div class="acao-tags"><span class="info-tag">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esta ação faz</div>
+    <div class="tblock-content">
+      <p>Repete as ações que estão <strong>dentro da caixa do Loop</strong> uma vez para cada item de uma lista ou para cada número de um intervalo. As ações abaixo da caixa rodam uma única vez, depois que o loop termina. Os dados do item atual ficam em <strong>Custom values → Loop Item</strong> (inclui o contador do loop). A aba <strong>Test</strong> do passo mostra cada iteração, cada ação dentro dela e o status.</p>
+      <p style="font-size:0.85rem;color:var(--muted);">Fonte oficial: <a href="https://ideas.gohighlevel.com/changelog/loop-new-workflow-action" target="_blank" rel="noopener">changelog HighLevel</a></p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar</div>
+    <div class="use-cases">
+      <div class="use-case">
+  <div class="use-case-label">Caso</div>
+  <div class="use-case-title">Itens de um pedido</div>
+  <div class="use-case-desc">Pra cada produto comprado, cria uma tarefa ou manda uma mensagem específica do item.</div>
+</div>
+<div class="use-case">
+  <div class="use-case-label">Caso</div>
+  <div class="use-case-title">Lembretes numerados</div>
+  <div class="use-case-desc">Intervalo de 1 a 3 → envia 3 lembretes usando o contador do loop no texto.</div>
+</div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Configurações principais</div>
+    <div class="tblock-content">
+      <p>Loop Over: <strong>A list of items</strong> ou <strong>A range of numbers</strong>. Dentro do loop, use Custom values → Loop Item pra mapear os campos do item atual. Num intervalo de números não há campos de item — use o contador do loop.</p>
+    </div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — ACTION A24 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é exatamente o painel lateral que abre no HighLevel quando você seleciona a ação. Cada campo tem o tipo correto — não confunda dropdown com texto livre.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint"><span class='arrow'>→</span> Só o que está <strong>dentro da caixa</strong> do Loop se repete.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Action Configuration</span>
+              <span>Loop</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+<div class="hl-field-group"><div class="hl-field-label">Action Name <span class="req">*</span></div><input class="hl-input" value="Repetir por item do pedido" readonly></div><div class="hl-filter-row"><div class="hl-filter-label">Loop Over <span class="req">*</span></div><div class="hl-dropdown has-value">A list of items</div><div class="hl-conditional"><div class="hl-conditional-note">Alternativa: A range of numbers</div></div></div><div class="hl-filter-row"><div class="hl-filter-label">Loop Item (custom value)</div><input class="hl-input" value="{{loop_item.counter}}" readonly><div class="hl-conditional"><div class="hl-conditional-note">Disponível nas ações dentro do loop</div></div></div>
+</div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Repete as ações internas por item ou número.</strong>
+      </div>
+    </div>
+  </div>
+
 </div></main>
 </div>
 
@@ -5821,7 +5971,7 @@
 
   <div class="footer-top">
     <h3>Categoria 04 completa.</h3>
-    <p>17 ações de Ferramentas Internas explicadas com impacto prático. Continue explorando as outras categorias.</p>
+    <p>24 ações de Ferramentas Internas explicadas com impacto prático. Continue explorando as outras categorias.</p>
   </div>
 
   <div class="footer-main-cta">
