@@ -1544,3 +1544,31 @@ categoria) batem com `search-index.json`: 121 gatilhos, 194 ações, 315
 painéis. `auto-refine.py --check` sem drift.
 
 Totais: **121 gatilhos + 194 ações = 315 painéis** · **211** mockups.
+
+## 🆕 Rodada 2026-12-14 — Checagem de novidades nativas
+
+Comparação do guia (121 gatilhos + 194 ações = 315 painéis, estado da
+rodada de 10/12) contra o changelog oficial e o help center via WebSearch.
+
+### Aplicado
+
+- **Video Testimonial Received** (gatilho, Reputação): doc oficial no help
+  center. Entrou em `guia-highlevel-cat02.html` G25, sem mockup animado.
+- **Start IVR Trigger aceita number pools** (changelog oficial,
+  screenshot de 11/12/2026): nota em `guia-highlevel-cat09.html` G1.
+
+### Revisto e mantido fora
+
+- **Product Viewed / Add Products To Cart**: já no guia como Viewed
+  Product (cat08 G4) e Add to Cart (cat08 G5).
+- **Router, Loop, AI Analyze Video, AI Video Generation, WhatsApp Typing
+  Indicator, Add Internal Comment, Invoke Managed Agent, Association
+  Created, Client Portal File Uploaded, Loyalty & Referral**: já no guia.
+- **Register for Ticketed Event / RSVP Event**, **Updated Spreadsheet
+  Row**, **Payment Failed**, **Form Partially Completed**: seguem sem
+  doc oficial com campos.
+- **Custom Value Updated / Media Storage Folder**: gatilhos de Managed
+  Agents, fora do Workflow Builder.
+
+Totais: **122 gatilhos + 194 ações = 316 painéis** · **211** mockups.
+`auto-refine.py --check` limpo; `validate-mockups.js` 30/30 OK.

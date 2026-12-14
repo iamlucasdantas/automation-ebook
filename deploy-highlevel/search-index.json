@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 315,
+  "total": 316,
   "items": [
     {
       "id": "g1",
@@ -553,6 +553,20 @@
       "description": "Dispara quando um cliente, usando um aparelho Android ou iOS, manda mensagem pra você a partir de um anúncio Click-to-WhatsApp (Meta Ads) ou do botão de chamada pra ação (CTA) da Página do Facebook. É o jeito de saber, dentro do workflow, que aquela conversa de WhatsApp nasceu de um anúncio — e de qual.",
       "keywords": "click to whatsapp ads anúncio clique para whatsapp ctwa facebook page cta botão página meta ads",
       "href": "guia-highlevel-cat02.html#g24"
+    },
+    {
+      "id": "g25",
+      "type": "Gatilho",
+      "name": "Depoimento em Vídeo Recebido",
+      "en": "Video Testimonial Received",
+      "category": "Reputação",
+      "tags": [
+        "Tempo real",
+        "Novo"
+      ],
+      "description": "Dispara quando um novo depoimento em vídeo é enviado por um Video Testimonial Collector do módulo de Reputação. Disponibiliza como custom values: nome, email e telefone de quem gravou, consentimento de marketing, data do envio, nome do coletor e link do vídeo.",
+      "keywords": "depoimento em vídeo recebido video testimonial received",
+      "href": "guia-highlevel-cat02.html#g25"
     },
     {
       "id": "g1",

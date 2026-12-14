@@ -10,7 +10,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 32 | 53 | 36 | **121** |
+| Gatilhos | 32 | 53 | 37 | **122** |
 | Ações | 40 | 89 | 65 | **194** |
 
 
@@ -62,6 +62,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g22 | [AI Studio — Formulário Enviado](guia-highlevel-cat02.html#g22) | AI Studio Form Submitted | 3 | 2/6 | 🟡 | [ ] | |
 | g23 | [Formulário de Lead do Google Enviado](guia-highlevel-cat02.html#g23) | Google Lead Form Submitted | 0 | 2/6 | 🔴 | [ ] | |
 | g24 | [Anúncio Click to WhatsApp](guia-highlevel-cat02.html#g24) | Click to WhatsApp Ads | 0 | 1/6 | 🔴 | [ ] | |
+| g25 | [Depoimento em Vídeo Recebido](guia-highlevel-cat02.html#g25) | Video Testimonial Received | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT03 · Agendamentos
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

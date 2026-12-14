@@ -10,6 +10,32 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-14 — Content
+**Rodada 2026-12-14: +1 gatilho nativo (Video Testimonial Received), pools de números no Start IVR; contagens e data da home atualizadas**
+
+Checagem de novidades nativas desde a rodada de 10/12 (changelog oficial
++ help center, via WebSearch). Detalhe em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-14--checagem-de-novidades-nativas).
+
+- **Novo gatilho:** **Depoimento em Vídeo Recebido (Video Testimonial
+  Received)** · `guia-highlevel-cat02.html` G25. Dispara quando chega um
+  depoimento por um Video Testimonial Collector (Reputação). Filtros:
+  Collector e Marketing Consent.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000008582-workflow-trigger-video-testimonial-received)
+- **Atualização:** **Start IVR Trigger** · `guia-highlevel-cat09.html` G1:
+  nota sobre a seleção de **number pools** no gatilho (changelog de
+  11/12/2026).
+  [Changelog oficial](https://ideas.gohighlevel.com/changelog/ivr-trigger-now-route-number-pool-calls-to-an-ivr)
+- Branches das rodadas de 13/12 (`friendly-meitner-5vyqwu`) e 14/12
+  (`friendly-meitner-1urulq`) partiram de bases antigas (24/08 e 17/11) e
+  repetiam itens que já estavam no guia. Esta rodada parte da de 10/12;
+  só o Video Testimonial Received, que faltava, foi aproveitado.
+- `index.html`: **122 gatilhos** · **194 ações** · **316 painéis** ·
+  211 mockups; card Eventos 25 gatilhos; "Última atualização: 14 de
+  dezembro de 2026".
+- ⚠ Ainda **sem merge na `main`**: o site publicado segue no estado de
+  17/11 (PR #25 cobre até 10/12).
+
 ## 2026-12-10 — Content
 **Rodada 2026-12-10: sem itens novos; contagens da home conferidas; data da home atualizada**
 
