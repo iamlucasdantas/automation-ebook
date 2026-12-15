@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 262,
+  "total": 275,
   "items": [
     {
       "id": "g1",
@@ -1234,6 +1234,161 @@
       "href": "guia-highlevel-cat13.html#g3"
     },
     {
+      "id": "g4",
+      "type": "Gatilho",
+      "name": "Nova Planilha Google",
+      "en": "New Spreadsheet",
+      "category": "Planilhas Google",
+      "tags": [
+        "Novo",
+        "Premium",
+        "Google Sheets"
+      ],
+      "description": "Dispara quando uma nova planilha (arquivo do Google Sheets) é criada no Drive selecionado da conta Google conectada.",
+      "keywords": "nova planilha google new spreadsheet",
+      "href": "guia-highlevel-cat13.html#g4"
+    },
+    {
+      "id": "g5",
+      "type": "Gatilho",
+      "name": "Nova Linha na Planilha",
+      "en": "New Spreadsheet Row",
+      "category": "Planilhas Google",
+      "tags": [
+        "Novo",
+        "Premium",
+        "Google Sheets"
+      ],
+      "description": "Dispara quando uma nova linha é adicionada depois da última linha de uma aba (sheet/tab) específica da planilha escolhida. Os valores das colunas ficam disponíveis pras ações seguintes.",
+      "keywords": "nova linha na planilha new spreadsheet row",
+      "href": "guia-highlevel-cat13.html#g5"
+    },
+    {
+      "id": "g6",
+      "type": "Gatilho",
+      "name": "Nova Aba na Planilha",
+      "en": "New Worksheet",
+      "category": "Planilhas Google",
+      "tags": [
+        "Novo",
+        "Premium",
+        "Google Sheets"
+      ],
+      "description": "Dispara quando uma nova aba (worksheet) é adicionada a uma planilha selecionada.",
+      "keywords": "nova aba na planilha new worksheet",
+      "href": "guia-highlevel-cat13.html#g6"
+    },
+    {
+      "id": "g1",
+      "type": "Gatilho",
+      "name": "Nova Mensagem no Canal",
+      "en": "New Message Posted to Channel",
+      "category": "Slack",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Premium",
+        "Slack"
+      ],
+      "description": "Dispara quando uma nova mensagem é postada no canal do Slack (público ou privado) que você selecionar.",
+      "keywords": "nova mensagem no canal new message posted to channel",
+      "href": "guia-highlevel-cat14.html#g1"
+    },
+    {
+      "id": "g2",
+      "type": "Gatilho",
+      "name": "Nova Mensagem Direta",
+      "en": "New Direct Message",
+      "category": "Slack",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Premium",
+        "Slack"
+      ],
+      "description": "Dispara quando o usuário Slack conectado recebe uma nova mensagem direta (DM).",
+      "keywords": "nova mensagem direta new direct message",
+      "href": "guia-highlevel-cat14.html#g2"
+    },
+    {
+      "id": "g3",
+      "type": "Gatilho",
+      "name": "Nova Menção",
+      "en": "New Mention",
+      "category": "Slack",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Premium",
+        "Slack"
+      ],
+      "description": "Dispara quando uma mensagem no canal selecionado menciona (@) o app da HighLevel no Slack.",
+      "keywords": "nova menção new mention",
+      "href": "guia-highlevel-cat14.html#g3"
+    },
+    {
+      "id": "g4",
+      "type": "Gatilho",
+      "name": "Nova Reação Adicionada",
+      "en": "New Reaction Added",
+      "category": "Slack",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Premium",
+        "Slack"
+      ],
+      "description": "Dispara quando alguém adiciona uma reação (emoji) a uma mensagem no canal selecionado.",
+      "keywords": "nova reação adicionada new reaction added",
+      "href": "guia-highlevel-cat14.html#g4"
+    },
+    {
+      "id": "g5",
+      "type": "Gatilho",
+      "name": "Usuário Convidado ao Canal",
+      "en": "User Invited to Channel",
+      "category": "Slack",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Premium",
+        "Slack"
+      ],
+      "description": "Dispara quando um usuário entra ou é convidado para o canal selecionado.",
+      "keywords": "usuário convidado ao canal user invited to channel",
+      "href": "guia-highlevel-cat14.html#g5"
+    },
+    {
+      "id": "g6",
+      "type": "Gatilho",
+      "name": "Nova Submissão Jotform",
+      "en": "New Submission",
+      "category": "Jotform",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Jotform"
+      ],
+      "description": "Dispara quando uma nova resposta é enviada no formulário Jotform selecionado. É baseado em webhook — chega praticamente em tempo real.",
+      "keywords": "nova submissão jotform new submission",
+      "href": "guia-highlevel-cat14.html#g6"
+    },
+    {
+      "id": "g7",
+      "type": "Gatilho",
+      "name": "Novo Documento Assinado (Jotform)",
+      "en": "New Signed Document",
+      "category": "Jotform",
+      "tags": [
+        "Novo",
+        "Polling ~5 min",
+        "Jotform"
+      ],
+      "description": "Dispara quando um documento com campo de assinatura eletrônica do Jotform é assinado.",
+      "keywords": "novo documento assinado (jotform) new signed document",
+      "href": "guia-highlevel-cat14.html#g7"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Criar Contato",
@@ -1938,6 +2093,19 @@
       "href": "acoes-highlevel-cat02.html#a37"
     },
     {
+      "id": "a38",
+      "type": "Ação",
+      "name": "WhatsApp: Indicador de Digitação",
+      "en": "WhatsApp Typing Indicator",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "whatsapp typing indicator digitando indicador",
+      "href": "acoes-highlevel-cat02.html#a38"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Webhook de Saída",
@@ -2286,6 +2454,32 @@
       "description": "",
       "keywords": "drip (liberação em lotes) drip",
       "href": "acoes-highlevel-cat04.html#a22"
+    },
+    {
+      "id": "a23",
+      "type": "Ação",
+      "name": "Router (Roteador)",
+      "en": "Router",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "router roteador ramificação múltipla branches",
+      "href": "acoes-highlevel-cat04.html#a23"
+    },
+    {
+      "id": "a24",
+      "type": "Ação",
+      "name": "Loop (Repetir)",
+      "en": "Loop",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "loop repetir iteração lista array range",
+      "href": "acoes-highlevel-cat04.html#a24"
     },
     {
       "id": "a1",

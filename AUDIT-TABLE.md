@@ -10,8 +10,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 31 | 53 | 3 | **87** |
-| Ações | 39 | 90 | 46 | **175** |
+| Gatilhos | 31 | 53 | 13 | **97** |
+| Ações | 39 | 91 | 48 | **178** |
 
 
 ## Gatilhos · 12 categorias
@@ -154,6 +154,20 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g1 | [Contato Google Criado](guia-highlevel-cat13.html#g1) | Google Contact Created | 2 | 2/6 | 🟡 | [ ] | |
 | g2 | [Novo Grupo de Contatos Google](guia-highlevel-cat13.html#g2) | New Google Contact Group | 3 | 2/6 | 🟡 | [ ] | |
 | g3 | [Resposta de Formulário Google](guia-highlevel-cat13.html#g3) | Google Form Response | 3 | 2/6 | 🟡 | [ ] | |
+| g4 | [Nova Planilha Google](guia-highlevel-cat13.html#g4) | New Spreadsheet | 0 | 2/6 | 🔴 | [ ] | |
+| g5 | [Nova Linha na Planilha](guia-highlevel-cat13.html#g5) | New Spreadsheet Row | 0 | 2/6 | 🔴 | [ ] | |
+| g6 | [Nova Aba na Planilha](guia-highlevel-cat13.html#g6) | New Worksheet | 0 | 2/6 | 🔴 | [ ] | |
+
+### CAT14 · Slack
+| # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
+|---|-----------|-----------|------------:|---------:|:-----:|:---------:|-------|
+| g1 | [Nova Mensagem no Canal](guia-highlevel-cat14.html#g1) | New Message Posted to Channel | 0 | 2/6 | 🔴 | [ ] | |
+| g2 | [Nova Mensagem Direta](guia-highlevel-cat14.html#g2) | New Direct Message | 0 | 2/6 | 🔴 | [ ] | |
+| g3 | [Nova Menção](guia-highlevel-cat14.html#g3) | New Mention | 0 | 2/6 | 🔴 | [ ] | |
+| g4 | [Nova Reação Adicionada](guia-highlevel-cat14.html#g4) | New Reaction Added | 0 | 2/6 | 🔴 | [ ] | |
+| g5 | [Usuário Convidado ao Canal](guia-highlevel-cat14.html#g5) | User Invited to Channel | 0 | 2/6 | 🔴 | [ ] | |
+| g6 | [Nova Submissão Jotform](guia-highlevel-cat14.html#g6) | New Submission | 0 | 2/6 | 🔴 | [ ] | |
+| g7 | [Novo Documento Assinado (Jotform)](guia-highlevel-cat14.html#g7) | New Signed Document | 0 | 2/6 | 🔴 | [ ] | |
 
 ## Ações · 14 categorias
 
@@ -219,6 +233,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a35 | [Enviar RCS](acoes-highlevel-cat02.html#a35) | Send RCS | 0 | 1/6 | 🔴 | [ ] | |
 | a36 | [Registrar Ligação Externa](acoes-highlevel-cat02.html#a36) | Log External Call | 0 | 3/6 | 🟡 | [ ] | |
 | a37 | [Bot de Agendamento (Conversation AI)](acoes-highlevel-cat02.html#a37) | Appointment Booking Conversation AI Bot | 0 | 2/6 | 🔴 | [ ] | |
+| a38 | [WhatsApp: Indicador de Digitação](acoes-highlevel-cat02.html#a38) | WhatsApp Typing Indicator | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT03 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -254,6 +269,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a20 | [Formatar Array](acoes-highlevel-cat04.html#a20) | Array Formatter | 2 | 3/6 | 🟡 | [ ] | |
 | a21 | [Formatar Texto](acoes-highlevel-cat04.html#a21) | Text Formatter | 3 | 3/6 | 🟢 | [ ] | |
 | a22 | [Drip (Liberação em Lotes)](acoes-highlevel-cat04.html#a22) | Drip | 0 | 2/6 | 🔴 | [ ] | |
+| a23 | [Router (Roteador)](acoes-highlevel-cat04.html#a23) | Router | 0 | 2/6 | 🔴 | [ ] | |
+| a24 | [Loop (Repetir)](acoes-highlevel-cat04.html#a24) | Loop | 0 | 3/6 | 🟡 | [ ] | |
 
 ### CAT05 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

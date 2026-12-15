@@ -242,6 +242,78 @@ colapsava o conteúdo pra 1 campo genérico por nó. A rotina semanal teria
 aberto um PR corrompendo essas 4 páginas na próxima segunda-feira. Corrigido
 adicionando as 4 aos `HAND_CRAFTED`; `--check` confirma 0 drift agora.
 
+## 🆕 Rodada 2026-12-15 — Checagem de novidades nativas
+
+Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis,
+estado da rodada 2026-08-24) com o changelog oficial da HighLevel e a
+central de ajuda, buscando itens nativos lançados desde então.
+`ideas.gohighlevel.com` e `help.gohighlevel.com` estão bloqueados no
+egress deste ambiente, então o conteúdo foi lido de forma indireta, pela
+busca web. Só foram aplicados itens com página oficial (changelog ou help
+center) que descreve os campos.
+
+### ✅ Adicionados nesta rodada (fonte oficial confirmada)
+**Gatilhos (+10 → 97)**
+1. **Google Sheets: New Spreadsheet / New Spreadsheet Row / New Worksheet**
+   (`guia-highlevel-cat13.html` G4-G6). Campos: Google Account, Drive,
+   Spreadsheet e Sheet (Tab), este último só no gatilho de linha. Incluída a
+   ressalva oficial de que a posição das linhas é rastreada (inserir no meio
+   redispara, apagar faz pular).
+   [Changelog](https://ideas.gohighlevel.com/changelog/google-sheets-trigger-workflows-from-new-spreadsheets-rows-and-worksheets)
+2. **Slack, 5 gatilhos Premium** (`guia-highlevel-cat14.html` G1-G5): New
+   Message Posted to Channel, New Direct Message (filtros opcionais de texto
+   e remetente), New Mention (precisa @mencionar o app), New Reaction Added
+   e User Invited to Channel.
+   [Changelog](https://ideas.gohighlevel.com/changelog/slack-integration-5-new-triggers-for-workflows) ·
+   [Help](https://help.gohighlevel.com/support/solutions/articles/155000009492-slack-workflow-triggers-setup-filters-and-examples)
+3. **Jotform: New Submission (webhook) e New Signed Document (polling de
+   ~5 min)** (`guia-highlevel-cat14.html` G6-G7).
+   [Help](https://help.gohighlevel.com/support/solutions/articles/155000008802-workflow-triggers-and-actions-jotform)
+
+**Ações (+3 → 178)**
+4. **Router** (`acoes-highlevel-cat04.html` A23): o contato entra em todos
+   os ramos cujas condições batem, da esquerda pra direita. Os tipos de ramo
+   são Custom rules, Always run e Fallback.
+   [Changelog](https://ideas.gohighlevel.com/changelog/router-new-workflow-action)
+5. **Loop** (`acoes-highlevel-cat04.html` A24): a fonte é uma lista (array
+   de um passo anterior) ou um intervalo de números. O modo padrão é
+   Sequential, com toggle Parallel.
+   [Changelog](https://ideas.gohighlevel.com/changelog/loop-new-workflow-action)
+6. **WhatsApp Typing Indicator** (`acoes-highlevel-cat02.html` A38): o
+   indicador some na resposta ou após 25s e marca a mensagem do cliente
+   como lida.
+   [Changelog](https://ideas.gohighlevel.com/changelog/whatsapp-typing-indicator-action-for-workflows)
+
+### 🔍 Candidatos encontrados, NÃO aplicados
+- **Google Sheets: Updated Row**, citado só por fonte de terceiros (WeekCRM).
+  O changelog oficial lista 3 gatilhos, não 4.
+- **Jotform: Create Submission** (ação): é nativa, mas ficou para uma
+  rodada que defina onde entram as ações de apps de terceiros (junto com
+  Monday.com, Jira, Linear, Housecall Pro, Apify, Browse AI, OpenRouter e
+  Manus, ainda pendentes).
+- **Loyalty & Referral**: 12 gatilhos + 5 ações, em **Labs**, de
+  01/12/2026. São recurso experimental, e os nomes vêm só de resumos de
+  terceiros.
+- **Managed Agents**: gatilhos de pasta do Media Storage e de mudança
+  monitorada (01/12/2026). Também só aparecem em resumos de terceiros.
+- **Association Created** (Labs), **Viewed Product / Add to Cart**
+  (beta privado) e **Social Planner** (beta privado).
+- **Client Portal: File Uploaded**, sem data nem campos confirmados.
+- **AI Video Generation** (ação), citada em resumo de outubro sem detalhe.
+- Melhorias em itens existentes, sem mudar a contagem: Split com
+  distribuição even/weighted, Send Email para os contatos associados a uma
+  oportunidade e operadores Has Changed / Has Changed To no Opportunity
+  Changed. Precisam de validação dos nomes exatos dos campos antes de
+  entrar nos painéis.
+
+### ⚠ Problema de layout pré-existente (não corrigido)
+Nas páginas de Ações que receberam itens em 2026-08-10 (ex.: cat02 A30+,
+cat04 A22), os blocos novos ficam **fora do `<main>`** por causa de `</div>`
+desbalanceados herdados daquela rodada. Eles aparecem sem a sidebar à
+esquerda, embora o conteúdo esteja íntegro e o validador passe. Os blocos
+desta rodada (cat02 A38, cat04 A23/A24) seguem os vizinhos e herdam o mesmo
+comportamento. A correção pede uma rodada própria de balanceamento de tags.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

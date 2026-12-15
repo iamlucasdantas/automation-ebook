@@ -10,6 +10,49 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-15 — Content
+**Checagem de novidades nativas: +10 gatilhos, +3 ações, nova categoria de gatilhos (Slack & Jotform)**
+
+Rotina diária comparou o guia (87 gatilhos + 175 ações = 262 painéis)
+com o changelog oficial da HighLevel e a central de ajuda, buscando itens
+nativos lançados depois da rodada de 2026-08-24. Detalhes completos em
+[AUDIT.md](./AUDIT.md#-rodada-2026-12-15--checagem-de-novidades-nativas).
+
+**Gatilhos (+10)**
+- `guia-highlevel-cat13.html` (Google Integrações) +3 gatilhos do Google Sheets:
+  G4 **Nova Planilha** (New Spreadsheet), G5 **Nova Linha na Planilha**
+  (New Spreadsheet Row) e G6 **Nova Aba** (New Worksheet).
+- **NOVA `guia-highlevel-cat14.html` · Slack & Jotform** (7 gatilhos):
+  - Slack (Premium, 5): New Message Posted to Channel, New Direct Message,
+    New Mention, New Reaction Added, User Invited to Channel.
+  - Jotform (2): New Submission (webhook) e New Signed Document
+    (polling de ~5 min).
+
+**Ações (+3)**
+- `acoes-highlevel-cat04.html` A23 **Router** (vários ramos avaliados; o
+  contato entra em todos os que baterem) e A24 **Loop** (lista ou
+  intervalo de números; Sequential ou Parallel).
+- `acoes-highlevel-cat02.html` A38 **WhatsApp: Indicador de Digitação**
+  (WhatsApp Typing Indicator).
+
+**Homepage e superfícies de deploy**
+- `index.html`: 97 gatilhos · 178 ações · 275 painéis · 31 categorias; card
+  novo da cat14 de Gatilhos; "Última atualização" passou para 15 de
+  dezembro de 2026. Os contadores de todos os cards foram recalculados a
+  partir do `search-index.json`: vários cards de Ações estavam
+  desatualizados desde a rodada de 2026-08-10 (ex.: Comunicação mostrava
+  29, agora 38; Contatos mostrava 16, agora 18).
+- Denominadores "Categoria NN/12, /13, /14, /15" corrigidos para /14
+  (Gatilhos) e /17 (Ações) em hero-tags, breadcrumbs e rodapés.
+- `sitemap.xml` +cat14 (32 URLs); `search-index.json` e `AUDIT-TABLE.md`
+  regenerados; `scripts/auto-refine.py` → `guia-highlevel-cat14.html`
+  adicionada a `HAND_CRAFTED`.
+- Itens novos seguem o padrão da rodada 2026-08-10: texto, casos de uso,
+  filtros e painel de configuração, sem mockup animado. A contagem de
+  mockups continua em 210.
+- `validate-mockups.js`: as 31 páginas passaram. `auto-refine.py --check`:
+  nenhuma divergência.
+
 ## 2026-08-24 — Deploy
 **SEO audit + fix: duplicate titles/descriptions, missing canonicals, stale sitemap**
 
