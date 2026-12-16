@@ -10,6 +10,39 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-16 — Content
+**Checagem de novidades nativas: +6 ações, +1 gatilho; contagens do índice corrigidas**
+
+Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis,
+estado da rodada 2026-08-24) contra o changelog oficial da HighLevel em
+busca de itens **nativos** lançados desde então. Só entraram itens com
+página oficial (ideas.gohighlevel.com/changelog ou help.gohighlevel.com)
+descrevendo os campos. Detalhe completo em [AUDIT.md](./AUDIT.md#-rodada-2026-12-16--checagem-de-novidades-nativas).
+
+- **cat04 Ferramentas Internas** +3: **Router** (A23 — roda todas as
+  branches que batem; Custom rules / Always run / Fallback), **Loop**
+  (A24 — lista de itens ou intervalo de números, toggle Parallel),
+  **A/B Test** (A25 — 2–10 caminhos, critério de vitória, roteia pro
+  vencedor; via Labs).
+- **cat05 Workflow AI** +2: **AI Analyze Video** (A11 — Gemini analisa
+  vídeo público) e **AI Video Generation** (A12 — Veo 3.1, devolve Video
+  URL). Ambas premium.
+- **cat02 Comunicação** +1: **WhatsApp Typing Indicator** (A38 —
+  "digitando..." até a resposta ou 25s; marca a mensagem como lida).
+- **Gatilhos cat10** +1: **Social Planner Posts** (G4 — dispara por
+  status do post: Approval Requested/Approved/Rejected/Scheduled/
+  Published/Failed; filtros de plataforma, conta, tipo, categoria, tags).
+- 🐛 **Drift corrigido no `index.html`**: os cards de Ações nunca foram
+  atualizados depois da rodada de 2026-08-10 (+45 ações) — somavam 149 em
+  vez de 175. Todos os cards recontados programaticamente a partir das
+  páginas. Mesmo drift corrigido no texto interno (meta, hero, sidebar,
+  rodapé) de `acoes-highlevel-cat01/02/04/05/06/07/08/09/13.html`.
+- `index.html`: hero-stats, tab-count, section-labels e meta descriptions
+  recontados; "Última atualização: 16 de dezembro de 2026".
+- Totais: **88 gatilhos + 181 ações = 269 painéis** · 30 páginas ·
+  `validate-mockups.js` OK · `auto-refine.py --check` 0 drift ·
+  `search-index.json` e `AUDIT-TABLE.md` regenerados.
+
 ## 2026-08-24 — Deploy
 **SEO audit + fix: duplicate titles/descriptions, missing canonicals, stale sitemap**
 

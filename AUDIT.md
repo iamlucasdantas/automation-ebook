@@ -242,6 +242,44 @@ colapsava o conteúdo pra 1 campo genérico por nó. A rotina semanal teria
 aberto um PR corrompendo essas 4 páginas na próxima segunda-feira. Corrigido
 adicionando as 4 aos `HAND_CRAFTED`; `--check` confirma 0 drift agora.
 
+## 🆕 Rodada 2026-12-16 — Checagem de novidades nativas
+
+Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis)
+contra o changelog oficial da HighLevel em busca de itens nativos lançados
+desde 2026-08-24. `ideas.gohighlevel.com` e `help.gohighlevel.com` seguem
+bloqueados por egress direto neste ambiente — a checagem usou busca web
+restrita a esses dois domínios oficiais.
+
+### ✅ Adicionados nesta rodada (fonte oficial confirmada)
+1. **Router** · `acoes-highlevel-cat04.html` A23 — [changelog](https://ideas.gohighlevel.com/changelog/router-new-workflow-action) (29/10/2026)
+2. **Loop** · `acoes-highlevel-cat04.html` A24 — [changelog](https://ideas.gohighlevel.com/changelog/loop-new-workflow-action) (28/10/2026)
+3. **A/B Test** · `acoes-highlevel-cat04.html` A25 — [help](https://help.gohighlevel.com/support/solutions/articles/155000009305-workflow-action-a-b-test) (Labs)
+4. **AI Analyze Video** · `acoes-highlevel-cat05.html` A11 — [changelog](https://ideas.gohighlevel.com/changelog/ai-analyze-video-new-workflow-action)
+5. **AI Video Generation** · `acoes-highlevel-cat05.html` A12 — [help](https://help.gohighlevel.com/support/solutions/articles/155000009513-workflow-action-ai-video-generation)
+6. **WhatsApp Typing Indicator** · `acoes-highlevel-cat02.html` A38 — [changelog](https://ideas.gohighlevel.com/changelog/whatsapp-typing-indicator-action-for-workflows)
+7. **Social Planner Posts** (gatilho) · `guia-highlevel-cat10.html` G4 — [changelog](https://ideas.gohighlevel.com/changelog/create-workflows-with-social-planner-posts)
+
+Nenhum ganhou mockup animado (só painel de config + filtros), pra não
+inventar fluxo além do documentado. Nome exato do campo no builder: validar
+na UI na próxima vez que abrir o HL (⚠ nível "Média").
+
+### 🔍 Candidatos encontrados, NÃO aplicados (precisam de validação humana)
+- **Jotform** (~20/09/2026) — 2 gatilhos (New Submission, New Signed Document) + 1 ação (Create Submission). Só fonte de terceiros; changelog oficial não acessado.
+- **Loyalty & Referral** (~01/12/2026, Labs) — 12 gatilhos + 5 ações. [Changelog](https://ideas.gohighlevel.com/changelog/loyalty-referral-workflow-triggers-and-actions) não lista os nomes exatos dos 17 itens nos resultados — precisa de rodada dedicada.
+- **Client Portal File Uploaded** e **User Signup (Client Portal / Memberships)** — gatilhos nativos com changelog oficial ([1](https://ideas.gohighlevel.com/changelog/workflow-trigger-for-file-uploads-via-client-portal), [2](https://ideas.gohighlevel.com/changelog/introducing-user-signup-workflow-trigger-for-client-portal)), agora numa categoria própria "Client Portal". Data e filtros exatos não confirmados.
+- **Media Storage folder trigger** e **Custom Value changed trigger** — só fonte de terceiros.
+- **Google Sheets / Slack triggers** (fim de out/2026) — só fonte de terceiros.
+- **Live chat: imagem + até 5 botões** e **Send Email pra todos os contatos da oportunidade** — anunciados no LevelUp Day 2026, em beta privado.
+
+### ✏️ Melhorias em itens existentes (não aplicadas — validar)
+- **Split** (A17 cat04) ganhou distribuição even e weighted além de random (sem. 09–13/11/2026, fonte de terceiros).
+- **Opportunity Changed** (gatilho cat04) — operadores Has Changed / Has Changed To ([changelog](https://ideas.gohighlevel.com/changelog/workflow-updates-enhanced-opportunity-changed-trigger)); conferir se o painel atual já cobre.
+
+### 🐛 Drift corrigido
+Cards de Ações no `index.html` somavam 149 (estado pré-2026-08-10) em vez
+de 175 reais. Recontados a partir das páginas. Textos internos de 9 páginas
+de Ações também corrigidos.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

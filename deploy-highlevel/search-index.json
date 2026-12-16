@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 262,
+  "total": 269,
   "items": [
     {
       "id": "g1",
@@ -1045,6 +1045,21 @@
       "href": "guia-highlevel-cat10.html#g3"
     },
     {
+      "id": "g4",
+      "type": "Gatilho",
+      "name": "Posts do Social Planner",
+      "en": "Social Planner Posts",
+      "category": "Social Planner",
+      "tags": [
+        "Novo",
+        "Tempo real",
+        "Social Planner"
+      ],
+      "description": "Dispara quando um post do Social Planner muda de status: Approval Requested, Approved, Approval Rejected, Scheduled, Published ou Failed. Automatiza a operação de redes sociais — aprovação, aviso de publicação e alerta de falha.",
+      "keywords": "posts do social planner social planner posts publicação agendado aprovado falhou",
+      "href": "guia-highlevel-cat10.html#g4"
+    },
+    {
       "id": "g1",
       "type": "Gatilho",
       "name": "Acesso a Grupo",
@@ -1938,6 +1953,19 @@
       "href": "acoes-highlevel-cat02.html#a37"
     },
     {
+      "id": "a38",
+      "type": "Ação",
+      "name": "WhatsApp: Indicador de Digitação",
+      "en": "WhatsApp Typing Indicator",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "whatsapp indicador de digitação typing indicator digitando whatsapp",
+      "href": "acoes-highlevel-cat02.html#a38"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Webhook de Saída",
@@ -2288,6 +2316,46 @@
       "href": "acoes-highlevel-cat04.html#a22"
     },
     {
+      "id": "a23",
+      "type": "Ação",
+      "name": "Router (Roteador de Branches)",
+      "en": "Router",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "router roteador branches ramificação múltiplas condições router",
+      "href": "acoes-highlevel-cat04.html#a23"
+    },
+    {
+      "id": "a24",
+      "type": "Ação",
+      "name": "Loop (Repetir Ações)",
+      "en": "Loop",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "loop repetir iterar lista array range intervalo for each loop",
+      "href": "acoes-highlevel-cat04.html#a24"
+    },
+    {
+      "id": "a25",
+      "type": "Ação",
+      "name": "Teste A/B (com vencedor)",
+      "en": "A/B Test",
+      "category": "Ação",
+      "tags": [
+        "Novo",
+        "Labs"
+      ],
+      "description": "",
+      "keywords": "a/b test teste ab experimento vencedor conversão goal split ab test",
+      "href": "acoes-highlevel-cat04.html#a25"
+    },
+    {
       "id": "a1",
       "type": "Ação",
       "name": "Generate Text (Texto)",
@@ -2423,6 +2491,34 @@
       "description": "",
       "keywords": "decisor com ia ai decision maker",
       "href": "acoes-highlevel-cat05.html#a10"
+    },
+    {
+      "id": "a11",
+      "type": "Ação",
+      "name": "Analisar Vídeo com IA",
+      "en": "AI Analyze Video",
+      "category": "Ação",
+      "tags": [
+        "Novo",
+        "Premium"
+      ],
+      "description": "",
+      "keywords": "analisar vídeo com ia ai analyze video gemini youtube vídeo",
+      "href": "acoes-highlevel-cat05.html#a11"
+    },
+    {
+      "id": "a12",
+      "type": "Ação",
+      "name": "Gerar Vídeo com IA",
+      "en": "AI Video Generation",
+      "category": "Ação",
+      "tags": [
+        "Novo",
+        "Premium"
+      ],
+      "description": "",
+      "keywords": "gerar vídeo com ia ai video generation veo google vídeo",
+      "href": "acoes-highlevel-cat05.html#a12"
     },
     {
       "id": "a1",
