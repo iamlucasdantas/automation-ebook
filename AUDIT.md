@@ -1572,3 +1572,32 @@ rodada de 10/12) contra o changelog oficial e o help center via WebSearch.
 
 Totais: **122 gatilhos + 194 ações = 316 painéis** · **211** mockups.
 `auto-refine.py --check` limpo; `validate-mockups.js` 30/30 OK.
+
+## 🆕 Rodada 2026-12-17 — Checagem de novidades nativas
+
+Comparação do guia (122 gatilhos + 194 ações = 316 painéis, estado da
+rodada de 14/12) contra o changelog oficial e o help center via WebSearch.
+`ideas.gohighlevel.com` e os sites de resumo semanal seguem bloqueados pra
+acesso direto neste ambiente.
+
+### Aplicado
+
+Nenhum item novo. Nenhuma entrada de workflow no changelog posterior a
+14/12 apareceu nas buscas (as entradas de 14–15/12 são de Managed Agents,
+fora do Workflow Builder).
+
+### Revisto e mantido fora
+
+- **Itens das rodadas avulsas de 15/12 e 16/12** (Router, Loop, A/B Test,
+  AI Analyze Video, AI Video Generation, WhatsApp Typing Indicator,
+  Social Planner Posts, Google Sheets New Spreadsheet/Row/Worksheet,
+  Community leaderboard, User Replied, Create Appointment Note): já no
+  guia.
+- **Slack — 5 gatilhos premium**: segue pendente de decisão humana
+  (categoria nova ou não; filtros de New Reaction Added e New Message
+  Posted to Channel sem fonte oficial).
+- **Jotform — 2 gatilhos**: integração de terceiros, fora do escopo
+  "só nativos".
+- **Inbound DND**: já coberto (Contact DND G3 com DND Direction).
+
+Totais: **122 gatilhos + 194 ações = 316 painéis** · **211** mockups.

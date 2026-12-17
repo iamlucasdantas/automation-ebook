@@ -10,6 +10,26 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-17 — Content
+**Rodada 2026-12-17: sem itens novos; consolida as rodadas avulsas de 13–16/12; data da home atualizada**
+
+Checagem de novidades nativas desde a rodada de 14/12 (changelog oficial
++ help center, via WebSearch — `ideas.gohighlevel.com` segue bloqueado
+pra acesso direto). Nenhum gatilho ou ação nativa nova encontrada.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-17--checagem-de-novidades-nativas).
+
+- As rodadas de 15/12 (`friendly-meitner-fubond`) e 16/12
+  (`friendly-meitner-eoz7q5`) partiram da `main` (estado de 17/11) e não
+  da linha de 14/12. Todos os itens que elas adicionaram (Router, Loop,
+  A/B Test, AI Analyze Video, AI Video Generation, WhatsApp Typing
+  Indicator, Social Planner Posts, 3 gatilhos do Google Sheets) já estão
+  no guia. Ficaram de fora só os 5 gatilhos premium do Slack e os 2 do
+  Jotform da rodada de 15/12 (ver AUDIT).
+- Homepage conferida contra `search-index.json`: hero, meta tags, abas e
+  os 30 cards batem. Totais inalterados: **122 gatilhos + 194 ações =
+  316 painéis** · 211 mockups. `index.html`: "Última atualização: 17 de
+  dezembro de 2026".
+
 ## 2026-12-14 — Content
 **Rodada 2026-12-14: +1 gatilho nativo (Video Testimonial Received), pools de números no Start IVR; contagens e data da home atualizadas**
 
