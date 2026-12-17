@@ -7,21 +7,21 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230B223F'/%3E%3Cpath d='M50 20 L50 80 M30 50 L70 50 M50 20 L35 38 M50 20 L65 38' stroke='%23FEB902' stroke-width='8' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
 <link rel="canonical" href="https://guia.magneticflows.com/acoes-highlevel-cat12.html" />
 
-<meta name="description" content="Guia completo das 5 ações de IVR do HighLevel: tocar mensagens, menus de navegação, coletar input, transferir e encerrar ligações. Parte 12/17 do guia oficial em português." />
+<meta name="description" content="Guia completo das 6 ações de IVR do HighLevel: tocar mensagens, menus de navegação, coletar input, transferir e encerrar ligações e gravar correio de voz. Parte 12/17 do guia oficial em português." />
 <meta name="author" content="Magnetic Funnels" />
 <meta name="keywords" content="HighLevel, Magnetic Funnels, automação, ações, IVR, ligações, workflow, PT-BR" />
 
 <!-- Open Graph -->
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Ações de IVR — Guia HighLevel" />
-<meta property="og:description" content="Guia completo das 5 ações de IVR do HighLevel: tocar mensagens, menus de navegação, coletar input, transferir e encerrar ligações. Parte 12/17 do guia oficial em português." />
+<meta property="og:description" content="Guia completo das 6 ações de IVR do HighLevel: tocar mensagens, menus de navegação, coletar input, transferir e encerrar ligações e gravar correio de voz. Parte 12/17 do guia oficial em português." />
 <meta property="og:site_name" content="Magnetic Funnels" />
 <meta property="og:locale" content="pt_BR" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Ações de IVR — Guia HighLevel" />
-<meta name="twitter:description" content="Guia completo das 5 ações de IVR do HighLevel: tocar mensagens, menus de navegação, coletar input, transferir e encerrar ligações. Parte 12/17 do guia oficial em português." />
+<meta name="twitter:description" content="Guia completo das 6 ações de IVR do HighLevel: tocar mensagens, menus de navegação, coletar input, transferir e encerrar ligações e gravar correio de voz. Parte 12/17 do guia oficial em português." />
 
 
 <!--
@@ -2446,13 +2446,14 @@
 
   <input type="text" class="side-search" id="search" placeholder="Buscar ação..." />
 
-  <div class="side-section-label">IVR · 5 ações</div>
+  <div class="side-section-label">IVR · 6 ações</div>
   <nav class="side-nav">
     <a href="#a1" class="side-link"><span class="side-num">01</span>Tocar Mensagem (Say/Play)</a>
     <a href="#a2" class="side-link"><span class="side-num">02</span>Menu IVR</a>
     <a href="#a3" class="side-link"><span class="side-num">03</span>Coletar Input</a>
     <a href="#a4" class="side-link"><span class="side-num">04</span>Transferir Ligação</a>
     <a href="#a5" class="side-link"><span class="side-num">05</span>Encerrar Chamada</a>
+    <a href="#a6" class="side-link"><span class="side-num">06</span>Gravar Correio de Voz</a>
   </nav>
 
   <div class="side-cta-fixed">
@@ -2471,7 +2472,7 @@
 <div class="hero-area">
   <span class="hero-tag">Parte 2 · Ações · Categoria 12/14</span>
   <h1 class="hero-title">Ações de <em>IVR</em>.</h1>
-  <p class="hero-desc">5 ações pro sistema de voz interativa — tocar mensagens, menus de navegação, coletar input via teclas, transferir ligações, encerrar chamadas.</p>
+  <p class="hero-desc">6 ações pro sistema de voz interativa — tocar mensagens, menus de navegação, coletar input via teclas, transferir ligações, encerrar chamadas e gravar correio de voz.</p>
   <div class="hero-stats">
     <div class="hero-stat">
       <span class="hero-stat-num">5</span>
@@ -2931,6 +2932,7 @@
     <div class="tblock-label">O que esta ação faz</div>
     <div class="tblock-content">
       <p>Transfere ligação pra número externo ou ramal interno. Usado pra rotear pra vendedores, equipes especializadas, ou outros sistemas.</p>
+      <p><strong>Atualização (05/12/2026):</strong> se quem ligou desligar no meio de uma <strong>transferência assistida (warm transfer)</strong>, o workflow de IVR não fica mais parado nesta etapa (Connect Call no builder): ele segue pro próximo passo. Correção publicada no pacote "Calling improvements" do <a href="https://ideas.gohighlevel.com/changelog" target="_blank" rel="noopener">changelog oficial</a>.</p>
     </div>
   </div>
 
@@ -3200,6 +3202,93 @@
     </div>
   </div>
 
+</div><div class="acao-block" id="a6" data-name="gravar correio de voz record voicemail ivr voicemail caixa postal recado gravação">
+  <div class="acao-head">
+    <div class="acao-num">6</div>
+    <div class="acao-titles">
+      <div class="acao-cat">Ação</div>
+      <h2 class="acao-name">Gravar Correio de Voz</h2>
+      <div class="acao-en">Record Voicemail</div>
+      <div class="acao-tags"><span class="info-tag new">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esta ação faz</div>
+    <div class="tblock-content">
+      <p>Deixa quem ligou <strong>gravar um recado de voz</strong> dentro do fluxo de IVR — normalmente quando ninguém está disponível pra atender ou fora do horário comercial. É uma ação de IVR: entra em workflows iniciados pelo gatilho <a href="guia-highlevel-cat09.html#g1">Start IVR Trigger</a>.</p>
+      <p>Não confunda com a ação <a href="acoes-highlevel-cat02.html#a5">Voicemail</a> de Comunicação, que <strong>envia</strong> um áudio pro contato (voicemail drop). Aqui é o contrário: é o contato que <strong>deixa</strong> a mensagem durante a ligação recebida.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar</div>
+    <div class="use-cases"><div class="use-case"><div class="use-case-label">Caso 01</div><div class="use-case-title">Fora do horário</div><div class="use-case-desc">Ligação fora do expediente → mensagem de aviso → Record Voicemail pra pessoa deixar o recado.</div></div>
+<div class="use-case"><div class="use-case-label">Caso 02</div><div class="use-case-title">Equipe ocupada</div><div class="use-case-desc">Mensagem avisando que ninguém pode atender agora → Record Voicemail → Hangup Call.</div></div>
+<div class="use-case"><div class="use-case-label">Caso 03</div><div class="use-case-title">Opção do menu</div><div class="use-case-desc">"Tecle 3 pra deixar um recado" no Gather Input → ramo com Record Voicemail.</div></div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Configurações principais</div>
+    <div class="tblock-content">
+      <p><strong>Add Voice Instructions</strong> (opcional) — instrução tocada antes da gravação, em texto convertido em voz ou áudio pré-gravado. <strong>Play Beep</strong> (opcional) — toca um bipe logo antes de a gravação começar.</p>
+      <p><strong>Stop Recording After</strong> (obrigatório) — segundos de silêncio que encerram a gravação; o guia oficial de IVR cita 5 segundos como padrão. <strong>Stop Recording on Keypress</strong> (opcional) — tecla que encerra a gravação (0–9, * ou #); sem tecla definida, a gravação só para pelo silêncio.</p>
+      <p><strong>Max Recording Length</strong> (obrigatório) — duração máxima em segundos. O guia oficial de IVR cita o intervalo de 1 a 14.400 segundos com padrão de 3.600; o artigo da ação usa 360 no exemplo. Confira o valor que aparece no seu builder.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint">Ação de IVR, usada com o gatilho <strong>Start IVR Trigger</strong>. Os valores abaixo são exemplos.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Action Configuration</span>
+              <span>Record Voicemail</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+      <div class="hl-field-group">
+        <div class="hl-field-label">Action Name <span class="req">*</span></div>
+        <input class="hl-input" value="Gravar recado fora do horário" readonly>
+      </div>
+      <div class="hl-filter-row">
+        <div class="hl-filter-label">Add Voice Instructions</div>
+        <input class="hl-input" value="Deixe seu recado após o bipe." readonly>
+      </div>
+      <div class="hl-filter-row">
+        <div class="hl-filter-label">Play Beep</div>
+        <div class="hl-dropdown has-value">Ativado</div>
+      </div>
+      <div class="hl-filter-row">
+        <div class="hl-filter-label">Stop Recording After <span class="req">*</span></div>
+        <input class="hl-input" value="5" readonly>
+      </div>
+      <div class="hl-filter-row">
+        <div class="hl-filter-label">Stop Recording on Keypress</div>
+        <div class="hl-dropdown has-value">#</div>
+      </div>
+      <div class="hl-filter-row">
+        <div class="hl-filter-label">Max Recording Length <span class="req">*</span></div>
+        <input class="hl-input" value="360" readonly>
+      </div>
+          </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Grava o recado de quem ligou dentro do fluxo de IVR. <a href="https://help.gohighlevel.com/support/solutions/articles/155000003373-workflow-action-record-voicemail" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Doc oficial</a></strong>
+      </div>
+    </div>
+  </div>
+
 </div></main>
 </div>
 
@@ -3218,7 +3307,7 @@
 
   <div class="footer-top">
     <h3>Categoria 12 completa.</h3>
-    <p>5 ações de IVR explicadas com impacto prático. Continue explorando as outras categorias.</p>
+    <p>6 ações de IVR explicadas com impacto prático. Continue explorando as outras categorias.</p>
   </div>
 
   <div class="footer-main-cta">
