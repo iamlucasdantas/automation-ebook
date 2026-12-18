@@ -1601,3 +1601,33 @@ fora do Workflow Builder).
 - **Inbound DND**: já coberto (Contact DND G3 com DND Direction).
 
 Totais: **122 gatilhos + 194 ações = 316 painéis** · **211** mockups.
+
+## 🆕 Rodada 2026-12-18 — Checagem de novidades nativas
+
+Comparação do guia (122 gatilhos + 194 ações = 316 painéis, estado da
+rodada de 17/12) contra o changelog oficial e o help center via WebSearch.
+`ideas.gohighlevel.com` e os sites de resumo semanal (subaccounthq,
+ghlweekly) seguem bloqueados pra acesso direto neste ambiente.
+
+### Aplicado
+
+Nenhum item novo. Nenhuma entrada de gatilho ou ação de workflow
+posterior a 17/12 apareceu nas buscas.
+
+### Revisto e mantido fora
+
+- **Conversation AI — 4 gatilhos outbound (15/12)** (cancelamento,
+  no-show, ligação concluída, pesquisa enviada): são gatilhos do bot de
+  Conversation AI, não do Workflow Builder.
+- **Managed Agents — acesso a qualquer contato (15/12)** e **pastas de
+  Trigger Links (14–15/12)**: fora do Workflow Builder.
+- **Add Internal Comment, Scheduler, Client Portal File Uploaded, User
+  Signup, Update Custom Value, Social Planner, Loyalty & Referral**: já
+  no guia.
+- **Custom Value Updated / Media Storage Folder**: gatilhos de Managed
+  Agents, fora do Workflow Builder (mesma conclusão de 03/12).
+- **Slack (5 gatilhos premium)**: segue pendente de decisão humana.
+
+Totais: **122 gatilhos + 194 ações = 316 painéis** · 13 + 17 = 30
+categorias. Homepage conferida contra `search-index.json` (hero, meta
+tags, abas e os 30 cards batem). `auto-refine.py --check` limpo.

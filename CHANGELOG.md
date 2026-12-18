@@ -10,6 +10,22 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-18 — Content
+**Rodada 2026-12-18: sem itens novos; data da home atualizada**
+
+Checagem de novidades nativas desde a rodada de 17/12 (changelog oficial
++ help center, via WebSearch — `ideas.gohighlevel.com` segue bloqueado
+pra acesso direto). Nenhum gatilho ou ação nativa nova do Workflow
+Builder encontrada. Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-18--checagem-de-novidades-nativas).
+
+- Revistos e mantidos fora: 4 gatilhos outbound do Conversation AI
+  (15/12) e itens de Managed Agents / Trigger Links — não são do
+  Workflow Builder.
+- Homepage conferida contra `search-index.json`: hero, meta tags, abas e
+  os 30 cards batem. Totais inalterados: **122 gatilhos + 194 ações =
+  316 painéis**. `index.html`: "Última atualização: 18 de dezembro de
+  2026".
+
 ## 2026-12-17 — Content
 **Rodada 2026-12-17: sem itens novos; consolida as rodadas avulsas de 13–16/12; data da home atualizada**
 
