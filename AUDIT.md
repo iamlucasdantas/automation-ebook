@@ -242,6 +242,57 @@ colapsava o conteúdo pra 1 campo genérico por nó. A rotina semanal teria
 aberto um PR corrompendo essas 4 páginas na próxima segunda-feira. Corrigido
 adicionando as 4 aos `HAND_CRAFTED`; `--check` confirma 0 drift agora.
 
+## 🆕 Rodada 2026-12-21 — Checagem de novidades nativas
+
+Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis,
+estado da rodada 2026-08-24) contra o changelog oficial
+(`ideas.gohighlevel.com`) e a base de ajuda (`help.gohighlevel.com`) em
+busca de gatilhos/ações **nativos** lançados desde então. Igual à rodada
+anterior, `ideas.gohighlevel.com` está bloqueado por egress direto — a
+checagem usou busca web para ler o conteúdo indiretamente.
+
+### ✅ Adicionados nesta rodada (fonte oficial confirmada)
+1. **Gatilho — Associação Criada (Association Created)** · `guia-highlevel-cat01.html`
+   G13. Beta — ativar em Settings → Labs. Dispara quando dois registros do
+   CRM são vinculados (Contatos, Oportunidades, Custom Objects, Companies);
+   funciona em workflows padrão, de Custom Object e de Empresa. Campos:
+   **Association created with** (objeto) + filtro **Association Label**.
+   [Changelog oficial](https://ideas.gohighlevel.com/changelog/association-created-trigger-start-workflows-when-crm-records-are-linked)
+2. **Ação — Buscar Empresa (Find Company)** · `acoes-highlevel-cat16.html` A10.
+3. **Ação — Buscar Registro de Objeto (Find Object Record)** · `acoes-highlevel-cat16.html` A11.
+   Ambas: filtros com lógica AND, desempate **Earliest / Latest Created
+   Record**, saídas **Record Found / Record Not Found**. Find Company só em
+   workflows de Empresa; Find Object Record só em workflows de Custom Object.
+   [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000006483-workflow-action-find-object-record-find-company)
+
+Totais atualizados: **88 gatilhos + 177 ações = 265 entries, 211 mockups**
+(homepage, search-index.json e AUDIT-TABLE.md regenerados).
+
+### 🔍 Candidatos encontrados, NÃO aplicados (precisam de validação humana)
+Nativos/oficiais, mas sem os nomes exatos de campos disponíveis — nenhum
+campo foi inventado:
+- **Help Desk / Tickets** (Labs, ~17/12/2026) — 5 gatilhos (ticket criado,
+  atualizado, cliente respondeu, aviso de SLA, SLA violado) + 6 ações
+  (criar, atualizar, buscar, atribuir, responder por email, nota interna).
+  Ligado ao plano de agência $497. Daria uma categoria nova inteira.
+  [Anúncio](https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs) ·
+  [Doc](https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing)
+- **Client Portal — User Signup** (gatilho, ~nov/2026) — dispara quando
+  alguém se cadastra pelo Client Portal (diferente do "Nova Inscrição" de
+  Cursos). Filtros não confirmados.
+  [Doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000009844-client-portal-user-signup-workflow-trigger)
+- **Managed Agents** (Labs, ~01/12/2026) — 12 gatilhos + 5 ações segundo
+  digests de terceiros; ainda mudando.
+- **Loyalty** (Labs, ~01/12/2026) — gatilhos e ações de programa de
+  fidelidade; só fonte secundária.
+- Ainda pendentes das rodadas anteriores: Client Portal File Uploaded,
+  Badge Issued, AI Decision Maker, AI Translate.
+
+### ⛔ Fora do escopo (integrações de terceiros, não nativas)
+Slack (5 gatilhos), Google Sheets (4 gatilhos), Jotform (2 gatilhos,
+~20/09/2026), além de Browse AI, OpenRouter, Manus, Monday.com, Jira,
+Linear, Housecall Pro e Apify das rodadas anteriores.
+
 ## Como agora prossegue
 
 A auditoria automática está completa. Os próximos passos são humanos:

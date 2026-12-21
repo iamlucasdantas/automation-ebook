@@ -10,6 +10,29 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-21 — Content
+**Checagem de novidades nativas: +1 gatilho, +2 ações**
+
+Rotina automática comparou o guia (87 gatilhos + 175 ações = 262 painéis)
+contra o changelog oficial e a base de ajuda da HighLevel em busca de
+gatilhos/ações nativos lançados desde a rodada de 2026-08-24. Detalhe
+completo em [AUDIT.md](./AUDIT.md#-rodada-2026-12-21--checagem-de-novidades-nativas).
+
+- **Gatilho — Associação Criada (Association Created)** · Beta/Labs ·
+  `guia-highlevel-cat01.html` G13 (nova seção "Relacionamentos"), com
+  mockup interativo e painel de config. Filtros: *Association created
+  with* + *Association Label*.
+- **Ação — Buscar Empresa (Find Company)** · `acoes-highlevel-cat16.html` A10.
+- **Ação — Buscar Registro de Objeto (Find Object Record)** ·
+  `acoes-highlevel-cat16.html` A11. Ambas com filtros AND, desempate
+  Earliest/Latest Created Record e saídas Record Found / Not Found.
+- Homepage: totais atualizados para **88 gatilhos + 177 ações = 265
+  painéis, 211 mockups**; data da última atualização → 21/12/2026.
+- `search-index.json` e `AUDIT-TABLE.md` regenerados; `auto-refine.py
+  --check` 0 drift; `validate-mockups.js` 30/30 páginas OK.
+- Corrigido de quebra em `acoes-highlevel-cat16.html`: hero dizia
+  "Categoria 16/15" e "1 ação nesta categoria".
+
 ## 2026-08-24 — Deploy
 **SEO audit + fix: duplicate titles/descriptions, missing canonicals, stale sitemap**
 

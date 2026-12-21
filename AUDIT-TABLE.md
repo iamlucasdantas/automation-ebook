@@ -10,8 +10,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 31 | 53 | 3 | **87** |
-| Ações | 39 | 90 | 46 | **175** |
+| Gatilhos | 31 | 54 | 3 | **88** |
+| Ações | 39 | 90 | 48 | **177** |
 
 
 ## Gatilhos · 12 categorias
@@ -31,6 +31,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g10 | [Tarefa Adicionada](guia-highlevel-cat01.html#g10) | Task Added | 4 | 2/6 | 🟡 | [ ] | |
 | g11 | [Lembrete de Tarefa](guia-highlevel-cat01.html#g11) | Task Reminder | 4 | 3/6 | 🟢 | [ ] | |
 | g12 | [Tarefa Completada](guia-highlevel-cat01.html#g12) | Task Completed | 3 | 2/6 | 🟡 | [ ] | |
+| g13 | [Associação Criada](guia-highlevel-cat01.html#g13) | Association Created | 3 | 2/6 | 🟡 | [ ] | |
 
 ### CAT02 · Integrações & Webhooks
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -383,6 +384,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a7 | [Adicionar Registros Associados ao Workflow](acoes-highlevel-cat16.html#a7) | Add Associated Records to Workflow | 0 | 2/6 | 🔴 | [ ] | |
 | a8 | [Remover Registros Associados do Workflow](acoes-highlevel-cat16.html#a8) | Remove Associated Records from Workflow | 0 | 2/6 | 🔴 | [ ] | |
 | a9 | [Associar Registros](acoes-highlevel-cat16.html#a9) | Associate Records | 0 | 2/6 | 🔴 | [ ] | |
+| a10 | [Buscar Empresa](acoes-highlevel-cat16.html#a10) | Find Company | 0 | 2/6 | 🔴 | [ ] | |
+| a11 | [Buscar Registro de Objeto](acoes-highlevel-cat16.html#a11) | Find Object Record | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT17 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

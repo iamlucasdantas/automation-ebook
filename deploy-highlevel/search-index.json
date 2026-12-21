@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 262,
+  "total": 265,
   "items": [
     {
       "id": "g1",
@@ -169,6 +169,21 @@
       "description": "Dispara quando uma tarefa é marcada como concluída. Perfeito pra ações de follow-up pós-conclusão — disparar o próximo passo automático assim que o atual é cumprido.",
       "keywords": "tarefa completada task completed",
       "href": "guia-highlevel-cat01.html#g12"
+    },
+    {
+      "id": "g13",
+      "type": "Gatilho",
+      "name": "Associação Criada",
+      "en": "Association Created",
+      "category": "Relacionamentos",
+      "tags": [
+        "Tempo real",
+        "Beta",
+        "Novo"
+      ],
+      "description": "Dispara quando um novo vínculo é criado entre dois registros do CRM — por exemplo, um contato associado a um Imóvel (Custom Object), a uma Empresa ou a outro contato. Funciona com Contatos, Oportunidades, Custom Objects e Companies, e está disponível em workflows padrão, de Custom Object e de Empresa.",
+      "keywords": "associação criada association created registros vinculados custom object empresa",
+      "href": "guia-highlevel-cat01.html#g13"
     },
     {
       "id": "g1",
@@ -3310,6 +3325,32 @@
       "description": "",
       "keywords": "associar registros associate records",
       "href": "acoes-highlevel-cat16.html#a9"
+    },
+    {
+      "id": "a10",
+      "type": "Ação",
+      "name": "Buscar Empresa",
+      "en": "Find Company",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "buscar empresa find company",
+      "href": "acoes-highlevel-cat16.html#a10"
+    },
+    {
+      "id": "a11",
+      "type": "Ação",
+      "name": "Buscar Registro de Objeto",
+      "en": "Find Object Record",
+      "category": "Ação",
+      "tags": [
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "buscar registro de objeto find object record custom object",
+      "href": "acoes-highlevel-cat16.html#a11"
     },
     {
       "id": "a1",

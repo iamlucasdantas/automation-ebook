@@ -2404,6 +2404,11 @@
     <a href="#g12" class="side-link"><span class="side-num">12</span>Tarefa Completada</a>
   </nav>
 
+  <div class="side-section-label">Relacionamentos</div>
+  <nav class="side-nav">
+    <a href="#g13" class="side-link"><span class="side-num">13</span>Associação Criada</a>
+  </nav>
+
   <!-- ============================================================
        CTA-FIXO · Card promocional que segue o leitor na sidebar
        Edite textos aqui se quiser mudar o discurso
@@ -2430,11 +2435,11 @@
   <span class="hero-tag">Parte 1 · Gatilhos · Categoria 01/12</span>
   <h1 class="hero-title">Tudo que um <em>contato</em> pode fazer para disparar uma automação.</h1>
   <p class="hero-desc">
-    Os gatilhos de contato são a porta de entrada mais comum no HighLevel — quase toda automação começa com algo acontecendo num lead ou cliente. Este guia cobre os 12 gatilhos dessa categoria com <strong>fidelidade total à interface real</strong>: cada campo mostra o tipo correto (Dropdown, Tag Picker, Multi-Select, Toggle), todas as opções dos dropdowns listadas, operadores reais, e a lógica condicional de filtros que aparecem só quando outros são selecionados.
+    Os gatilhos de contato são a porta de entrada mais comum no HighLevel — quase toda automação começa com algo acontecendo num lead ou cliente. Este guia cobre os 13 gatilhos dessa categoria com <strong>fidelidade total à interface real</strong>: cada campo mostra o tipo correto (Dropdown, Tag Picker, Multi-Select, Toggle), todas as opções dos dropdowns listadas, operadores reais, e a lógica condicional de filtros que aparecem só quando outros são selecionados.
   </p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">12</span>
+      <span class="hero-stat-num">13</span>
       <span class="hero-stat-label">Gatilhos cobertos</span>
     </div>
     <div class="hero-stat">
@@ -2442,11 +2447,11 @@
       <span class="hero-stat-label">Filtros explicados</span>
     </div>
     <div class="hero-stat">
-      <span class="hero-stat-num">12</span>
+      <span class="hero-stat-num">13</span>
       <span class="hero-stat-label">Mockups interativos</span>
     </div>
     <div class="hero-stat">
-      <span class="hero-stat-num">12</span>
+      <span class="hero-stat-num">13</span>
       <span class="hero-stat-label">Painéis HighLevel</span>
     </div>
   </div>
@@ -5631,6 +5636,197 @@
     </div>
   </div>
 
+</div><div class="trigger-block" id="g13" data-name="associação criada association created registros vinculados custom object empresa">
+  <div class="trigger-head">
+    <div class="trigger-num">13</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Relacionamentos</div>
+      <h2 class="trigger-name">Associação Criada</h2>
+      <div class="trigger-en">Association Created</div>
+      <div class="trigger-tags">
+        <span class="info-tag realtime">Tempo real</span>
+        <span class="info-tag">Beta</span>
+        <span class="info-tag new">Novo</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando um <strong>novo vínculo é criado entre dois registros do CRM</strong> — por exemplo, um contato associado a um Imóvel (Custom Object), a uma Empresa ou a outro contato. Funciona com Contatos, Oportunidades, Custom Objects e Companies, e está disponível em workflows padrão, de Custom Object e de Empresa.</p>
+      <p>Em <strong>beta</strong>: precisa ser ativado em <strong>Settings → Labs</strong> na subconta antes de aparecer no builder.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar</div>
+    <div class="use-cases">
+      <div class="use-case">
+        <div class="use-case-label">Caso 01</div>
+        <div class="use-case-title">Interesse em imóvel</div>
+        <div class="use-case-desc">Corretor vincula o contato ao Imóvel com o rótulo "Comprador Interessado" → envia ficha do imóvel e cria tarefa de visita.</div>
+      </div>
+      <div class="use-case">
+        <div class="use-case-label">Caso 02</div>
+        <div class="use-case-title">Novo contato numa conta B2B</div>
+        <div class="use-case-desc">Contato associado a uma Company → avisa o gerente da conta e adiciona no onboarding.</div>
+      </div>
+      <div class="use-case">
+        <div class="use-case-label">Caso 03</div>
+        <div class="use-case-title">Indicação entre contatos</div>
+        <div class="use-case-desc">Contato vinculado a outro com rótulo "Indicado por" → agradece quem indicou.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid">
+      <div class="filter-item">
+        <div class="filter-header">
+          <div class="filter-name">Associação criada com</div>
+          <div class="filter-en">Association created with</div>
+          <div class="filter-type">obrigatório</div>
+        </div>
+        <div class="filter-body">
+          <div class="filter-desc">Objeto do outro lado do vínculo (Contato, Empresa, Oportunidade ou um Custom Object seu).</div>
+          <div class="filter-impact"><strong>Impacto:</strong> define qual tipo de vínculo dispara o fluxo.</div>
+        </div>
+      </div>
+      <div class="filter-item">
+        <div class="filter-header">
+          <div class="filter-name">Rótulo da Associação</div>
+          <div class="filter-en">Association Label</div>
+          <div class="filter-type">condicional</div>
+        </div>
+        <div class="filter-body">
+          <div class="filter-desc">Adicionado via "Add filters" — restringe a um rótulo específico (ex.: "Comprador Interessado").</div>
+          <div class="filter-impact"><strong>Impacto:</strong> o mesmo par de objetos pode ter vários rótulos; o filtro separa "Interessado" de "Proprietário".</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Exemplo prático · Mockup interativo</div>
+    <div class="ghl-mockup" data-mockup="g13">
+      <div class="ghl-toolbar">
+        <div class="ghl-workflow-name">/Contatos/ 13 — Association Created · Comprador Interessado</div>
+        <div class="ghl-toolbar-right">
+          <button class="ghl-btn play" data-play="g13">▶ Reproduzir montagem</button>
+          <button class="ghl-btn">Save</button>
+          <button class="ghl-btn primary">Publish</button>
+        </div>
+      </div>
+      <div class="ghl-canvas">
+        <div class="anim-indicator"><span class="dot"></span><span class="anim-text">Aguardando...</span></div>
+
+        <div class="ghl-node" data-node-id="g13-1">
+          <div class="ghl-node-controls"><button class="ghl-node-control" title="Settings">&#9881;</button><button class="ghl-node-control" title="More">&#8942;</button></div>
+          <span class="click-hint">clique para ver ↗</span>
+          <div class="ghl-node-header">
+            <div class="ghl-node-icon trigger">T</div>
+            <div>
+              <div class="ghl-node-type">Trigger</div>
+              <div class="ghl-node-title">Association Created</div>
+            </div>
+          </div>
+          <div class="ghl-node-body"><div class="ghl-node-param"><span class="pk">Association created with</span><span class="pv highlight">Imóvel</span></div><div class="ghl-node-param"><span class="pk">Association Label</span><span class="pv">Comprador Interessado</span></div></div>
+        </div>
+        <div class="ghl-connector"></div>
+        <div class="ghl-node" data-node-id="g13-2">
+          <div class="ghl-node-controls"><button class="ghl-node-control" title="Settings">&#9881;</button><button class="ghl-node-control" title="More">&#8942;</button></div>
+          <span class="click-hint">clique para ver ↗</span>
+          <div class="ghl-node-header">
+            <div class="ghl-node-icon action-email">@</div>
+            <div>
+              <div class="ghl-node-type">Action · Send Email</div>
+              <div class="ghl-node-title">Send Email</div>
+            </div>
+          </div>
+          <div class="ghl-node-body">
+            <div class="ghl-node-param"><span class="pk">Action Name</span><span class="pv">Enviar ficha do imóvel</span></div>
+            <div class="ghl-node-param"><span class="pk">Subject</span><span class="pv highlight">{{contact.first_name}}, aqui está a ficha do imóvel</span></div>
+          </div>
+        </div>
+        <div class="ghl-connector"></div>
+        <div class="ghl-node" data-node-id="g13-3">
+          <div class="ghl-node-controls"><button class="ghl-node-control" title="Settings">&#9881;</button><button class="ghl-node-control" title="More">&#8942;</button></div>
+          <span class="click-hint">clique para ver ↗</span>
+          <div class="ghl-node-header">
+            <div class="ghl-node-icon action-tag">✓</div>
+            <div>
+              <div class="ghl-node-type">Action · Create Task</div>
+              <div class="ghl-node-title">Create Task</div>
+            </div>
+          </div>
+          <div class="ghl-node-body">
+            <div class="ghl-node-param"><span class="pk">Title</span><span class="pv highlight">Agendar visita ao imóvel</span></div>
+            <div class="ghl-node-param"><span class="pk">Assigned To</span><span class="pv">Contact Owner</span></div>
+          </div>
+        </div>
+        <div class="config-panel">
+          <div class="config-header">
+            <div><div class="config-kind">—</div><div class="config-title">—</div></div>
+            <button class="config-close">×</button>
+          </div>
+          <div class="config-body"></div>
+        </div>
+      </div>
+      <div class="mockup-caption">Clique em cada bloco pra ver a configuração</div>
+    </div>
+  </div>
+
+  <!-- ═════════════════════ HL CONFIG PANEL — TRIGGER G13 ═════════════════════ -->
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <p style="font-size: 0.95rem; color: var(--muted); margin-bottom: 16px; line-height: 1.55;">
+      Esse é exatamente o painel lateral que abre no HighLevel quando você seleciona o gatilho. Cada campo tem o tipo correto — não confunda dropdown com texto livre.
+    </p>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint">⚠ <strong>Beta</strong> — ative em Settings → Labs. Escolha o objeto em <strong>Association created with</strong> <span class='arrow'>→</span> <strong>Add filters</strong> pra escolher o rótulo.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>Association Created</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+          <div class="hl-field-group">
+            <div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div>
+            <input class="hl-input" value="Association Created" readonly>
+          </div>
+
+          <div class="hl-filter-row">
+            <div class="hl-filter-label">Association created with <span class="req">*</span></div>
+            <div class="hl-dropdown has-value">Imóvel (Custom Object)</div>
+          </div>
+
+          <div class="hl-section-head">Filters</div>
+
+          <div class="hl-filter-row">
+            <div class="hl-filter-label">Association Label</div>
+            <div class="hl-dropdown has-value">Comprador Interessado</div>
+          </div>
+
+          <button class="hl-add-filter">+ Add Filters</button>
+        </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Quando dois registros do CRM são vinculados.</strong> Fonte: <a href="https://ideas.gohighlevel.com/changelog/association-created-trigger-start-workflows-when-crm-records-are-linked" target="_blank">changelog oficial HighLevel</a>.
+      </div>
+    </div>
+  </div>
+
 </div><!-- ═══════════════════════════════════════════════════════════════════════
      RODAPÉ COM TODOS OS CTAs
      ═══════════════════════════════════════════════════════════════════════ -->
@@ -5650,7 +5846,7 @@
 
   <div class="footer-top">
     <h3>Categoria 01 completa.</h3>
-    <p>12 gatilhos de contato, todos os filtros explicados com impacto prático e mockups visuais reproduzindo a tela do HighLevel. Próximas 12 categorias de gatilhos + 10 de ações seguem o mesmo padrão.</p>
+    <p>13 gatilhos de contato, todos os filtros explicados com impacto prático e mockups visuais reproduzindo a tela do HighLevel. Próximas 12 categorias de gatilhos + 10 de ações seguem o mesmo padrão.</p>
   </div>
 
   <!-- CTA PRINCIPAL: HighLevel 30 dias grátis -->
@@ -5747,7 +5943,10 @@
     'g12-1': { kind: 'Trigger · Task Completed', title: 'Tarefa Completada', body: `<div class="config-section"><div class="config-label">Workflow Trigger Name *</div><div class="config-field highlight">Pós-fechamento</div></div><div class="config-section"><div class="config-label">Assigned User</div><div class="config-field dropdown">Ana · SDR</div></div><div class="config-section"><div class="config-label">Task Custom Field — Resultado</div><div class="config-field dropdown">Is — Cliente Confirmou Compra</div></div>` },
     'g12-2': { kind: 'Action · If/Else', title: 'If/Else Condition', body: `<div class="config-section"><div class="config-label">Action Name *</div><div class="config-field highlight">Task de fechamento?</div></div><div class="config-section"><div class="config-label">Field</div><div class="config-field dropdown">Task · Title</div></div><div class="config-section"><div class="config-label">Operator</div><div class="config-field dropdown">Contains</div></div><div class="config-section"><div class="config-label">Value</div><div class="config-field">fechamento</div></div>` },
     'g12-3': { kind: 'Action · Webhook', title: 'Outbound Webhook (Slack)', body: `<div class="config-section"><div class="config-label">Action Name *</div><div class="config-field highlight">Celebrar venda no Slack</div></div><div class="config-section"><div class="config-label">URL *</div><div class="config-field">hooks.slack.com/services/T0.../B0.../...</div></div><div class="config-section"><div class="config-label">Method *</div><div class="config-field dropdown">POST</div></div><div class="config-section"><div class="config-label">Body</div><div class="config-field">{"text":"🎉 Venda fechada por {{user.name}}!"}</div></div>` },
-    'g12-4': { kind: 'Action · Add Tag', title: 'Add Contact Tag', body: `<div class="config-section"><div class="config-label">Action Name *</div><div class="config-field highlight">Marcar cliente ativo</div></div><div class="config-section"><div class="config-label">Tag *</div><div class="config-field"><span class="opt-chip">Cliente Ativo</span></div></div>` }
+    'g12-4': { kind: 'Action · Add Tag', title: 'Add Contact Tag', body: `<div class="config-section"><div class="config-label">Action Name *</div><div class="config-field highlight">Marcar cliente ativo</div></div><div class="config-section"><div class="config-label">Tag *</div><div class="config-field"><span class="opt-chip">Cliente Ativo</span></div></div>` },
+    'g13-1': { kind: 'Trigger · Association Created', title: 'Associação Criada', body: `<div class="config-section"><div class="config-label">Workflow Trigger Name *</div><div class="config-field highlight">Comprador interessado no imóvel</div></div><div class="config-section"><div class="config-label">Association created with *</div><div class="config-field dropdown">Imóvel (Custom Object)</div></div><div class="config-section"><div class="config-label">Association Label</div><div class="config-field dropdown">Comprador Interessado</div></div>` },
+    'g13-2': { kind: 'Action · Send Email', title: 'Send Email', body: `<div class="config-section"><div class="config-label">Action Name *</div><div class="config-field highlight">Enviar ficha do imóvel</div></div><div class="config-section"><div class="config-label">From Email *</div><div class="config-field dropdown">vendas@imobiliaria.com.br</div></div><div class="config-section"><div class="config-label">Subject *</div><div class="config-field">{{contact.first_name}}, aqui está a ficha do imóvel</div></div><div class="config-section"><div class="config-label">Template</div><div class="config-field dropdown">Ficha do Imóvel</div></div>` },
+    'g13-3': { kind: 'Action · Create Task', title: 'Create Task', body: `<div class="config-section"><div class="config-label">Action Name *</div><div class="config-field highlight">Agendar visita</div></div><div class="config-section"><div class="config-label">Title *</div><div class="config-field">Agendar visita ao imóvel</div></div><div class="config-section"><div class="config-label">Assigned To</div><div class="config-field dropdown">Contact Owner</div></div><div class="config-section"><div class="config-label">Due Date</div><div class="config-field">+1 day</div></div>` }
   };
 
   // ========== INICIALIZAÇÃO DE CADA MOCKUP ==========
