@@ -1631,3 +1631,43 @@ posterior a 17/12 apareceu nas buscas.
 Totais: **122 gatilhos + 194 ações = 316 painéis** · 13 + 17 = 30
 categorias. Homepage conferida contra `search-index.json` (hero, meta
 tags, abas e os 30 cards batem). `auto-refine.py --check` limpo.
+
+## 🆕 Rodada 2026-12-22 — Checagem de novidades nativas
+
+Comparação do guia (122 gatilhos + 194 ações = 316 painéis, estado da
+rodada de 18/12) contra o changelog oficial e o help center via WebSearch.
+`ideas.gohighlevel.com` e `help.gohighlevel.com` seguem bloqueados pra
+acesso direto: a leitura foi dos resumos da busca, não das páginas.
+
+### Aplicado
+
+- **Help Desk — 5 gatilhos + 6 ações** (cat02 G27–G31 e A40–A45).
+  [Anúncio oficial](https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs): "5 ticket triggers (created, updated, customer
+  replied, SLA warning, SLA breached) and 6 actions (create, update, find,
+  assign, email reply, internal note)".
+- **Conversation SLA** (cat02 G26). Tinha ficado de fora em 12/11 por falta
+  de fonte; agora há [changelog oficial](https://ideas.gohighlevel.com/changelog/conversations-sla-workflow-trigger-permissions).
+- Notas em Internal Notification (A10) e Meta Conversion API (cat03 A4).
+
+### ⚠ Conferir numa conta real
+
+- Rótulos exatos dos itens de Help Desk no seletor. Só "Create ticket", "SLA
+  Warning" e "SLA Breached" aparecem como nome próprio nas fontes; os outros
+  8 foram montados a partir da lista do anúncio.
+- Filtros e campos dos 11 itens de Help Desk (sem documentação oficial).
+- Plano: o anúncio cita US$ 497; a doc de Ticketing cita "Founders plan".
+
+### Revisto e mantido fora
+
+- **Custom Object Record (21/12)**: gatilho de Managed Agents.
+- **Conversation AI outbound (22/12)**: configurado no bot, não no Workflow
+  Builder.
+- **AI Agent, seleção de várias ferramentas (17/12)**: só interface.
+- **Rodada avulsa de 21/12** (`friendly-meitner-ab2l4a`): partiu de base
+  antiga; Association Created, Find Company e Find Object Record já estão no
+  guia.
+- **Slack (5 gatilhos)**: segue pendente de decisão humana. **Browse AI,
+  Jotform**: terceiros.
+
+Totais: **128 gatilhos + 200 ações = 328 painéis** · 13 + 17 = 30
+categorias. Homepage conferida contra `search-index.json`.

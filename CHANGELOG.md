@@ -10,6 +10,29 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-22 — Content
+**Rodada 2026-12-22: +6 gatilhos e +6 ações nativas (Help Desk, Conversation SLA), 2 atualizações; contagens e data da home atualizadas (316 → 328)**
+
+Checagem contra o changelog oficial e o help center, via WebSearch.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-22--checagem-de-novidades-nativas).
+
+- **Novos gatilhos** · `guia-highlevel-cat02.html`: Conversation SLA (G26),
+  Ticket Created (G27), Ticket Updated (G28), Customer Replied em ticket
+  (G29), SLA Warning (G30), SLA Breached (G31).
+- **Novas ações** · `acoes-highlevel-cat02.html`: Create, Update, Find e
+  Assign Ticket (A40–A43), Email Reply (A44), Internal Note (A45).
+- Fontes: [Help desk now in Labs](https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs) · [Conversation SLA](https://ideas.gohighlevel.com/changelog/conversations-sla-workflow-trigger-permissions).
+- ⚠ Os 11 itens de Help Desk entram com painel resumido: a HighLevel não
+  publicou filtros nem campos, e o rótulo exato no seletor precisa ser
+  conferido numa conta com o Labs ligado.
+- **Atualizações:** destinatário dinâmico na Internal Notification
+  (`acoes-highlevel-cat02.html` A10); evento personalizado,
+  `event_source_url` e `event_id` na Meta Conversion API
+  (`acoes-highlevel-cat03.html` A4).
+- `index.html`: **128 gatilhos** · **200 ações** · **328 painéis** · 211
+  mockups; cards Eventos (31) e Comunicação (45); "Última atualização: 22
+  de dezembro de 2026".
+
 ## 2026-12-18 — Content
 **Rodada 2026-12-18: sem itens novos; data da home atualizada**
 

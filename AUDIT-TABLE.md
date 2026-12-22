@@ -10,8 +10,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 32 | 53 | 37 | **122** |
-| Ações | 40 | 89 | 65 | **194** |
+| Gatilhos | 32 | 53 | 43 | **128** |
+| Ações | 40 | 89 | 71 | **200** |
 
 
 ## Gatilhos · 12 categorias
@@ -63,6 +63,12 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g23 | [Formulário de Lead do Google Enviado](guia-highlevel-cat02.html#g23) | Google Lead Form Submitted | 0 | 2/6 | 🔴 | [ ] | |
 | g24 | [Anúncio Click to WhatsApp](guia-highlevel-cat02.html#g24) | Click to WhatsApp Ads | 0 | 1/6 | 🔴 | [ ] | |
 | g25 | [Depoimento em Vídeo Recebido](guia-highlevel-cat02.html#g25) | Video Testimonial Received | 0 | 2/6 | 🔴 | [ ] | |
+| g26 | [SLA da Conversa](guia-highlevel-cat02.html#g26) | Conversation SLA | 0 | 2/6 | 🔴 | [ ] | |
+| g27 | [Ticket Criado](guia-highlevel-cat02.html#g27) | Ticket Created | 0 | 1/6 | 🔴 | [ ] | |
+| g28 | [Ticket Atualizado](guia-highlevel-cat02.html#g28) | Ticket Updated | 0 | 1/6 | 🔴 | [ ] | |
+| g29 | [Cliente Respondeu ao Ticket](guia-highlevel-cat02.html#g29) | Customer Replied (Ticket) | 0 | 1/6 | 🔴 | [ ] | |
+| g30 | [Aviso de SLA do Ticket](guia-highlevel-cat02.html#g30) | SLA Warning | 0 | 1/6 | 🔴 | [ ] | |
+| g31 | [SLA do Ticket Estourado](guia-highlevel-cat02.html#g31) | SLA Breached | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT03 · Agendamentos
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -256,6 +262,12 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a37 | [Bot de Agendamento (Conversation AI)](acoes-highlevel-cat02.html#a37) | Appointment Booking Conversation AI Bot | 0 | 2/6 | 🔴 | [ ] | |
 | a38 | [WhatsApp: Indicador de Digitação](acoes-highlevel-cat02.html#a38) | WhatsApp Typing Indicator | 0 | 1/6 | 🔴 | [ ] | |
 | a39 | [Adicionar Comentário Interno](acoes-highlevel-cat02.html#a39) | Add Internal Comment | 0 | 1/6 | 🔴 | [ ] | |
+| a40 | [Criar Ticket](acoes-highlevel-cat02.html#a40) | Create Ticket | 0 | 1/6 | 🔴 | [ ] | |
+| a41 | [Atualizar Ticket](acoes-highlevel-cat02.html#a41) | Update Ticket | 0 | 1/6 | 🔴 | [ ] | |
+| a42 | [Buscar Ticket](acoes-highlevel-cat02.html#a42) | Find Ticket | 0 | 1/6 | 🔴 | [ ] | |
+| a43 | [Atribuir Ticket](acoes-highlevel-cat02.html#a43) | Assign Ticket | 0 | 1/6 | 🔴 | [ ] | |
+| a44 | [Responder Ticket por Email](acoes-highlevel-cat02.html#a44) | Email Reply (Ticket) | 0 | 1/6 | 🔴 | [ ] | |
+| a45 | [Nota Interna no Ticket](acoes-highlevel-cat02.html#a45) | Internal Note (Ticket) | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT03 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 316,
+  "total": 328,
   "items": [
     {
       "id": "g1",
@@ -567,6 +567,89 @@
       "description": "Dispara quando um novo depoimento em vídeo é enviado por um Video Testimonial Collector do módulo de Reputação. Disponibiliza como custom values: nome, email e telefone de quem gravou, consentimento de marketing, data do envio, nome do coletor e link do vídeo.",
       "keywords": "depoimento em vídeo recebido video testimonial received",
       "href": "guia-highlevel-cat02.html#g25"
+    },
+    {
+      "id": "g26",
+      "type": "Gatilho",
+      "name": "SLA da Conversa",
+      "en": "Conversation SLA",
+      "category": "Conversas",
+      "tags": [
+        "Novo"
+      ],
+      "description": "Dispara quando o prazo de resposta (SLA) de uma conversa muda de situação: está perto de vencer (Due Soon), venceu (Overdue) ou foi dispensado (SLA dismissed).",
+      "keywords": "sla da conversa conversation sla tempo de resposta due soon overdue dismissed atraso",
+      "href": "guia-highlevel-cat02.html#g26"
+    },
+    {
+      "id": "g27",
+      "type": "Gatilho",
+      "name": "Ticket Criado",
+      "en": "Ticket Created",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Dispara quando um novo ticket é aberto no Help Desk.",
+      "keywords": "ticket criado ticket created help desk suporte",
+      "href": "guia-highlevel-cat02.html#g27"
+    },
+    {
+      "id": "g28",
+      "type": "Gatilho",
+      "name": "Ticket Atualizado",
+      "en": "Ticket Updated",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Dispara quando um ticket existente é atualizado no Help Desk.",
+      "keywords": "ticket atualizado ticket updated help desk suporte",
+      "href": "guia-highlevel-cat02.html#g28"
+    },
+    {
+      "id": "g29",
+      "type": "Gatilho",
+      "name": "Cliente Respondeu ao Ticket",
+      "en": "Customer Replied (Ticket)",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Dispara quando o cliente responde a um ticket do Help Desk. É diferente do gatilho Cliente Respondeu (G4), que olha as mensagens em Conversations.",
+      "keywords": "cliente respondeu ticket customer replied help desk suporte",
+      "href": "guia-highlevel-cat02.html#g29"
+    },
+    {
+      "id": "g30",
+      "type": "Gatilho",
+      "name": "Aviso de SLA do Ticket",
+      "en": "SLA Warning",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Dispara quando o prazo de um ticket está perto de vencer. O momento do aviso vem do campo Warn at da política, em Settings → SLA.",
+      "keywords": "aviso de sla do ticket sla warning help desk vencendo",
+      "href": "guia-highlevel-cat02.html#g30"
+    },
+    {
+      "id": "g31",
+      "type": "Gatilho",
+      "name": "SLA do Ticket Estourado",
+      "en": "SLA Breached",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Dispara quando o prazo de um ticket é descumprido. A política de SLA sozinha não avisa ninguém: o alerta precisa ser montado em um workflow com este gatilho.",
+      "keywords": "sla do ticket estourado sla breached help desk violado vencido",
+      "href": "guia-highlevel-cat02.html#g31"
     },
     {
       "id": "g1",
@@ -2454,6 +2537,90 @@
       "description": "Publica automaticamente um comentário interno na conversa do contato. Comentários internos são notas privadas no histórico da conversa — nunca são enviados nem ficam visíveis pro contato.",
       "keywords": "adicionar comentário interno add internal comment conversations mention menção equipe",
       "href": "acoes-highlevel-cat02.html#a39"
+    },
+    {
+      "id": "a40",
+      "type": "Ação",
+      "name": "Criar Ticket",
+      "en": "Create Ticket",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Abre um ticket no Help Desk a partir do workflow, com os detalhes preenchidos automaticamente. Funciona com qualquer gatilho de workflow.",
+      "keywords": "criar ticket create ticket help desk suporte",
+      "href": "acoes-highlevel-cat02.html#a40"
+    },
+    {
+      "id": "a41",
+      "type": "Ação",
+      "name": "Atualizar Ticket",
+      "en": "Update Ticket",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Atualiza os campos de um ticket do Help Desk dentro do workflow.",
+      "keywords": "atualizar ticket update ticket help desk suporte",
+      "href": "acoes-highlevel-cat02.html#a41"
+    },
+    {
+      "id": "a42",
+      "type": "Ação",
+      "name": "Buscar Ticket",
+      "en": "Find Ticket",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Localiza um ticket existente no Help Desk pra usar nos próximos passos do workflow.",
+      "keywords": "buscar ticket find ticket help desk suporte",
+      "href": "acoes-highlevel-cat02.html#a42"
+    },
+    {
+      "id": "a43",
+      "type": "Ação",
+      "name": "Atribuir Ticket",
+      "en": "Assign Ticket",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Define o responsável por um ticket do Help Desk.",
+      "keywords": "atribuir ticket assign ticket help desk suporte dono responsável",
+      "href": "acoes-highlevel-cat02.html#a43"
+    },
+    {
+      "id": "a44",
+      "type": "Ação",
+      "name": "Responder Ticket por Email",
+      "en": "Email Reply (Ticket)",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Envia uma resposta por email ao cliente em um ticket do Help Desk. Aceita valores do ticket pra personalizar o texto.",
+      "keywords": "responder ticket por email email reply help desk suporte",
+      "href": "acoes-highlevel-cat02.html#a44"
+    },
+    {
+      "id": "a45",
+      "type": "Ação",
+      "name": "Nota Interna no Ticket",
+      "en": "Internal Note (Ticket)",
+      "category": "Help Desk",
+      "tags": [
+        "Labs",
+        "Novo"
+      ],
+      "description": "Registra uma nota interna em um ticket do Help Desk. Aceita valores do ticket no texto. Para comentar em uma conversa, use Adicionar Comentário Interno (A39).",
+      "keywords": "nota interna no ticket internal note help desk suporte",
+      "href": "acoes-highlevel-cat02.html#a45"
     },
     {
       "id": "a1",
