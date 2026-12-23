@@ -11,7 +11,7 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
 | Gatilhos | 32 | 53 | 43 | **128** |
-| Ações | 40 | 89 | 71 | **200** |
+| Ações | 40 | 89 | 73 | **202** |
 
 
 ## Gatilhos · 12 categorias
@@ -262,12 +262,12 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a37 | [Bot de Agendamento (Conversation AI)](acoes-highlevel-cat02.html#a37) | Appointment Booking Conversation AI Bot | 0 | 2/6 | 🔴 | [ ] | |
 | a38 | [WhatsApp: Indicador de Digitação](acoes-highlevel-cat02.html#a38) | WhatsApp Typing Indicator | 0 | 1/6 | 🔴 | [ ] | |
 | a39 | [Adicionar Comentário Interno](acoes-highlevel-cat02.html#a39) | Add Internal Comment | 0 | 1/6 | 🔴 | [ ] | |
-| a40 | [Criar Ticket](acoes-highlevel-cat02.html#a40) | Create Ticket | 0 | 1/6 | 🔴 | [ ] | |
-| a41 | [Atualizar Ticket](acoes-highlevel-cat02.html#a41) | Update Ticket | 0 | 1/6 | 🔴 | [ ] | |
+| a40 | [Criar Ticket](acoes-highlevel-cat02.html#a40) | Create Ticket | 0 | 2/6 | 🔴 | [ ] | |
+| a41 | [Atualizar Ticket](acoes-highlevel-cat02.html#a41) | Update Ticket | 0 | 2/6 | 🔴 | [ ] | |
 | a42 | [Buscar Ticket](acoes-highlevel-cat02.html#a42) | Find Ticket | 0 | 1/6 | 🔴 | [ ] | |
-| a43 | [Atribuir Ticket](acoes-highlevel-cat02.html#a43) | Assign Ticket | 0 | 1/6 | 🔴 | [ ] | |
-| a44 | [Responder Ticket por Email](acoes-highlevel-cat02.html#a44) | Email Reply (Ticket) | 0 | 1/6 | 🔴 | [ ] | |
-| a45 | [Nota Interna no Ticket](acoes-highlevel-cat02.html#a45) | Internal Note (Ticket) | 0 | 1/6 | 🔴 | [ ] | |
+| a43 | [Atribuir Ticket](acoes-highlevel-cat02.html#a43) | Assign Ticket | 0 | 2/6 | 🔴 | [ ] | |
+| a44 | [Responder Ticket por Email](acoes-highlevel-cat02.html#a44) | Send Email Reply | 0 | 1/6 | 🔴 | [ ] | |
+| a45 | [Nota Interna no Ticket](acoes-highlevel-cat02.html#a45) | Add Internal Note | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT03 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -332,6 +332,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a2 | [Marcar Agendamento](acoes-highlevel-cat06.html#a2) | Book Appointment | 3 | 4/6 | 🟢 | [ ] | |
 | a3 | [Criar Nota no Agendamento](acoes-highlevel-cat06.html#a3) | Create Appointment Note | 3 | 1/6 | 🟡 | [ ] | |
 | a4 | [Gerar Link de Agendamento Único](acoes-highlevel-cat06.html#a4) | Generate One Time Booking Link | 0 | 2/6 | 🔴 | [ ] | |
+| a5 | [Inscrever em Evento com Ingresso](acoes-highlevel-cat06.html#a5) | Register for Ticketed Event | 0 | 1/6 | 🔴 | [ ] | |
+| a6 | [Confirmar Presença em Evento (RSVP)](acoes-highlevel-cat06.html#a6) | Register for RSVP Event | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT07 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

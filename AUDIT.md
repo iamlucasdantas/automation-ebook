@@ -1671,3 +1671,40 @@ acesso direto: a leitura foi dos resumos da busca, não das páginas.
 
 Totais: **128 gatilhos + 200 ações = 328 painéis** · 13 + 17 = 30
 categorias. Homepage conferida contra `search-index.json`.
+
+## 🆕 Rodada 2026-12-23 — Checagem de novidades nativas
+
+Comparação do guia (128 gatilhos + 200 ações = 328 painéis, estado da
+rodada de 22/12) contra o changelog oficial e o help center via WebSearch.
+`ideas.gohighlevel.com` e `help.gohighlevel.com` seguem bloqueados pra
+acesso direto: a leitura foi dos resumos da busca, não das páginas.
+
+### Aplicado
+
+- **Register for Ticketed Event** e **Register for RSVP Event** (cat06 A5 e
+  A6). [Anúncio oficial de 23/12](https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows).
+- **Help Desk**: campos, filtros e avisos da
+  [doc de automação](https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows)
+  nos 11 painéis criados em 22/12. Resolve parte da pendência daquela rodada.
+- **AI Agent** (cat05 A6): nota sobre a página de chat compartilhável. A
+  data de publicação não apareceu na busca.
+
+### ⚠ Conferir numa conta real
+
+- Campos das duas ações de Events, e como a de ingresso trata evento pago e
+  contato já inscrito. Nada disso está nas fontes.
+- Rótulos e ordem dos campos nos painéis de Create, Update e Assign Ticket:
+  os campos vêm da doc, mas o texto exato de cada rótulo não foi confirmado.
+- Nome do gatilho Customer Replied (G29) no seletor.
+
+### Revisto e mantido fora
+
+- **Conversation AI, SMS ou WhatsApp por gatilho (22/12)**: configurado no
+  bot, não no Workflow Builder.
+- **Workflows API e MCP no Labs**: não são gatilhos nem ações.
+- **Field Services**: a fonte segue sem os nomes dos gatilhos e ações.
+- **Linear, Housecall Pro, Jira**: terceiros. **Slack**: segue pendente de
+  decisão humana.
+
+Totais: **128 gatilhos + 202 ações = 330 painéis** · 13 + 17 = 30
+categorias. Homepage conferida contra `search-index.json`.

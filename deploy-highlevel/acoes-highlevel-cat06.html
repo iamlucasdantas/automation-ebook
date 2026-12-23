@@ -7,21 +7,21 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230B223F'/%3E%3Cpath d='M50 20 L50 80 M30 50 L70 50 M50 20 L35 38 M50 20 L65 38' stroke='%23FEB902' stroke-width='8' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
 <link rel="canonical" href="https://guia.magneticflows.com/acoes-highlevel-cat06.html" />
 
-<meta name="description" content="Guia completo das 4 ações de Agendamentos do HighLevel: atualizar status de compromisso, marcar automaticamente e anexar notas. Mockups interativos. Parte 06/17 do guia oficial em português." />
+<meta name="description" content="Guia completo das 6 ações de Agendamentos do HighLevel: atualizar status de compromisso, marcar automaticamente, anexar notas e inscrever contatos em eventos. Mockups interativos. Parte 06/17 do guia oficial em português." />
 <meta name="author" content="Magnetic Funnels" />
 <meta name="keywords" content="HighLevel, Magnetic Funnels, automação, ações, agendamentos, calendário, workflow, PT-BR" />
 
 <!-- Open Graph -->
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Ações de Agendamentos — Guia HighLevel" />
-<meta property="og:description" content="Guia completo das 4 ações de Agendamentos do HighLevel: atualizar status de compromisso, marcar automaticamente e anexar notas. Mockups interativos. Parte 06/17 do guia oficial em português." />
+<meta property="og:description" content="Guia completo das 6 ações de Agendamentos do HighLevel: atualizar status de compromisso, marcar automaticamente, anexar notas e inscrever contatos em eventos. Mockups interativos. Parte 06/17 do guia oficial em português." />
 <meta property="og:site_name" content="Magnetic Funnels" />
 <meta property="og:locale" content="pt_BR" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Ações de Agendamentos — Guia HighLevel" />
-<meta name="twitter:description" content="Guia completo das 4 ações de Agendamentos do HighLevel: atualizar status de compromisso, marcar automaticamente e anexar notas. Mockups interativos. Parte 06/17 do guia oficial em português." />
+<meta name="twitter:description" content="Guia completo das 6 ações de Agendamentos do HighLevel: atualizar status de compromisso, marcar automaticamente, anexar notas e inscrever contatos em eventos. Mockups interativos. Parte 06/17 do guia oficial em português." />
 
 
 <!--
@@ -2446,12 +2446,14 @@
 
   <input type="text" class="side-search" id="search" placeholder="Buscar ação..." />
 
-  <div class="side-section-label">Agendamentos · 3 ações</div>
+  <div class="side-section-label">Agendamentos · 6 ações</div>
   <nav class="side-nav">
     <a href="#a1" class="side-link"><span class="side-num">01</span>Atualizar Status do Agendamento</a>
     <a href="#a2" class="side-link"><span class="side-num">02</span>Marcar Agendamento</a>
     <a href="#a3" class="side-link"><span class="side-num">03</span>Criar Nota no Agendamento</a>
     <a href="#a4" class="side-link"><span class="side-num">04</span>Link de Agendamento Único</a>
+    <a href="#a5" class="side-link"><span class="side-num">05</span>Inscrever em Evento com Ingresso</a>
+    <a href="#a6" class="side-link"><span class="side-num">06</span>Confirmar Presença em Evento (RSVP)</a>
   </nav>
 
   <div class="side-cta-fixed">
@@ -2470,10 +2472,10 @@
 <div class="hero-area">
   <span class="hero-tag">Parte 2 · Ações · Categoria 06/14</span>
   <h1 class="hero-title">Ações de <em>Agendamentos</em>.</h1>
-  <p class="hero-desc">Ações que manipulam compromissos e calendários. 4 ações, mas críticas pra operações de agendamento — atualizar status (incluindo cancelar), marcar automaticamente e anexar notas.</p>
+  <p class="hero-desc">Ações que manipulam compromissos e calendários. 6 ações, mas críticas pra operações de agendamento — atualizar status (incluindo cancelar), marcar automaticamente, anexar notas e inscrever contatos em eventos.</p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">4</span>
+      <span class="hero-stat-num">6</span>
       <span class="hero-stat-label">Ações nesta categoria</span>
     </div>
     <div class="hero-stat">
@@ -3011,7 +3013,176 @@ Interesse: {{contact.interesse_principal}}</div>
     </div>
   </div>
 
-</div></main>
+</div>
+
+<div class="acao-block" id="a5" data-name="inscrever em evento com ingresso register for ticketed event events ticket inscrição">
+  <div class="acao-head">
+    <div class="acao-num">05</div>
+    <div class="acao-titles">
+      <div class="acao-cat">Eventos</div>
+      <h2 class="acao-name">Inscrever em Evento com Ingresso</h2>
+      <div class="acao-en">Register for Ticketed Event</div>
+      <div class="acao-tags"><span class="info-tag">Beta</span><span class="info-tag new">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esta ação faz</div>
+    <div class="tblock-content">
+      <p>Inscreve o contato em um <strong>evento com ingresso</strong> do módulo Events, direto do workflow, sem ele passar pela página do evento.</p>
+      <p>⚠ As fontes oficiais não dizem como a ação trata <strong>ingressos pagos</strong> nem contatos já inscritos. Teste antes de usar em um evento pago.</p>
+      <p><strong>Requisito:</strong> o módulo <strong>Events</strong> está em beta. O admin da agência ativa em Agency Settings → Labs → Sub-Account → Events.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar</div>
+    <div class="use-cases">
+      <div class="use-case">
+        <div class="use-case-label">Caso 01</div>
+        <div class="use-case-title">Lead do Facebook Ads</div>
+        <div class="use-case-desc">Preencheu o formulário do anúncio → entra inscrito no evento.</div>
+      </div>
+      <div class="use-case">
+        <div class="use-case-label">Caso 02</div>
+        <div class="use-case-title">Funil ou formulário</div>
+        <div class="use-case-desc">Form Submitted → inscrição automática, sem segundo cadastro.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Configurações principais</div>
+    <div class="tblock-content">
+      <p>A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Action Configuration</span>
+              <span>Register for Ticketed Event</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+            <div class="hl-field-group">
+              <div class="hl-field-label">Action Name <span class="req">*</span></div>
+              <input class="hl-input" value="Register for Ticketed Event" readonly>
+            </div>
+          </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Inscreve o contato em um evento com ingresso</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Fonte oficial</div>
+    <div class="tblock-content">
+      <p><a href="https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000008431-events-and-workflows-integration" target="_blank" rel="noopener">Doc de Events e Workflows ↗</a> · incluído no guia em 23/12/2026.</p>
+    </div>
+  </div>
+</div>
+
+<div class="acao-block" id="a6" data-name="confirmar presença em evento rsvp register for rsvp event events inscrição convite">
+  <div class="acao-head">
+    <div class="acao-num">06</div>
+    <div class="acao-titles">
+      <div class="acao-cat">Eventos</div>
+      <h2 class="acao-name">Confirmar Presença em Evento (RSVP)</h2>
+      <div class="acao-en">Register for RSVP Event</div>
+      <div class="acao-tags"><span class="info-tag">Beta</span><span class="info-tag new">Novo</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esta ação faz</div>
+    <div class="tblock-content">
+      <p>Faz o <strong>RSVP</strong> do contato em um evento do módulo Events automaticamente. É a versão pra eventos de confirmação de presença; pra eventos com ingresso, use <strong>Inscrever em Evento com Ingresso (A5)</strong>.</p>
+      <p><strong>Requisito:</strong> o módulo <strong>Events</strong> está em beta. O admin da agência ativa em Agency Settings → Labs → Sub-Account → Events.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar</div>
+    <div class="use-cases">
+      <div class="use-case">
+        <div class="use-case-label">Caso 01</div>
+        <div class="use-case-title">Onboarding</div>
+        <div class="use-case-desc">Virou cliente → presença confirmada na sessão de boas-vindas.</div>
+      </div>
+      <div class="use-case">
+        <div class="use-case-label">Caso 02</div>
+        <div class="use-case-title">Webinar</div>
+        <div class="use-case-desc">Lead qualificado → já entra na lista do webinar.</div>
+      </div>
+      <div class="use-case">
+        <div class="use-case-label">Caso 03</div>
+        <div class="use-case-title">Convites</div>
+        <div class="use-case-desc">Respondeu ao convite → RSVP feito pelo workflow.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Configurações principais</div>
+    <div class="tblock-content">
+      <p>A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Action Configuration</span>
+              <span>Register for RSVP Event</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+            <div class="hl-field-group">
+              <div class="hl-field-label">Action Name <span class="req">*</span></div>
+              <input class="hl-input" value="Register for RSVP Event" readonly>
+            </div>
+          </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Confirma a presença do contato em um evento RSVP</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Fonte oficial</div>
+    <div class="tblock-content">
+      <p><a href="https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000008431-events-and-workflows-integration" target="_blank" rel="noopener">Doc de Events e Workflows ↗</a> · incluído no guia em 23/12/2026.</p>
+    </div>
+  </div>
+</div>
+</main>
 </div>
 
 <nav class="cat-nav">
@@ -3029,7 +3200,7 @@ Interesse: {{contact.interesse_principal}}</div>
 
   <div class="footer-top">
     <h3>Categoria 06 completa.</h3>
-    <p>4 ações de Agendamentos explicadas com impacto prático. Continue explorando as outras categorias.</p>
+    <p>6 ações de Agendamentos explicadas com impacto prático. Continue explorando as outras categorias.</p>
   </div>
 
   <div class="footer-main-cta">

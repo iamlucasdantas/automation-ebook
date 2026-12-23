@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 328,
+  "total": 330,
   "items": [
     {
       "id": "g1",
@@ -2598,7 +2598,7 @@
       "id": "a44",
       "type": "Ação",
       "name": "Responder Ticket por Email",
-      "en": "Email Reply (Ticket)",
+      "en": "Send Email Reply",
       "category": "Help Desk",
       "tags": [
         "Labs",
@@ -2612,7 +2612,7 @@
       "id": "a45",
       "type": "Ação",
       "name": "Nota Interna no Ticket",
-      "en": "Internal Note (Ticket)",
+      "en": "Add Internal Note",
       "category": "Help Desk",
       "tags": [
         "Labs",
@@ -3255,6 +3255,34 @@
       "description": "",
       "keywords": "gerar link de agendamento único generate one time booking link",
       "href": "acoes-highlevel-cat06.html#a4"
+    },
+    {
+      "id": "a5",
+      "type": "Ação",
+      "name": "Inscrever em Evento com Ingresso",
+      "en": "Register for Ticketed Event",
+      "category": "Eventos",
+      "tags": [
+        "Beta",
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "inscrever em evento com ingresso register for ticketed event events ticket inscrição",
+      "href": "acoes-highlevel-cat06.html#a5"
+    },
+    {
+      "id": "a6",
+      "type": "Ação",
+      "name": "Confirmar Presença em Evento (RSVP)",
+      "en": "Register for RSVP Event",
+      "category": "Eventos",
+      "tags": [
+        "Beta",
+        "Novo"
+      ],
+      "description": "",
+      "keywords": "confirmar presença em evento rsvp register for rsvp event events inscrição convite",
+      "href": "acoes-highlevel-cat06.html#a6"
     },
     {
       "id": "a1",

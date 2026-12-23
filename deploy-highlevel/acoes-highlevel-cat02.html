@@ -7484,7 +7484,8 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>No formulário de criação de tickets do Help Desk, <strong>Ticket name</strong> e <strong>Raised by</strong> (o contato) são obrigatórios. A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+      <p><strong>Nome do ticket</strong> e <strong>Raised by</strong> (o contato que abriu o pedido; por padrão, o contato do workflow). Opcionais: responsável, categoria, prioridade e status.</p>
+      <p>⚠ Se a inscrição no workflow não tiver um contato, a ação é <strong>pulada</strong>. Confira os detalhes no log de execução.</p>
     </div>
   </div>
 
@@ -7492,7 +7493,7 @@ Dúvidas? Responde aqui.</textarea>
     <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-canvas-hint">Campos da documentação oficial. A ordem e os textos do painel podem variar na sua conta.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
@@ -7505,6 +7506,30 @@ Dúvidas? Responde aqui.</textarea>
             <div class="hl-field-group">
               <div class="hl-field-label">Action Name <span class="req">*</span></div>
               <input class="hl-input" value="Create Ticket" readonly>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Ticket Name <span class="req">*</span></div>
+              <input class="hl-input" placeholder="Nome do ticket" readonly>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Raised By <span class="req">*</span></div>
+              <div class="hl-dropdown">Contato do workflow</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Assignee</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Category</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Priority</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Status</div>
+              <div class="hl-dropdown">Opcional</div>
             </div>
           </div>
           <div class="hl-panel-footer">
@@ -7522,7 +7547,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Fonte oficial</div>
     <div class="tblock-content">
-      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · incluído no guia em 22/12/2026.</p>
+      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows" target="_blank" rel="noopener">Doc de automação do Help Desk ↗</a> · incluído no guia em 22/12/2026, atualizado em 23/12/2026.</p>
     </div>
   </div>
 </div>
@@ -7565,7 +7590,8 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+      <p>Altera, no ticket em contexto: nome, responsável, categoria, descrição, prazo, prioridade ou status.</p>
+      <p>Se o workflow começa fora do Help Desk, use <strong>Buscar Ticket (A42)</strong> antes, pra garantir que o ticket certo será alterado. Mudanças feitas por workflow <strong>não disparam</strong> o gatilho Ticket Atualizado, o que evita loops.</p>
     </div>
   </div>
 
@@ -7573,7 +7599,7 @@ Dúvidas? Responde aqui.</textarea>
     <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-canvas-hint">Campos da documentação oficial. A ordem e os textos do painel podem variar na sua conta.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
@@ -7586,6 +7612,34 @@ Dúvidas? Responde aqui.</textarea>
             <div class="hl-field-group">
               <div class="hl-field-label">Action Name <span class="req">*</span></div>
               <input class="hl-input" value="Update Ticket" readonly>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Ticket Name</div>
+              <input class="hl-input" placeholder="Opcional" readonly>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Assignee</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Category</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Description</div>
+              <input class="hl-input" placeholder="Opcional" readonly>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Due Date</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Priority</div>
+              <div class="hl-dropdown">Opcional</div>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Status</div>
+              <div class="hl-dropdown">Opcional</div>
             </div>
           </div>
           <div class="hl-panel-footer">
@@ -7603,7 +7657,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Fonte oficial</div>
     <div class="tblock-content">
-      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · incluído no guia em 22/12/2026.</p>
+      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows" target="_blank" rel="noopener">Doc de automação do Help Desk ↗</a> · incluído no guia em 22/12/2026, atualizado em 23/12/2026.</p>
     </div>
   </div>
 </div>
@@ -7646,7 +7700,9 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+      <p>Busca o <strong>ticket mais recente do contato</strong> (com opção de olhar só os abertos) ou procura por <strong>Raised by</strong> ou <strong>ID do ticket</strong>.</p>
+      <p>O fluxo se divide em dois caminhos: <strong>encontrado</strong> e <strong>não encontrado</strong>. Exemplo da documentação: abrir um ticket novo quando não encontra e atualizar o existente quando encontra.</p>
+      <p>⚠ Depois desta ação, as próximas ações de ticket passam a usar o <strong>ticket encontrado</strong>, não o que iniciou o workflow.</p>
     </div>
   </div>
 
@@ -7654,7 +7710,7 @@ Dúvidas? Responde aqui.</textarea>
     <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-canvas-hint">Painel resumido: a documentação descreve os modos de busca, mas não o nome exato de cada campo.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
@@ -7684,7 +7740,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Fonte oficial</div>
     <div class="tblock-content">
-      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · incluído no guia em 22/12/2026.</p>
+      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows" target="_blank" rel="noopener">Doc de automação do Help Desk ↗</a> · incluído no guia em 22/12/2026, atualizado em 23/12/2026.</p>
     </div>
   </div>
 </div>
@@ -7727,7 +7783,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+      <p>Distribui o ticket em <strong>rodízio (round-robin)</strong> entre os usuários selecionados. Uma opção limita a ação aos tickets que ainda <strong>não têm responsável</strong>.</p>
     </div>
   </div>
 
@@ -7735,7 +7791,7 @@ Dúvidas? Responde aqui.</textarea>
     <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-canvas-hint">Campos da documentação oficial. A ordem e os textos do painel podem variar na sua conta.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
@@ -7748,6 +7804,10 @@ Dúvidas? Responde aqui.</textarea>
             <div class="hl-field-group">
               <div class="hl-field-label">Action Name <span class="req">*</span></div>
               <input class="hl-input" value="Assign Ticket" readonly>
+            </div>
+            <div class="hl-field-group">
+              <div class="hl-field-label">Users <span class="req">*</span></div>
+              <div class="hl-dropdown">Selecione os usuários do rodízio</div>
             </div>
           </div>
           <div class="hl-panel-footer">
@@ -7765,7 +7825,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Fonte oficial</div>
     <div class="tblock-content">
-      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · incluído no guia em 22/12/2026.</p>
+      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows" target="_blank" rel="noopener">Doc de automação do Help Desk ↗</a> · incluído no guia em 22/12/2026, atualizado em 23/12/2026.</p>
     </div>
   </div>
 </div>
@@ -7776,7 +7836,7 @@ Dúvidas? Responde aqui.</textarea>
     <div class="acao-titles">
       <div class="acao-cat">Help Desk</div>
       <h2 class="acao-name">Responder Ticket por Email</h2>
-      <div class="acao-en">Email Reply (Ticket)</div>
+      <div class="acao-en">Send Email Reply</div>
       <div class="acao-tags"><span class="info-tag">Labs</span><span class="info-tag new">Novo</span></div>
     </div>
   </div>
@@ -7808,7 +7868,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>Texto da resposta, com valores do ticket. A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+      <p>Texto da resposta, com valores do ticket. Se o email não sair, a documentação manda conferir a integração de email, o ticket em contexto, o destinatário e os campos obrigatórios.</p>
     </div>
   </div>
 
@@ -7816,19 +7876,19 @@ Dúvidas? Responde aqui.</textarea>
     <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-canvas-hint">Painel resumido: a documentação oficial não lista os campos um a um.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
             <div class="hl-panel-title">
               <span class="en">Action Configuration</span>
-              <span>Email Reply (Ticket)</span>
+              <span>Send Email Reply</span>
             </div>
           </div>
           <div class="hl-panel-body">
             <div class="hl-field-group">
               <div class="hl-field-label">Action Name <span class="req">*</span></div>
-              <input class="hl-input" value="Email Reply (Ticket)" readonly>
+              <input class="hl-input" value="Send Email Reply" readonly>
             </div>
           </div>
           <div class="hl-panel-footer">
@@ -7846,7 +7906,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Fonte oficial</div>
     <div class="tblock-content">
-      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · incluído no guia em 22/12/2026.</p>
+      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows" target="_blank" rel="noopener">Doc de automação do Help Desk ↗</a> · incluído no guia em 22/12/2026, atualizado em 23/12/2026.</p>
     </div>
   </div>
 </div>
@@ -7857,7 +7917,7 @@ Dúvidas? Responde aqui.</textarea>
     <div class="acao-titles">
       <div class="acao-cat">Help Desk</div>
       <h2 class="acao-name">Nota Interna no Ticket</h2>
-      <div class="acao-en">Internal Note (Ticket)</div>
+      <div class="acao-en">Add Internal Note</div>
       <div class="acao-tags"><span class="info-tag">Labs</span><span class="info-tag new">Novo</span></div>
     </div>
   </div>
@@ -7889,7 +7949,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>Texto da nota, com valores do ticket. A HighLevel ainda não publicou a lista de campos desta ação. Confira as opções no painel da sua conta.</p>
+      <p>Texto da nota, com valores do ticket pra personalizar o conteúdo.</p>
     </div>
   </div>
 
@@ -7897,19 +7957,19 @@ Dúvidas? Responde aqui.</textarea>
     <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Painel resumido: só mostra o nome, porque os campos ainda não têm documentação oficial.</div>
+        <div class="hl-canvas-hint">Painel resumido: a documentação oficial não lista os campos um a um.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
             <div class="hl-panel-title">
               <span class="en">Action Configuration</span>
-              <span>Internal Note (Ticket)</span>
+              <span>Add Internal Note</span>
             </div>
           </div>
           <div class="hl-panel-body">
             <div class="hl-field-group">
               <div class="hl-field-label">Action Name <span class="req">*</span></div>
-              <input class="hl-input" value="Internal Note (Ticket)" readonly>
+              <input class="hl-input" value="Add Internal Note" readonly>
             </div>
           </div>
           <div class="hl-panel-footer">
@@ -7927,7 +7987,7 @@ Dúvidas? Responde aqui.</textarea>
   <div class="tblock">
     <div class="tblock-label">Fonte oficial</div>
     <div class="tblock-content">
-      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · incluído no guia em 22/12/2026.</p>
+      <p><a href="https://ideas.gohighlevel.com/announcements/help-desk-now-in-labs" target="_blank" rel="noopener">Anúncio oficial ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009661-introduction-to-ticketing" target="_blank" rel="noopener">Doc de Ticketing ↗</a> · <a href="https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows" target="_blank" rel="noopener">Doc de automação do Help Desk ↗</a> · incluído no guia em 22/12/2026, atualizado em 23/12/2026.</p>
     </div>
   </div>
 </div>

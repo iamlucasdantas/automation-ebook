@@ -10,6 +10,30 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-23 — Content
+**Rodada 2026-12-23: +2 ações nativas (Events), documentação oficial nos 11 painéis de Help Desk, nota no AI Agent; contagens e data da home atualizadas (328 → 330)**
+
+Checagem contra o changelog oficial e o help center, via WebSearch.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-23--checagem-de-novidades-nativas).
+
+- **Novas ações** · `acoes-highlevel-cat06.html`: **Register for Ticketed
+  Event** (A5) e **Register for RSVP Event** (A6).
+  [Anúncio oficial de 23/12](https://ideas.gohighlevel.com/announcements/automate-your-event-registrations-with-workflows).
+  Painel resumido: os campos ainda não foram publicados.
+- O gatilho **Event Registration** do mesmo anúncio já estava no guia
+  (`guia-highlevel-cat03.html` G3); ganhou link pras duas ações.
+- **Help Desk** (`acoes-highlevel-cat02.html` A40–A45,
+  `guia-highlevel-cat02.html` G27–G31): "campos não publicados" trocado
+  pelo que está na [doc oficial](https://help.gohighlevel.com/support/solutions/articles/155000009670-automate-ticketing-with-workflows).
+  Nomes corrigidos: Email Reply → **Send Email Reply** (A44) e Internal
+  Note → **Add Internal Note** (A45).
+- **AI Agent** (`acoes-highlevel-cat05.html` A6): nota sobre a página de
+  chat compartilhável. [Changelog oficial](https://ideas.gohighlevel.com/changelog/shareable-agents-in-workflows-give-your-ai-agent-its-own-chat-page).
+- `acoes-highlevel-cat06.html`: o menu lateral dizia "3 ações"; agora 6.
+- `index.html`: **128 gatilhos** · **202 ações** · **330 painéis** · 211
+  mockups; card Agendamentos (6 ações); "Última atualização: 23 de
+  dezembro de 2026".
+
 ## 2026-12-22 — Content
 **Rodada 2026-12-22: +6 gatilhos e +6 ações nativas (Help Desk, Conversation SLA), 2 atualizações; contagens e data da home atualizadas (316 → 328)**
 
