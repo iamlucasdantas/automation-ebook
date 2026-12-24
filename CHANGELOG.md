@@ -10,6 +10,26 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-24 — Content
+**Rodada 2026-12-24: +2 gatilhos e +6 ações nativas de workflows de Empresa e de Custom Object; contagens e data da home atualizadas (330 → 338)**
+
+Nenhum gatilho ou ação nova foi achado no changelog oficial depois de 23/12.
+A conferência contra o help center achou itens nativos antigos que faltavam.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-24--checagem-de-novidades-nativas).
+
+- **Novos gatilhos** · `guia-highlevel-cat01.html`: **[Object] Created**
+  (G16) e **[Object] Changed** (G17).
+- **Novas ações** · `acoes-highlevel-cat16.html`: **Create Company or
+  Associated Contact** (A12), **Update Company or Associated Contact** (A13),
+  **Clear Fields of Company or Associated Contact** (A14), **Create [Object]
+  or Associated Record** (A15), **Update [Object] or Associated Record**
+  (A16) e **Clear fields of [Object] or Associated Record** (A17).
+- Corrigidos em `acoes-highlevel-cat16.html`: "Categoria 16/15" → "16/17" e o
+  nome da categoria 15 no link "Anterior".
+- Totais: **130 gatilhos + 208 ações = 338 painéis** · 211 mockups (os itens
+  novos não têm mockup animado). `index.html`: "Última atualização: 24 de
+  dezembro de 2026".
+
 ## 2026-12-23 — Content
 **Rodada 2026-12-23: +2 ações nativas (Events), documentação oficial nos 11 painéis de Help Desk, nota no AI Agent; contagens e data da home atualizadas (328 → 330)**
 

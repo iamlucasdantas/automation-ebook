@@ -2405,6 +2405,8 @@
     <a href="#g13" class="side-link"><span class="side-num">13</span>Associação Criada</a>
     <a href="#g14" class="side-link"><span class="side-num">14</span>Empresa Criada</a>
     <a href="#g15" class="side-link"><span class="side-num">15</span>Empresa Alterada</a>
+    <a href="#g16" class="side-link"><span class="side-num">16</span>Registro de Objeto Criado</a>
+    <a href="#g17" class="side-link"><span class="side-num">17</span>Registro de Objeto Alterado</a>
   </nav>
 
   <!-- ============================================================
@@ -2433,11 +2435,11 @@
   <span class="hero-tag">Parte 1 · Gatilhos · Categoria 01/12</span>
   <h1 class="hero-title">Tudo que um <em>contato</em> pode fazer para disparar uma automação.</h1>
   <p class="hero-desc">
-    Os gatilhos de contato são a porta de entrada mais comum no HighLevel — quase toda automação começa com algo acontecendo num lead ou cliente. Este guia cobre os 15 gatilhos dessa categoria com <strong>fidelidade total à interface real</strong>: cada campo mostra o tipo correto (Dropdown, Tag Picker, Multi-Select, Toggle), todas as opções dos dropdowns listadas, operadores reais, e a lógica condicional de filtros que aparecem só quando outros são selecionados.
+    Os gatilhos de contato são a porta de entrada mais comum no HighLevel — quase toda automação começa com algo acontecendo num lead ou cliente. Este guia cobre os 17 gatilhos dessa categoria com <strong>fidelidade total à interface real</strong>: cada campo mostra o tipo correto (Dropdown, Tag Picker, Multi-Select, Toggle), todas as opções dos dropdowns listadas, operadores reais, e a lógica condicional de filtros que aparecem só quando outros são selecionados.
   </p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">15</span>
+      <span class="hero-stat-num">17</span>
       <span class="hero-stat-label">Gatilhos cobertos</span>
     </div>
     <div class="hero-stat">
@@ -5917,6 +5919,169 @@
     </div>
   </div>
 
+</div>
+
+<div class="trigger-block" id="g16" data-name="registro de objeto criado object created custom object record objeto personalizado">
+  <div class="trigger-head">
+    <div class="trigger-num">16</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Registros e Empresas</div>
+      <h2 class="trigger-name">Registro de Objeto Criado</h2>
+      <div class="trigger-en">[Object] Created</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Custom Object Workflow</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando um novo registro de <strong>Custom Object</strong> é criado — um imóvel, um veículo, um pet, um contrato. O nome no seletor acompanha o seu objeto: num objeto "Home", aparece como <strong>Home Created</strong>.</p>
+      <p>Só existe em <strong>workflows baseados em Custom Object</strong>, em que quem percorre o fluxo é o registro, não o contato. O objeto e seus campos precisam existir antes.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case"><div class="use-case-label">Caso 01</div><div class="use-case-title">Imóvel novo</div><div class="use-case-desc">Imóvel cadastrado → preenche os campos padrão e avisa o sistema externo por Custom Webhook.</div></div>
+<div class="use-case"><div class="use-case-label">Caso 02</div><div class="use-case-title">Veículo na oficina</div><div class="use-case-desc">Veículo criado → registra a linha no Google Sheets da equipe.</div></div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid"><div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Campos do objeto</div>
+    <div class="filter-en">[Object] fields</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Restringe pelos campos do próprio registro. A documentação que consultamos não lista os operadores: confira na sua conta.</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Sem filtro, todo registro criado entra no workflow.</div>
+  </div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint">O nome do gatilho muda conforme o <strong>objeto</strong> do workflow. Exemplo oficial: objeto "Home".</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>[Object] Created</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+<div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Home Created" readonly></div>
+<div class="hl-section-head">Filters</div>
+<button class="hl-add-filter">+ Add Filters</button>
+          </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando um registro do Custom Object é criado</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Fonte oficial</div>
+    <div class="tblock-content">
+      <p><a href="https://help.gohighlevel.com/support/solutions/articles/155000004389-using-custom-objects-in-workflow-actions-and-triggers" target="_blank" rel="noopener">Doc de Custom Objects em workflows ↗</a> · incluído no guia em 24/12/2026.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="trigger-block" id="g17" data-name="registro de objeto alterado object changed custom object record atualizado campo">
+  <div class="trigger-head">
+    <div class="trigger-num">17</div>
+    <div class="trigger-titles">
+      <div class="trigger-cat">Registros e Empresas</div>
+      <h2 class="trigger-name">Registro de Objeto Alterado</h2>
+      <div class="trigger-en">[Object] Changed</div>
+      <div class="trigger-tags"><span class="info-tag realtime">Tempo real</span><span class="info-tag">Custom Object Workflow</span></div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">O que esse gatilho faz</div>
+    <div class="tblock-content">
+      <p>Dispara quando um registro de <strong>Custom Object</strong> é atualizado. O exemplo oficial inicia o workflow quando o campo <strong>Home Status</strong> do objeto "Home" muda para "Closed". O nome no seletor acompanha o seu objeto: num objeto "Home", aparece como <strong>Home Changed</strong>.</p>
+      <p>Só existe em <strong>workflows baseados em Custom Object</strong>, em que quem percorre o fluxo é o registro, não o contato. O objeto e seus campos precisam existir antes.</p>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Quando usar na operação</div>
+    <div class="use-cases"><div class="use-case"><div class="use-case-label">Caso 01</div><div class="use-case-title">Imóvel vendido</div><div class="use-case-desc">Status do imóvel vira "Closed" → atualiza o registro e avisa o sistema externo.</div></div>
+<div class="use-case"><div class="use-case-label">Caso 02</div><div class="use-case-title">Revisão do veículo</div><div class="use-case-desc">Campo de status muda → coloca o contato associado no workflow de retorno.</div></div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Filtros disponíveis</div>
+    <div class="filters-grid"><div class="filter-item">
+  <div class="filter-header">
+    <div class="filter-name">Campo monitorado</div>
+    <div class="filter-en">[Object] field</div>
+    <div class="filter-type">condicional</div>
+  </div>
+  <div class="filter-body">
+    <div class="filter-desc">Escolhe o campo cuja mudança inicia o workflow, como Home Status mudando para "Closed".</div>
+    <div class="filter-impact"><strong>Impacto:</strong> Sem filtro, qualquer edição pode disparar, inclusive as feitas pelo próprio workflow.</div>
+  </div>
+</div>
+</div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">⚡ Painel de configuração — fidelidade HighLevel</div>
+    <div class="hl-panel-wrapper">
+      <div class="hl-panel-context">
+        <div class="hl-canvas-hint">Filtre pelo <strong>campo</strong> que interessa. O rótulo exato do operador pode variar na sua conta.</div>
+        <div class="hl-panel">
+          <div class="hl-panel-head">
+            <span class="hl-panel-back">←</span>
+            <div class="hl-panel-title">
+              <span class="en">Trigger Configuration</span>
+              <span>[Object] Changed</span>
+            </div>
+          </div>
+          <div class="hl-panel-body">
+<div class="hl-field-group"><div class="hl-field-label">Workflow Trigger Name <span class="req">*</span></div><input class="hl-input" value="Home Changed" readonly></div>
+<div class="hl-section-head">Filters</div>
+<div class="hl-filter-row"><div class="hl-filter-label">Home Status</div><div class="hl-dropdown has-value">Closed</div></div>
+<button class="hl-add-filter">+ Add Filters</button>
+          </div>
+          <div class="hl-panel-footer">
+            <button class="hl-btn-cancel">Cancel</button>
+            <button class="hl-btn-save">Save Trigger</button>
+          </div>
+        </div>
+      </div>
+      <div class="hl-panel-caption">
+        <strong>Dispara quando um registro do Custom Object é atualizado</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="tblock">
+    <div class="tblock-label">Fonte oficial</div>
+    <div class="tblock-content">
+      <p><a href="https://help.gohighlevel.com/support/solutions/articles/155000004389-using-custom-objects-in-workflow-actions-and-triggers" target="_blank" rel="noopener">Doc de Custom Objects em workflows ↗</a> · <a href="https://ideas.gohighlevel.com/changelog/custom-objects-are-live-in-workflows" target="_blank" rel="noopener">Changelog oficial ↗</a> · incluído no guia em 24/12/2026.</p>
+    </div>
+  </div>
+
 </div><!-- ═══════════════════════════════════════════════════════════════════════
      RODAPÉ COM TODOS OS CTAs
      ═══════════════════════════════════════════════════════════════════════ -->
@@ -5936,7 +6101,7 @@
 
   <div class="footer-top">
     <h3>Categoria 01 completa.</h3>
-    <p>15 gatilhos de contato, todos os filtros explicados com impacto prático e mockups visuais reproduzindo a tela do HighLevel. Próximas 12 categorias de gatilhos + 10 de ações seguem o mesmo padrão.</p>
+    <p>17 gatilhos de contato, todos os filtros explicados com impacto prático e mockups visuais reproduzindo a tela do HighLevel. Próximas 12 categorias de gatilhos + 10 de ações seguem o mesmo padrão.</p>
   </div>
 
   <!-- CTA PRINCIPAL: HighLevel 30 dias grátis -->

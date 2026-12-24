@@ -10,8 +10,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 ## Resumo
 | Tipo | 🟢 Alta | 🟡 Média | 🔴 Baixa | **Total** |
 |------|--------:|--------:|--------:|----------:|
-| Gatilhos | 32 | 53 | 43 | **128** |
-| Ações | 40 | 89 | 73 | **202** |
+| Gatilhos | 32 | 53 | 45 | **130** |
+| Ações | 40 | 89 | 79 | **208** |
 
 
 ## Gatilhos · 12 categorias
@@ -34,6 +34,8 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | g13 | [Associação Criada](guia-highlevel-cat01.html#g13) | Association Created | 0 | 2/6 | 🔴 | [ ] | |
 | g14 | [Empresa Criada](guia-highlevel-cat01.html#g14) | Company Created | 0 | 2/6 | 🔴 | [ ] | |
 | g15 | [Empresa Alterada](guia-highlevel-cat01.html#g15) | Company Changed | 0 | 2/6 | 🔴 | [ ] | |
+| g16 | [Registro de Objeto Criado](guia-highlevel-cat01.html#g16) | [Object] Created | 0 | 1/6 | 🔴 | [ ] | |
+| g17 | [Registro de Objeto Alterado](guia-highlevel-cat01.html#g17) | [Object] Changed | 0 | 2/6 | 🔴 | [ ] | |
 
 ### CAT02 · Integrações & Webhooks
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |
@@ -450,6 +452,12 @@ _Use a coluna `Verificar` pra marcar `[x]` conforme você confere contra o HL re
 | a9 | [Associar Registros](acoes-highlevel-cat16.html#a9) | Associate Records | 0 | 2/6 | 🔴 | [ ] | |
 | a10 | [Buscar Registro de Objeto](acoes-highlevel-cat16.html#a10) | Find Object Record | 0 | 2/6 | 🔴 | [ ] | |
 | a11 | [Buscar Empresa](acoes-highlevel-cat16.html#a11) | Find Company | 0 | 2/6 | 🔴 | [ ] | |
+| a12 | [Criar Empresa ou Contato Associado](acoes-highlevel-cat16.html#a12) | Create Company or Associated Contact | 0 | 2/6 | 🔴 | [ ] | |
+| a13 | [Atualizar Empresa ou Contato Associado](acoes-highlevel-cat16.html#a13) | Update Company or Associated Contact | 0 | 2/6 | 🔴 | [ ] | |
+| a14 | [Limpar Campos da Empresa ou Contato Associado](acoes-highlevel-cat16.html#a14) | Clear Fields of Company or Associated Contact | 0 | 2/6 | 🔴 | [ ] | |
+| a15 | [Criar Registro de Objeto ou Associado](acoes-highlevel-cat16.html#a15) | Create [Object] or Associated Record | 0 | 1/6 | 🔴 | [ ] | |
+| a16 | [Atualizar Registro de Objeto ou Associado](acoes-highlevel-cat16.html#a16) | Update [Object] or Associated Record | 0 | 1/6 | 🔴 | [ ] | |
+| a17 | [Limpar Campos do Objeto ou Associado](acoes-highlevel-cat16.html#a17) | Clear fields of [Object] or Associated Record | 0 | 1/6 | 🔴 | [ ] | |
 
 ### CAT17 · Ação
 | # | Nome (PT) | Nome (EN) | Click panel | HL panel | Conf. | Verificar | Notas |

@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "total": 330,
+  "total": 338,
   "items": [
     {
       "id": "g1",
@@ -212,6 +212,34 @@
       "description": "Dispara sempre que os campos selecionados de um registro de Empresa são atualizados. Você escolhe um ou mais campos (padrão ou customizados) pra monitorar — Industry, Status, Domain etc.",
       "keywords": "empresa alterada company changed company-based workflow campos atualizados",
       "href": "guia-highlevel-cat01.html#g15"
+    },
+    {
+      "id": "g16",
+      "type": "Gatilho",
+      "name": "Registro de Objeto Criado",
+      "en": "[Object] Created",
+      "category": "Registros e Empresas",
+      "tags": [
+        "Tempo real",
+        "Custom Object Workflow"
+      ],
+      "description": "Dispara quando um novo registro de Custom Object é criado — um imóvel, um veículo, um pet, um contrato. O nome no seletor acompanha o seu objeto: num objeto \"Home\", aparece como Home Created.",
+      "keywords": "registro de objeto criado object created custom object record objeto personalizado",
+      "href": "guia-highlevel-cat01.html#g16"
+    },
+    {
+      "id": "g17",
+      "type": "Gatilho",
+      "name": "Registro de Objeto Alterado",
+      "en": "[Object] Changed",
+      "category": "Registros e Empresas",
+      "tags": [
+        "Tempo real",
+        "Custom Object Workflow"
+      ],
+      "description": "Dispara quando um registro de Custom Object é atualizado. O exemplo oficial inicia o workflow quando o campo Home Status do objeto \"Home\" muda para \"Closed\". O nome no seletor acompanha o seu objeto: num objeto \"Home\", aparece como Home Changed.",
+      "keywords": "registro de objeto alterado object changed custom object record atualizado campo",
+      "href": "guia-highlevel-cat01.html#g17"
     },
     {
       "id": "g1",
@@ -4235,6 +4263,84 @@
       "description": "A versão do Find Object Record pra Empresas: localiza um registro de Company por Record ID, External ID ou Company Domain, e a empresa encontrada passa a ser o registro atual das ações seguintes.",
       "keywords": "buscar empresa find company company domain localizar empresa b2b",
       "href": "acoes-highlevel-cat16.html#a11"
+    },
+    {
+      "id": "a12",
+      "type": "Ação",
+      "name": "Criar Empresa ou Contato Associado",
+      "en": "Create Company or Associated Contact",
+      "category": "Ação",
+      "tags": [
+        "Company Workflow"
+      ],
+      "description": "Cria um novo registro de Empresa ou um novo Contato já vinculado à empresa que iniciou o workflow.",
+      "keywords": "criar empresa ou contato associado create company or associated contact b2b",
+      "href": "acoes-highlevel-cat16.html#a12"
+    },
+    {
+      "id": "a13",
+      "type": "Ação",
+      "name": "Atualizar Empresa ou Contato Associado",
+      "en": "Update Company or Associated Contact",
+      "category": "Ação",
+      "tags": [
+        "Company Workflow"
+      ],
+      "description": "Atualiza campos da empresa do workflow ou dos contatos vinculados a ela. Só altera registros existentes; para criar, use Criar Empresa ou Contato Associado (A12).",
+      "keywords": "atualizar empresa ou contato associado update company or associated contact b2b",
+      "href": "acoes-highlevel-cat16.html#a13"
+    },
+    {
+      "id": "a14",
+      "type": "Ação",
+      "name": "Limpar Campos da Empresa ou Contato Associado",
+      "en": "Clear Fields of Company or Associated Contact",
+      "category": "Ação",
+      "tags": [
+        "Company Workflow"
+      ],
+      "description": "Apaga o valor dos campos escolhidos na empresa ou nos contatos associados. Não remove associações nem exclui registros.",
+      "keywords": "limpar campos da empresa ou contato associado clear fields of company or associated contact b2b",
+      "href": "acoes-highlevel-cat16.html#a14"
+    },
+    {
+      "id": "a15",
+      "type": "Ação",
+      "name": "Criar Registro de Objeto ou Associado",
+      "en": "Create [Object] or Associated Record",
+      "category": "Ação",
+      "tags": [
+        "Custom Object Workflow"
+      ],
+      "description": "Cria um novo registro do Custom Object ou um registro associado a ele. No seletor, o nome acompanha o seu objeto. Exemplo oficial: Create Home or Associated Record.",
+      "keywords": "criar objeto ou registro associado create object or associated record custom object",
+      "href": "acoes-highlevel-cat16.html#a15"
+    },
+    {
+      "id": "a16",
+      "type": "Ação",
+      "name": "Atualizar Registro de Objeto ou Associado",
+      "en": "Update [Object] or Associated Record",
+      "category": "Ação",
+      "tags": [
+        "Custom Object Workflow"
+      ],
+      "description": "Atualiza campos do registro que está no workflow ou de um registro associado a ele. No seletor, o nome acompanha o seu objeto. Exemplo oficial: Update Home or Associated Record.",
+      "keywords": "atualizar objeto ou registro associado update object or associated record custom object",
+      "href": "acoes-highlevel-cat16.html#a16"
+    },
+    {
+      "id": "a17",
+      "type": "Ação",
+      "name": "Limpar Campos do Objeto ou Associado",
+      "en": "Clear fields of [Object] or Associated Record",
+      "category": "Ação",
+      "tags": [
+        "Custom Object Workflow"
+      ],
+      "description": "Apaga o valor dos campos escolhidos no registro do objeto ou em um registro associado. No seletor, o nome acompanha o seu objeto. Exemplo oficial: Clear fields of Home or Associated Record.",
+      "keywords": "limpar campos do objeto ou registro associado clear fields of object or associated record custom object",
+      "href": "acoes-highlevel-cat16.html#a17"
     },
     {
       "id": "a1",

@@ -1708,3 +1708,38 @@ acesso direto: a leitura foi dos resumos da busca, não das páginas.
 
 Totais: **128 gatilhos + 202 ações = 330 painéis** · 13 + 17 = 30
 categorias. Homepage conferida contra `search-index.json`.
+
+## 🆕 Rodada 2026-12-24 — Checagem de novidades nativas
+
+Comparação do guia (128 gatilhos + 202 ações = 330 painéis, estado da
+rodada de 23/12) contra o changelog oficial e o help center via WebSearch.
+`ideas.gohighlevel.com` e `help.gohighlevel.com` seguem bloqueados pra
+acesso direto: a leitura foi dos resumos da busca, não das páginas.
+
+### Aplicado (itens antigos que faltavam, não são lançamentos)
+
+- **Create / Update / Clear Fields of Company or Associated Contact** (cat16
+  A12–A14): docs 155000006574, 155000006578 e 155000006617.
+- **[Object] Created / [Object] Changed** (cat01 G16–G17) e **Create / Update
+  / Clear fields of [Object] or Associated Record** (cat16 A15–A17): doc
+  155000004389. O nome real usa o objeto da conta (ex.: "Home Created").
+
+### ⚠ Conferir numa conta real
+
+- A12 e A14: o artigo da ação fala só em Company-based Workflow; a tabela
+  geral (155000006688) cita também os baseados em contato.
+- A13 e A14: rótulo do seletor Company / Associated Contact ("Record type" no
+  painel é aproximação).
+- G16, G17 e A15–A17: filtros e campos do painel. A busca só trouxe nomes,
+  descrição e um exemplo (Home Status → "Closed").
+
+### Revisto e mantido fora
+
+- **OTP por SMS em Meta Lead Forms** e **pedidos de restaurante na atividade
+  do contato**: não são gatilhos nem ações.
+- **Field Services**: a fonte segue sem os nomes dos gatilhos e ações.
+- **Register for Ticketed / RSVP Event**: campos ainda não publicados.
+- **Housecall Pro**: terceiros. **Slack**: segue pendente de decisão humana.
+
+Totais: **130 gatilhos + 208 ações = 338 painéis** · 13 + 17 = 30
+categorias. Homepage conferida contra `search-index.json`.
