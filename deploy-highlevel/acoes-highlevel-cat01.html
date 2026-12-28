@@ -7,21 +7,21 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230B223F'/%3E%3Cpath d='M50 20 L50 80 M30 50 L70 50 M50 20 L35 38 M50 20 L65 38' stroke='%23FEB902' stroke-width='8' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
 <link rel="canonical" href="https://guia.magneticflows.com/acoes-highlevel-cat01.html" />
 
-<meta name="description" content="Guia completo das 16 ações de Contatos do HighLevel: criar, buscar, atualizar, taggear e atribuir contatos via automação. Mockups interativos. Parte 01/17 do guia oficial em português." />
+<meta name="description" content="Guia completo das 18 ações de Contatos do HighLevel: criar, buscar, atualizar, taggear e atribuir contatos via automação. Mockups interativos. Parte 01/17 do guia oficial em português." />
 <meta name="author" content="Magnetic Funnels" />
 <meta name="keywords" content="HighLevel, Magnetic Funnels, automação, ações, contatos, CRM, workflow, PT-BR" />
 
 <!-- Open Graph -->
 <meta property="og:type" content="article" />
 <meta property="og:title" content="Ações de Contatos — Guia HighLevel" />
-<meta property="og:description" content="Guia completo das 16 ações de Contatos do HighLevel: criar, buscar, atualizar, taggear e atribuir contatos via automação. Mockups interativos. Parte 01/17 do guia oficial em português." />
+<meta property="og:description" content="Guia completo das 18 ações de Contatos do HighLevel: criar, buscar, atualizar, taggear e atribuir contatos via automação. Mockups interativos. Parte 01/17 do guia oficial em português." />
 <meta property="og:site_name" content="Magnetic Funnels" />
 <meta property="og:locale" content="pt_BR" />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Ações de Contatos — Guia HighLevel" />
-<meta name="twitter:description" content="Guia completo das 16 ações de Contatos do HighLevel: criar, buscar, atualizar, taggear e atribuir contatos via automação. Mockups interativos. Parte 01/17 do guia oficial em português." />
+<meta name="twitter:description" content="Guia completo das 18 ações de Contatos do HighLevel: criar, buscar, atualizar, taggear e atribuir contatos via automação. Mockups interativos. Parte 01/17 do guia oficial em português." />
 
 
 <!--
@@ -2487,7 +2487,7 @@
   <p class="hero-desc">As ações de contato são a base das automações. Elas criam, encontram, atualizam, taggeiam, atribuem e gerenciam contatos de forma programática — essenciais tanto pra integrações externas quanto pra manter a base organizada.</p>
   <div class="hero-stats">
     <div class="hero-stat">
-      <span class="hero-stat-num">16</span>
+      <span class="hero-stat-num">18</span>
       <span class="hero-stat-label">Ações nesta categoria</span>
     </div>
     <div class="hero-stat">
@@ -2512,6 +2512,7 @@
     <div class="tblock-label">O que esta ação faz</div>
     <div class="tblock-content">
       <p>Cria um contato via automação. Muito usada em integrações externas — quando chega webhook de ferramentas como Elementor, Typeform, Hotmart ou Stripe, essa ação transforma os dados em contato real no HighLevel.</p>
+      <p><strong>Atualização:</strong> campos personalizados do tipo <strong>Date-Time</strong> aceitam <strong>valor dinâmico</strong> nesta ação. No menu de três pontos do campo, troque de Standard pra Dynamic e use um timestamp, o valor de outro campo de data ou a saída do Formatar Data/Hora, em vez de uma data fixa. Valor só com data é gravado como 00:00 no fuso da subconta; se o valor chegar vazio ou inválido, só aquele campo é pulado. Trocar entre Standard e Dynamic limpa o valor digitado. Valores fixos já configurados continuam funcionando. <a href="https://ideas.gohighlevel.com/changelog/workflows-populate-date-time-contact-fields-with-dynamic-values" target="_blank" rel="noopener">Changelog oficial</a>.</p>
     </div>
   </div>
 
@@ -2896,6 +2897,8 @@
     <div class="tblock-label">O que esta ação faz</div>
     <div class="tblock-content">
       <p>Atualiza um ou mais campos (nativos ou personalizados) de um contato existente. Essencial pra manter dados vivos — temperatura de lead, status, última interação, etc.</p>
+      <p><strong>Atualização:</strong> campos personalizados do tipo <strong>Date-Time</strong> aceitam <strong>valor dinâmico</strong> nesta ação. No menu de três pontos do campo, troque de Standard pra Dynamic e use um timestamp, o valor de outro campo de data ou a saída do Formatar Data/Hora, em vez de uma data fixa. Valor só com data é gravado como 00:00 no fuso da subconta; se o valor chegar vazio ou inválido, só aquele campo é pulado. Trocar entre Standard e Dynamic limpa o valor digitado. Valores fixos já configurados continuam funcionando. <a href="https://ideas.gohighlevel.com/changelog/workflows-populate-date-time-contact-fields-with-dynamic-values" target="_blank" rel="noopener">Changelog oficial</a>.</p>
+      <p><strong>Nota (incluída em 06/12/2026):</strong> <strong>campos calculados (calculated fields)</strong> são somente leitura. Nenhuma ação de workflow grava neles, incluindo esta. Dá pra ler o valor deles em condições e em custom values. Fonte: <a href="https://ideas.gohighlevel.com/changelog/workflows-use-calculated-fields-across-contacts-opportunities-companies-and-cust" target="_blank" rel="noopener">changelog oficial</a>. O recurso de campos calculados foi lançado em beta privado; se ele não aparecer na sua subconta, confira em Labs.</p>
     </div>
   </div>
 
@@ -4229,6 +4232,7 @@ Próximo passo: agendar demo.</textarea>
     <div class="tblock-label">O que esta ação faz</div>
     <div class="tblock-content">
       <p>Cria tarefa associada ao contato com título, descrição, responsável e prazo. Melhor jeito de garantir que alguém humano pegue uma ação follow-up sem esquecer.</p>
+      <p><strong>Atualização — Project Management:</strong> o Add Task também cria tarefas no <strong>Project Management</strong> do HighLevel. Nesse caso você escolhe onde a tarefa nasce — <strong>Space</strong>, <strong>Folder</strong> (opcional) e <strong>List</strong> — e pode definir nome da tarefa, <strong>Status</strong> (precisa existir na List escolhida), <strong>Assignee</strong> (um usuário específico ou valor dinâmico), <strong>Priority</strong> (Urgent, High, Medium ou Low), datas, descrição e campos personalizados. <a href="https://help.gohighlevel.com/support/solutions/articles/155000009157" target="_blank" rel="noopener">Artigo oficial</a>.</p>
     </div>
   </div>
 
@@ -5333,7 +5337,7 @@ Próximo passo: agendar demo.</textarea>
 
   <div class="footer-top">
     <h3>Categoria 01 completa.</h3>
-    <p>16 ações de Contatos explicadas com impacto prático. Continue explorando as outras categorias.</p>
+    <p>18 ações de Contatos explicadas com impacto prático. Continue explorando as outras categorias.</p>
   </div>
 
   <div class="footer-main-cta">
