@@ -10,6 +10,19 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2026-12-30 — Content
+**Rodada 2026-12-30: autenticação no gatilho Inbound Webhook; data da home atualizada (totais inalterados)**
+
+Checagem contra o changelog oficial e o help center, via WebSearch.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2026-12-30--checagem-de-novidades-nativas).
+
+- **Inbound Webhook** (`guia-highlevel-cat02.html` G1): novo campo
+  **Authorization** (None, Basic Auth, API Key, Bearer Token) no texto, no
+  passo a passo, nos filtros e no painel.
+  [Anúncio oficial](https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger).
+- Nenhum gatilho ou ação nova: **130 gatilhos + 208 ações = 338 painéis** ·
+  211 mockups. `index.html`: "Última atualização: 30 de dezembro de 2026".
+
 ## 2026-12-24 — Content
 **Rodada 2026-12-24: +2 gatilhos e +6 ações nativas de workflows de Empresa e de Custom Object; contagens e data da home atualizadas (330 → 338)**
 

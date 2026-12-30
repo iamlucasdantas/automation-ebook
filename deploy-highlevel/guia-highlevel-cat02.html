@@ -2536,6 +2536,7 @@
       <p>Esse é o gatilho mais importante pra quem integra o HighLevel com outras ferramentas como Make, n8n, Zapier, Hotmart, Stripe, Shopify — enfim, qualquer sistema externo que mande dados.</p>
       <p>Quando você adiciona esse gatilho, o HighLevel gera uma <strong>URL única</strong>. Você cola essa URL na ferramenta externa, e toda vez que ela faz um POST, GET ou PUT pra essa URL, o fluxo no HighLevel dispara.</p>
       <p>É assim que você conecta tudo. Sem esse gatilho, o HighLevel seria uma ilha. Com ele, vira o centro de comando do seu negócio.</p>
+      <p><strong>Atualização (30/12/2026):</strong> o gatilho agora pode <strong>exigir autenticação</strong>. No campo <strong>Authorization</strong> você escolhe Basic Auth, API Key ou Bearer Token. Requisição sem credencial, ou com credencial errada, recebe erro <strong>401</strong> e o workflow não roda. O padrão é <strong>None</strong>: os webhooks que você já usa continuam funcionando como antes. <a href="https://ideas.gohighlevel.com/announcements/automations-authentication-for-the-inbound-webhook-trigger" target="_blank" rel="noopener">Anúncio oficial ↗</a></p>
     </div>
   </div>
 
@@ -2587,7 +2588,8 @@
          2. Copie a <strong>URL gerada automaticamente</strong> (cada workflow tem a sua, única).<br>
          3. Cole essa URL na ferramenta externa (campo "webhook URL" do Make/n8n/Hotmart/etc).<br>
          4. Dispare um teste da ferramenta externa — o HighLevel vai capturar o payload JSON.<br>
-         5. Mapeie os campos recebidos: email, nome, telefone, valor da compra etc. viram <strong>Custom Values</strong> usáveis nas ações.</p>
+         5. Mapeie os campos recebidos: email, nome, telefone, valor da compra etc. viram <strong>Custom Values</strong> usáveis nas ações.<br>
+         6. Opcional: pra proteger a URL, escolha o método em <strong>Authorization</strong>, salve o gatilho, publique o workflow e coloque as mesmas credenciais em <strong>todos</strong> os sistemas que enviam pra ela.</p>
     </div>
   </div>
 
@@ -2616,6 +2618,17 @@
           <div class="filter-impact"><strong>Impacto:</strong> sem mapeamento, os dados chegam mas ficam inacessíveis. Mapeie tudo que você vai precisar — inclusive campos aninhados (<code>data.product.name</code>).</div>
         </div>
       </div>
+      <div class="filter-item">
+        <div class="filter-header">
+          <div class="filter-name">Autenticação</div>
+          <div class="filter-en">Authorization</div>
+          <div class="filter-type">opcional</div>
+        </div>
+        <div class="filter-body">
+          <div class="filter-desc"><strong>None</strong> (padrão): aceita qualquer requisição. <strong>Basic Auth</strong>: usuário + senha. <strong>API Key</strong>: nome do header (ex.: <code>x-webhook-token</code>) + valor. <strong>Bearer Token</strong>: token, que só aceita letras, números e <code>- . _ ~ + /</code>, podendo terminar em <code>=</code>. Senha, valor do header e token são escolhidos entre os <strong>secrets</strong> salvos na conta.</div>
+          <div class="filter-impact"><strong>Impacto:</strong> com autenticação ligada, só quem tem a credencial dispara o workflow. O cURL de teste copiado traz um placeholder no lugar do secret: troque pelo valor real antes de testar.</div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -2628,7 +2641,7 @@
     </p>
     <div class="hl-panel-wrapper">
       <div class="hl-panel-context">
-        <div class="hl-canvas-hint">Esse é um gatilho <strong>Premium</strong> com UX única. O painel mostra: <span class='arrow'>→</span> <strong>Webhook URL</strong> read-only com botão Copy, <span class='arrow'>→</span> <strong>HTTP Method</strong> dropdown, <span class='arrow'>→</span> botão <strong>Test Trigger</strong> que escuta um payload de exemplo, <span class='arrow'>→</span> lista de Sample Payloads (radio buttons) — Salvar congela o schema.</div>
+        <div class="hl-canvas-hint">Esse é um gatilho <strong>Premium</strong> com UX única. O painel mostra: <span class='arrow'>→</span> <strong>Webhook URL</strong> read-only com botão Copy, <span class='arrow'>→</span> <strong>HTTP Method</strong> dropdown, <span class='arrow'>→</span> <strong>Authorization</strong> dropdown, <span class='arrow'>→</span> botão <strong>Test Trigger</strong> que escuta um payload de exemplo, <span class='arrow'>→</span> lista de Sample Payloads (radio buttons) — Salvar congela o schema.</div>
         <div class="hl-panel">
           <div class="hl-panel-head">
             <span class="hl-panel-back">←</span>
@@ -2661,6 +2674,18 @@
           <div class="field-spec-val" style="margin-top:4px;">
             <span class="opt-chip">POST</span><span class="opt-chip">GET</span><span class="opt-chip">PUT</span>
           </div>
+        </div>
+      </div>
+
+      <div class="hl-filter-row">
+        <div class="hl-filter-label">Authorization</div>
+        <div class="hl-dropdown has-value">None</div>
+        <div class="hl-conditional">
+          <div class="hl-conditional-note">Opções</div>
+          <div class="field-spec-val" style="margin-top:4px;">
+            <span class="opt-chip">None</span><span class="opt-chip">Basic Auth</span><span class="opt-chip">API Key</span><span class="opt-chip">Bearer Token</span>
+          </div>
+          <div class="hl-conditional-note" style="margin-top:6px;">⚡ Basic Auth pede usuário e secret · API Key pede nome do header e secret · Bearer Token pede secret</div>
         </div>
       </div>
 

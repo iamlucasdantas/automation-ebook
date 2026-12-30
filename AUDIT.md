@@ -1743,3 +1743,31 @@ acesso direto: a leitura foi dos resumos da busca, não das páginas.
 
 Totais: **130 gatilhos + 208 ações = 338 painéis** · 13 + 17 = 30
 categorias. Homepage conferida contra `search-index.json`.
+
+## 🆕 Rodada 2026-12-30 — Checagem de novidades nativas
+
+Comparação do guia (130 gatilhos + 208 ações = 338 painéis, estado da
+rodada de 24/12; 25 a 29/12 não tiveram mudança) contra o changelog oficial
+e o help center via WebSearch. Os dois domínios seguem bloqueados pra acesso
+direto: a leitura foi dos resumos da busca, não das páginas.
+
+### Aplicado (sem mudança de contagem)
+
+- **Inbound Webhook** (cat02 G1): campo **Authorization**, anunciado em
+  30/12/2026 (Basic Auth, API Key, Bearer Token; padrão None; 401 quando a
+  credencial falta ou está errada).
+
+### ⚠ Conferir numa conta real
+
+- Posição do campo Authorization no painel (colocado depois de HTTP Method)
+  e rótulos dos subcampos de cada método.
+
+### Revisto e mantido fora
+
+- **AI Studio Form Submission** e **Voice AI Call Transcript** (28–29/12):
+  gatilhos de Managed Agents, não do Workflow Builder.
+- **Field Services**: a fonte segue sem os nomes dos gatilhos e ações.
+- **Slack**: segue pendente de decisão humana.
+
+Já cobertos: Loyalty & Referral (12 gatilhos + 5 ações), number pools no
+Start IVR e Event Registration.
