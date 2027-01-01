@@ -2961,7 +2961,10 @@
   <div class="tblock">
     <div class="tblock-label">Configurações principais</div>
     <div class="tblock-content">
-      <p>Número destino, timeout, comportamento em falha.</p>
+      <p>Número destino, timeout, comportamento em falha. No builder a ação se chama <strong>Connect Call</strong> (<a href="https://help.gohighlevel.com/support/solutions/articles/155000003371-workflow-action-ivr-connect-call" target="_blank" rel="noopener">doc oficial</a>).</p>
+      <p><strong>Connect Call To</strong> — até 10 usuários ou números personalizados, chamados ao mesmo tempo. <strong>Timeout</strong> — padrão de 10 segundos, ajustável de 1 a 600. <strong>Time Limit</strong> — sem limite por padrão; dá pra definir um teto de até 24 horas. <strong>Detect Voicemail</strong> — identifica se quem atendeu foi uma pessoa ou a caixa postal. <strong>Record Call</strong> — grava a ligação.</p>
+      <p><strong>Call Whisper</strong> (opcional) — mensagem que só quem atende ouve, antes de a ligação ser conectada. Você define o texto, a voz e quantas vezes ela se repete. Por enquanto, só em inglês (<a href="https://ideas.gohighlevel.com/changelog/connect-call-ivr-action-now-supports-call-whisper" target="_blank" rel="noopener">changelog oficial</a>).</p>
+      <p><strong>Saber quem atendeu</strong> — a etapa gera as variáveis <strong>Answered By User ID</strong>, <strong>Answered By Device</strong> e <strong>Answered By Phone Number</strong>. Use a primeira na ação <a href="acoes-highlevel-cat01.html">Assign to User</a> pra atribuir o contato a quem atendeu. Só funciona se a ligação for atendida, e não funciona quando ela vai pra um número personalizado, que não tem usuário associado (<a href="https://ideas.gohighlevel.com/changelog/assign-user-action-now-assign-to-ivr-responder-with-custom-variables" target="_blank" rel="noopener">changelog oficial</a>).</p>
     </div>
   </div>
 

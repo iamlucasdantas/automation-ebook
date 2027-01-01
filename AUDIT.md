@@ -1771,3 +1771,30 @@ direto: a leitura foi dos resumos da busca, não das páginas.
 
 Já cobertos: Loyalty & Referral (12 gatilhos + 5 ações), number pools no
 Start IVR e Event Registration.
+
+## 🆕 Rodada 2027-01-01 — Checagem de novidades nativas
+
+Comparação do guia (130 gatilhos + 208 ações = 338 painéis, estado da
+rodada de 30/12; 31/12 não teve mudança) contra o changelog oficial e o help
+center via WebSearch. Os dois domínios seguem bloqueados pra acesso direto:
+a leitura foi dos resumos da busca, não das páginas.
+
+### Aplicado (itens que faltavam, sem data confirmada; sem mudança de contagem)
+
+- **Transfer Call / Connect Call** (cat12 A4): Connect Call To, Timeout, Time
+  Limit, Detect Voicemail e Record Call (doc 155000003371); **Call Whisper** e
+  variáveis **Answered By User ID / Device / Phone Number** (changelog).
+
+### ⚠ Conferir numa conta real
+
+- O mockup da A4 ainda usa nomes antigos (Transfer Type, Target Users,
+  Fallback) e mostra o Whisper em português. Não foi refeito: faltam os
+  rótulos exatos do painel atual.
+
+### Revisto e mantido fora
+
+- **Field Services**: a fonte segue sem os nomes dos gatilhos e ações.
+- **Restaurants**: gatilhos de pedido e reserva são pedidos de usuários, não
+  lançamentos.
+- **Managed Agents** (28/12): não é do Workflow Builder.
+- **Slack**: segue pendente de decisão humana.

@@ -10,6 +10,19 @@ For full diffs, follow the commit hash link or browse the PR.
 
 ---
 
+## 2027-01-01 — Content
+**Rodada 2027-01-01: Call Whisper e "quem atendeu" na ação Connect Call (IVR); data da home atualizada (totais inalterados)**
+
+Checagem contra o changelog oficial e o help center, via WebSearch.
+Detalhe em [AUDIT.md](./AUDIT.md#-rodada-2027-01-01--checagem-de-novidades-nativas).
+
+- **Transfer Call / Connect Call** (`acoes-highlevel-cat12.html` A4): campos
+  da doc oficial, [Call Whisper](https://ideas.gohighlevel.com/changelog/connect-call-ivr-action-now-supports-call-whisper)
+  e [variáveis Answered By](https://ideas.gohighlevel.com/changelog/assign-user-action-now-assign-to-ivr-responder-with-custom-variables).
+  Itens que faltavam no guia; o changelog não mostrou a data de lançamento.
+- Nenhum gatilho ou ação nova: **130 gatilhos + 208 ações = 338 painéis** ·
+  211 mockups. `index.html`: "Última atualização: 1 de janeiro de 2027".
+
 ## 2026-12-30 — Content
 **Rodada 2026-12-30: autenticação no gatilho Inbound Webhook; data da home atualizada (totais inalterados)**
 
